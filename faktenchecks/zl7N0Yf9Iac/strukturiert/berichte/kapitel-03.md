@@ -1,0 +1,604 @@
+# Kapitel 03: strukturierte Faktenprüfung
+
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 37 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+
+[Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
+
+## zl7N0Yf9Iac-A0004
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die Zahl der Ausreisepflichtigen liege zwischen rund 200.000 und 250.000.
+
+Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:30:00–00:30:19](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1800s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Bundesregierung weist zum Stichtag 30. September 2026 allein 200.601 geduldete Personen aus. Das ist noch nicht die Zahl sämtlicher Ausreisepflichtiger. Für die genannte Spanne wird die bundesweite Gesamtzahl mit und ohne Duldung am selben Stichtag benötigt.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Bundesregierung: Registerauskunft zur Duldung](https://dserver.bundestag.de/btd/21/088/2108852.pdf) · BT-Drs. 21/8852, AZR-Stichtag 30.09.2026: 200.601 Geduldete.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Zahl der Geduldeten, nicht der gesamten Gruppe.
+
+- [Aufenthaltsgesetz § 60a](https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html) · Aussetzung der Abschiebung; Abs. 3 zur fortbestehenden Ausreisepflicht.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Ausreisepflicht bleibt bei Duldung grundsätzlich unberührt.
+
+### Offene Fragen und Unsicherheiten
+
+- Bundesweiten AZR-Gesamtwert einschließlich Ausreisepflichtiger ohne Duldung und abweichende Angaben zu Teilgruppen abgleichen.
+
+## zl7N0Yf9Iac-A0005
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Eine Duldung habe abgelehnten Asylsuchenden nachträglich einen legalen Aufenthaltsstatus verschafft.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:30:46–00:31:10](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1846s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Duldung setzt die Abschiebung vorübergehend aus. Sie ist kein Aufenthaltstitel und beseitigt laut § 60a Abs. 3 die Ausreisepflicht nicht. Eine ausgesetzte Abschiebung darf nicht mit der Erteilung eines Aufenthaltsrechts gleichgesetzt werden.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Aufenthaltsgesetz § 60a](https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html) · Aussetzung der Abschiebung; Abs. 3 zur fortbestehenden Ausreisepflicht.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. § 60a, insbesondere Abs. 3.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0006
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** In Deutschland leben in der Größenordnung von 900.000 Menschen mit syrischer Staatsangehörigkeit.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:32:17–00:32:28](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1937s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Ende 2025 weist die amtliche Statistik 936.285 Menschen mit syrischer Staatsangehörigkeit aus. Die Größenordnung stimmt für diesen Stichtag. Sie umfasst nicht nur Schutzsuchende: Destatis zählt davon getrennt 669.000 syrische Schutzsuchende.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Destatis: Ausländische Bevölkerung nach Staatsangehörigkeit](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Tabellen/auslaendische-bevoelkerung-staatsangehoerigkeit-jahre.html) · AZR, Stand 31. Dezember 2025; Staatsangehörigkeit, nicht Ausreisepflicht.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Bestand nach Staatsangehörigkeit.
+
+- [Destatis: Schutzsuchende zum Jahresende 2025](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/05/PD26_162_125.html) · Pressemitteilung 162 vom 7. Mai 2026; Schutzsuchende nach Staatsangehörigkeit.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Gesonderter Bestand an Schutzsuchenden.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0007
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Aus der Lage in Syrien leitet Weidel die Rückkehr der gesamten genannten Gruppe ab.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:32:17–00:32:28](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1937s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Zahl der syrischen Staatsangehörigen ist keine Zahl der Ausreisepflichtigen. Die politische Forderung selbst ist kein Faktenurteil. Ihre rechtliche Begründung unterschlägt, dass Aufenthaltsrechte, Schutzstatus und Abschiebungsverbote nicht automatisch für alle durch eine veränderte Lage entfallen. Zu prüfen sind der jeweilige Aufenthaltsgrund und Schutz im Einzelfall.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Destatis: Ausländische Bevölkerung nach Staatsangehörigkeit](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Tabellen/auslaendische-bevoelkerung-staatsangehoerigkeit-jahre.html) · AZR, Stand 31. Dezember 2025; Staatsangehörigkeit, nicht Ausreisepflicht.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Bevölkerung nach Staatsangehörigkeit.
+
+- [Aufenthaltsgesetz §§ 50, 53 und 60](https://www.gesetze-im-internet.de/aufenthg_2004/BJNR195010004.html) · Ausreisepflicht, Ausweisung, Abschiebungsverbote; getrennte Voraussetzungen.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Voraussetzungen von Ausreisepflicht und Abschiebung.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0008
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Nach der Polizeilichen Kriminalstatistik gehöre die afghanische Gruppe bei Rohheitsdelikten zu den am stärksten belasteten.
+
+Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:32:37–00:32:56](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1957s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Im Gespräch fehlen Erhebungsjahr und eine eindeutige Bezugsgruppe. Eine Tatverdächtigenzahl ist weder eine Verurteilungsquote noch direkt eine bevölkerungsbereinigte Rate. Für eine Prüfung braucht es die passende Schlüsselgruppe, Grundgesamtheit und einheitliche Alters- und Geschlechtsbezüge.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+### Offene Fragen und Unsicherheiten
+
+- PKS-Tabelle und Bezugsgröße aus der gemeinten Ausgabe identifizieren; absolute Tatverdächtigenzahlen von vergleichbaren Raten trennen.
+
+## zl7N0Yf9Iac-A0009
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die Zahl ukrainischer Staatsangehöriger in Deutschland liegt in der Größenordnung von rund 1,1 Millionen.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:33:04–00:33:17](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1984s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Destatis nennt für Juli 2026 rund 1,181 Millionen auf Basis der Bevölkerungsfortschreibung. Andere Registrierungen erfassen andere Gruppen. Dieser Sachkern ist getrennt von Weidels Rückkehrforderung zu lesen.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Destatis: Russland und Ukraine](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/ukraine.html) · Bevölkerungsfortschreibung; 1.181.000 ukrainische Staatsangehörige im Juli 2026.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Bevölkerungsfortschreibung.
+
+- [Destatis: Schutzsuchende zum Jahresende 2025](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/05/PD26_162_125.html) · Pressemitteilung 162 vom 7. Mai 2026; Schutzsuchende nach Staatsangehörigkeit.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Andere Bezugsgruppe: Schutzsuchende, Ende 2025 etwa 1,164 Millionen.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0010
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Nach Ende der Kriegshandlungen müssten die genannten Ukrainerinnen und Ukrainer insgesamt zurückkehren.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:33:04–00:33:17](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1984s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der EU-Ratsbeschluss verlängert den vorübergehenden Schutz bis 4. März 2028. Bei einer sicheren und dauerhaften Rückkehrmöglichkeit kommt eine Änderung auf EU-Ebene in Betracht; aus einem Ende der Kämpfe ergibt sich keine automatische pauschale Rückkehrpflicht aller ukrainischen Staatsangehörigen. Andere Aufenthaltsrechte sind unabhängig zu behandeln.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [EU-Rat: Durchführungsbeschluss (EU) 2026/1912](https://eur-lex.europa.eu/eli/dec_impl/2026/1912) · Art. 1; Verlängerung des vorübergehenden Schutzes bis 4. März 2028.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Befristete Verlängerung, kein automatischer Wegfall durch eine Waffenruhe.
+
+- [Aufenthaltsgesetz §§ 50, 53 und 60](https://www.gesetze-im-internet.de/aufenthg_2004/BJNR195010004.html) · Ausreisepflicht, Ausweisung, Abschiebungsverbote; getrennte Voraussetzungen.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Individuelle Voraussetzungen der Ausreisepflicht.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0011
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Jeder Grenzübertritt in dem beschriebenen Asylkontext sei rechtswidrig und verstoße gegen deutsche und internationale Normen.
+
+Status: **Abgeschlossen** · Bewertung: **Widerlegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:35:07–00:35:23](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2107s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Das Asylgesetz regelt ausdrücklich Schutzgesuche bei der Grenzbehörde und behandelt unerlaubte Einreise und Asylantrag als getrennte Fragen. § 95 Abs. 5 AufenthG lässt Art. 31 Abs. 1 der Genfer Flüchtlingskonvention unberührt. Je nach Ausgangslage kann eine Einreise erlaubt sein, zurückgewiesen werden oder ohne Strafe bleiben. Die widerlegte Aussage ist die pauschale Gleichsetzung, nicht die Behauptung, sämtliche Einreisen ohne Erlaubnis seien legal.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Asylgesetz §§ 13 und 18](https://www.gesetze-im-internet.de/asylvfg_1992/BJNR111260992.html) · Asylantrag an der Grenze, Einreise und Zurückweisung.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Insbesondere §§ 13 und 18.
+
+- [Aufenthaltsgesetz § 95 Abs. 5](https://www.gesetze-im-internet.de/aufenthg_2004/__95.html) · Verweis auf den Strafschutz unter den Voraussetzungen von Art. 31 Abs. 1 der Genfer Flüchtlingskonvention.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Gesetzlicher Vorbehalt zugunsten der Flüchtlingskonvention.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0012
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Deutschlands Grenzen seien auch im November 2026 ohne wirksame Kontrollen weit offen.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:39:18–00:39:40](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2358s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Kommission führt angemeldete deutsche Kontrollen an den Landbinnengrenzen für den Zeitraum vom 16. September 2026 bis 15. März 2027. Kontrollen bedeuten keine lückenlose Sperrung, widerlegen aber den Eindruck, dass es keinerlei Kontrollen gebe. Ob die Maßnahmen eine politische Wende darstellen, ist eine gesonderte Wertung.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Europäische Kommission: Meldungen zu Schengen-Binnengrenzkontrollen](https://home-affairs.ec.europa.eu/document/download/11934a69-6a45-4842-af94-18400fd274b7_en?filename=Full+list+of+notifications.pdf) · Deutschland: laufende Meldung 16. September 2026 bis 15. März 2027.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Meldezeitraum und räumlicher Umfang.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0013
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Eine erschlichene rechtswidrige Einbürgerung kann nach individueller Prüfung zurückgenommen werden.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:41:00–00:41:35](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2460s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+§ 35 StAG erlaubt die Rücknahme nur bei bestimmten Gründen, etwa arglistiger Täuschung, Bestechung oder bewusst falschen Angaben, und begrenzt sie auf zehn Jahre. Ein fehlender Sprachtest allein genügt nicht; es gibt außerdem gesetzliche Alternativen und Ausnahmen.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Staatsangehörigkeitsgesetz § 35](https://www.gesetze-im-internet.de/stag/__35.html) · Voraussetzungen und Zehnjahresfrist der Rücknahme rechtswidriger Einbürgerungen.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. § 35, einschließlich Frist.
+
+- [Grundgesetz Artikel 16](https://www.gesetze-im-internet.de/gg/art_16.html) · Schutz deutscher Staatsangehörigkeit vor Entziehung.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Verfassungsrechtlicher Rahmen.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0033
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** In Afghanistan gebe es keine Kriegshandlungen mehr.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:32:28–00:32:37](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1948s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Weidel schränkt die Aussage im nächsten Satz selbst ein. Der UN-Bericht von September 2026 verzeichnet weiterhin grenzüberschreitende Feindseligkeiten zwischen Afghanistan und Pakistan mit zivilen Opfern und Vertreibungen. Begrenzte Angriffe bewaffneter Gruppen bedeuten nicht, dass das frühere landesweite Kriegsgeschehen unverändert fortdauert, aber auch nicht, dass es keine bewaffneten Kämpfe mehr gibt.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [UN-Generalsekretär: Lagebericht Afghanistan](https://digitallibrary.un.org/record/4127934/files/A_81_363--S_2026_724-EN.pdf) · A/81/363–S/2026/724, September 2026: grenzüberschreitende Feindseligkeiten und zivile Opfer.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. UN-Bericht über Kämpfe und zivile Folgen.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0034
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Deutschland habe kein geregeltes System zur Einwanderung qualifizierter Arbeitskräfte.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:35:23–00:35:36](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2123s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Ob die Regeln wirksam oder attraktiv genug sind, ist eine politische Bewertung. Entgegen der Darstellung eines fehlenden Systems gibt es Aufenthaltstitel für Fachkräfte mit beruflicher oder akademischer Ausbildung und als weiteren Weg die Chancenkarte, für die unter bestimmten Voraussetzungen ein Punktesystem gilt.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Aufenthaltsgesetz §§ 18a und 18b](https://www.gesetze-im-internet.de/aufenthg_2004/BJNR195010004.html) · Aufenthaltserlaubnis für Fachkräfte mit beruflicher oder akademischer Ausbildung.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Aufenthaltserlaubnisse für qualifizierte Arbeit.
+
+- [Aufenthaltsgesetz § 20a](https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html) · Chancenkarte mit anderem Zugang als Asyl; ein Zugangsweg verwendet ein Punktesystem.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Gesetzlicher Auswahlweg mit Punkten.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+[Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)
