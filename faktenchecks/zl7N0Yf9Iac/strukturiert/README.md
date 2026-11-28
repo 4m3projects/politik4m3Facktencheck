@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
-**Abdeckung: Teilbestand.** Teilbestand: 37 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+**Abdeckung: Teilbestand.** Teilbestand: 38 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 Stand: 2026-11-28 · Video: zl7N0Yf9Iac
 
@@ -12,12 +12,12 @@ Stand: 2026-11-28 · Video: zl7N0Yf9Iac
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 37
-- Abgeschlossen: 30
-- Offen (noch nicht geprueft): 7
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 38
+- Abgeschlossen: 33
+- Offen (noch nicht geprueft): 5
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 37
+- Erfasste Behauptungsvorkommen: 38
 - Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 0
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 0
@@ -30,16 +30,16 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 28 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 31 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 8 | 28.6 % |
+| Belegt | 10 | 32.3 % |
 | Teilweise belegt | 0 | 0.0 % |
-| Irreführend / Kontext fehlt | 13 | 46.4 % |
-| Widerlegt | 7 | 25.0 % |
+| Irreführend / Kontext fehlt | 14 | 45.2 % |
+| Widerlegt | 7 | 22.6 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 2 | nicht anwendbar |
 
@@ -53,12 +53,12 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 35. Ohne verlaessliche Personenzuordnung: 35.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 36. Ohne verlaessliche Personenzuordnung: 36.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 35; mit unsicherem eigenem Aussagebezug: 35. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 36; mit unsicherem eigenem Aussagebezug: 36. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 35, Aussagebezug 37 Vorkommen.
+- Plausibel: Sprecherzuordnung 36, Aussagebezug 38 Vorkommen.
 - Ungeklärt: Sprecherzuordnung 2, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |

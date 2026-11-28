@@ -1,6 +1,6 @@
 # Kapitel 03: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 37 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 38 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -8,9 +8,9 @@ Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 37 e
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Die Zahl der Ausreisepflichtigen liege zwischen rund 200.000 und 250.000.
+**Eigene Beschreibung:** In Deutschland seien ungefähr eine Viertelmillion Menschen ausreisepflichtig.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -29,7 +29,7 @@ Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Pos
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die Bundesregierung weist zum Stichtag 30. September 2026 allein 200.601 geduldete Personen aus. Das ist noch nicht die Zahl sämtlicher Ausreisepflichtiger. Für die genannte Spanne wird die bundesweite Gesamtzahl mit und ohne Duldung am selben Stichtag benötigt.
+Für die vollziehbare Ausreisepflicht stützt die Registerauskunft diese gerundete Größenordnung: 258.845 Personen am 30. Juni 2026, darunter 199.271 mit Duldung. Für den 30. September 2026 nennt WELT unter Berufung auf das Bundesinnenministerium 256.873 Personen insgesamt; die gesonderte Antwort der Bundesregierung nennt 200.601 Geduldete. Beide Gesamtzahlen liegen etwas über 250.000. Die Einordnung gilt für die ausdrückliche Näherung und nicht für eine Obergrenze von 250.000. Geduldete sind Teil dieser Gesamtgruppe, nicht zusätzlich hinzuzurechnen.
 
 Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
 
@@ -51,9 +51,15 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 - [Aufenthaltsgesetz § 60a](https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html) · Aussetzung der Abschiebung; Abs. 3 zur fortbestehenden Ausreisepflicht.
   Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Ausreisepflicht bleibt bei Duldung grundsätzlich unberührt.
 
+- [Bundesregierung: Ausreisepflicht laut AZR im Juni 2026](https://dserver.bundestag.de/btd/21/081/2108186.pdf#page=7) · BT-Drs. 21/8186, Antwort 14, bundesweite Registerauskunft zum 30. Juni 2026.
+  Quellenzugriff am 2026-11-28. Einschlägige Passage des Primärdokuments gelesen. Direkte bundesweite Gesamtzahl; Duldung ist Teilgruppe.
+
+- [WELT: Auskunft des Bundesinnenministeriums zum September-Stichtag](https://www.welt.de/politik/deutschland/article6ae2fe9521fd087fed7ee577/abschiebung-ausgesetzt-zahl-der-geduldeten-in-deutschland-steigt-deutlich-an.html) · Artikel vom 29. Oktober 2026 mit dem dem BMI zugeschriebenen Stichtagswert.
+  Quellenzugriff am 2026-11-28. Ausdrücklich als mittelbar veröffentlichte Behördenauskunft gelesen; kein eigener Registerauszug. Näheres Stichtagsdatum, Gesamtzahl über WELT mit Zuschreibung an das BMI.
+
 ### Offene Fragen und Unsicherheiten
 
-- Bundesweiten AZR-Gesamtwert einschließlich Ausreisepflichtiger ohne Duldung und abweichende Angaben zu Teilgruppen abgleichen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ## zl7N0Yf9Iac-A0005
 

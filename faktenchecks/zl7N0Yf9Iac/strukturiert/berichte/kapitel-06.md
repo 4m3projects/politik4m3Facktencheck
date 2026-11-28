@@ -1,6 +1,6 @@
 # Kapitel 06: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 37 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 38 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -200,9 +200,9 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Das Bundesverfassungsgericht habe in den 1990er-Jahren einen Euro-Austritt für den Fall mangelnder Stabilität ohne institutionelle Hindernisse eröffnet.
+**Eigene Beschreibung:** Das Bundesverfassungsgericht hielt eine Lösung aus der Währungsunion als letztes Mittel bei Scheitern der Stabilitätsgemeinschaft für denkbar.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -221,7 +221,7 @@ Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Pos
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die offizielle Verlautbarung zum Maastricht-Urteil ordnet die Währungsunion als Stabilitätsgemeinschaft ein. Davon zu trennen ist die Behauptung eines konkret verfügbaren Austrittsverfahrens. Artikel 50 regelt einen Austritt aus der EU, nicht einen bloßen Euro-Austritt bei fortdauernder EU-Mitgliedschaft.
+Die Entscheidungsgründe von 1993 (BVerfGE 89, 155, 204 f.) behandeln eine Lösung aus der Währungsunion bei einem Scheitern der Stabilitätsgemeinschaft ausdrücklich als letztes Mittel. Ein konkreter und heute verfügbarer Austrittsweg folgt daraus nicht; dieser weitergehende Schluss ist separat geprüft.
 
 Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
 
@@ -243,8 +243,71 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 - [Vertrag über die Europäische Union, Art. 50](https://eur-lex.europa.eu/eli/treaty/teu_2016/art_50/oj/deu) · Norm zum EU-Austritt, nicht eigenständiges Austrittsverfahren aus dem Euro.
   Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Vertragsnorm für den anderen Vorgang: EU-Austritt.
 
+- [BVerfG: Maastricht-Urteil vom 12. Oktober 1993, Entscheidungsgründe](https://www.servat.unibe.ch/dfr/bv089155.html) · BVerfGE 89, 155 (204 f.); Wiedergabe des Urteiltexts im Fallrechtsarchiv.
+  Quellenzugriff am 2026-11-28. Einschlägige Passage des Primärdokuments gelesen. Entscheidungsgründe, insbesondere Seite 204.
+
 ### Offene Fragen und Unsicherheiten
 
-- Von Weidel gemeinte Urteilsstelle mit vollständigen Entscheidungsgründen, heutiger Vertragslage und konkret behauptetem Verfahren abgleichen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0038
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Wenn der Euro keine Stabilitätswährung mehr sei, stehe einem deutschen Austritt aus dem Euroraum institutionell nichts im Weg.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:10:19–01:11:02](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=4219s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Sinngemäße Paraphrase, kein Originalzitat.
+
+Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Entscheidung von 1993 beschreibt einen Ausnahmefall beim Scheitern der Stabilitätsgemeinschaft. Sie nennt weder eine rechtliche Schwelle für dieses Scheitern noch ein Verfahren für einen einseitigen bloßen Euro-Austritt. Artikel 50 EUV regelt den Austritt aus der EU; Artikel 140 Absatz 3 AEUV regelt die unwiderrufliche Festlegung des Kurses bei Einführung des Euro, kein Verfahren für den isolierten Austritt. Die Wissenschaftlichen Dienste erläutern, dass ein isolierter einseitiger Austritt unionsrechtlich umstritten ist und das nationale Urteil diese Frage für die EU nicht entscheidet. Die Aussage macht aus dem Erwägen eines Ausnahmefalls einen Weg ohne institutionelle Hindernisse.
+
+Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+
+### Zugeordnete Quellen
+
+- [Originalvideo des WELT-Podcasts](https://www.youtube.com/watch?v=zl7N0Yf9Iac) · Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.
+  Quellenzugriff am 2026-11-28. Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text. Zuordnung von Titel, Kanal und Videolaufzeit.
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
+
+- [Bundesverfassungsgericht: Verlautbarung zum Maastricht-Urteil](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/1993/bvg93-039.html) · Offizielle Zusammenfassung des Urteils vom 12. Oktober 1993; Inhalt des Urteils von einer behaupteten konkreten Austrittsprozedur trennen.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Offizielle Erläuterung des Maastricht-Urteils.
+
+- [Vertrag über die Europäische Union, Art. 50](https://eur-lex.europa.eu/eli/treaty/teu_2016/art_50/oj/deu) · Norm zum EU-Austritt, nicht eigenständiges Austrittsverfahren aus dem Euro.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Vertragsnorm für den anderen Vorgang: EU-Austritt.
+
+- [BVerfG: Maastricht-Urteil vom 12. Oktober 1993, Entscheidungsgründe](https://www.servat.unibe.ch/dfr/bv089155.html) · BVerfGE 89, 155 (204 f.); Wiedergabe des Urteiltexts im Fallrechtsarchiv.
+  Quellenzugriff am 2026-11-28. Einschlägige Passage des Primärdokuments gelesen. Begrenzter Ausnahmefall ohne ausgearbeitetes Verfahren.
+
+- [Wissenschaftliche Dienste des Bundestages: Ausscheiden aus der Eurozone](https://www.bundestag.de/resource/blob/414520/WD-11-144-12-pdf.pdf) · WD 11 – 3000 – 144/12, Abschnitte 2.2.2.2 und 2.2.4; wissenschaftliche Ausarbeitung, kein bindendes Urteil.
+  Quellenzugriff am 2026-11-28. Einschlägige Passage des Primärdokuments gelesen. Unterscheidet nationale Entscheidung und unionsrechtliche Zulässigkeit, diskutiert verschiedene Rechtsauffassungen.
+
+- [Vertrag über die Arbeitsweise der EU: Artikel 140](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A12016E140) · Absatz 3: Verfahren bei Euro-Einführung und unwiderrufliche Festlegung des Umrechnungskurses.
+  Quellenzugriff am 2026-11-28. Einschlägige Passage des Vertragstexts gelesen. Festlegung des Umrechnungskurses bei Euro-Einführung, keine Verfahrensnorm für den isolierten Austritt.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

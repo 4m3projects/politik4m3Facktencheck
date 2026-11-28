@@ -1,6 +1,6 @@
 # Kapitel 05: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 37 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 38 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -125,7 +125,7 @@ Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Pos
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Das Bundestagsarchiv bestätigt den Beschluss vom Freitag, 13. November. Der Bundestagsbeschluss allein ist nicht mit Verkündung und Inkrafttreten gleichzusetzen.
+Das Bundestagsarchiv bestätigt den Beschluss vom Freitag, 13. November. Der Bundestagsbeschluss allein ist nicht mit Verkündung und Inkrafttreten gleichzusetzen. Die Berliner Senatskanzlei kündigte die zweite Beratung im Bundesrat für den 18. Dezember an. Die Vorschau belegt keine Entscheidung des Bundesrates.
 
 Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
 
@@ -146,6 +146,9 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 
 - [Bundesrat: Gesetzesbeschluss des Bundestags zur Nachrichtendienstreform](https://dserver.bundestag.de/brd/2026/0694-26.pdf) · BR-Drs. 694/26: Maßgaben, insbesondere zu §§ 59 und 60 BVerfSchG-E; keine Ausfertigung.
   Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Gesetzesbeschluss im Bundesratsverfahren.
+
+- [Berliner Senatskanzlei: Vorschau auf die Bundesratssitzung am 18. Dezember 2026](https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php) · Vorschau für die zweite Beratung der Nachrichtendienstreform (BR-Drs. 694/26); kein Beschluss.
+  Quellenzugriff am 2026-11-28. Einschlägige Passage des Primärdokuments gelesen. Zweite Beratung im Bundesrat am 18. Dezember angekündigt; keine Verkündung.
 
 ### Offene Fragen und Unsicherheiten
 

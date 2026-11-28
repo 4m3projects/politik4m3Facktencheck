@@ -11,7 +11,7 @@
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.",
-    "coverageNote": "Teilbestand: 37 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
+    "coverageNote": "Teilbestand: 38 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
   },
   "legacyPoints": [],
   "sources": [
@@ -358,6 +358,54 @@
       "details": "Offizielle Zusammenfassung des Urteils vom 12. Oktober 1993; Inhalt des Urteils von einer behaupteten konkreten Austrittsprozedur trennen.",
       "accessedOn": "2026-11-28",
       "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S044",
+      "title": "Bundesregierung: Ausreisepflicht laut AZR im Juni 2026",
+      "url": "https://dserver.bundestag.de/btd/21/081/2108186.pdf#page=7",
+      "details": "BT-Drs. 21/8186, Antwort 14, bundesweite Registerauskunft zum 30. Juni 2026.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Primärdokuments gelesen."
+    },
+    {
+      "id": "S045",
+      "title": "WELT: Auskunft des Bundesinnenministeriums zum September-Stichtag",
+      "url": "https://www.welt.de/politik/deutschland/article6ae2fe9521fd087fed7ee577/abschiebung-ausgesetzt-zahl-der-geduldeten-in-deutschland-steigt-deutlich-an.html",
+      "details": "Artikel vom 29. Oktober 2026 mit dem dem BMI zugeschriebenen Stichtagswert.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Ausdrücklich als mittelbar veröffentlichte Behördenauskunft gelesen; kein eigener Registerauszug."
+    },
+    {
+      "id": "S046",
+      "title": "BVerfG: Maastricht-Urteil vom 12. Oktober 1993, Entscheidungsgründe",
+      "url": "https://www.servat.unibe.ch/dfr/bv089155.html",
+      "details": "BVerfGE 89, 155 (204 f.); Wiedergabe des Urteiltexts im Fallrechtsarchiv.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Primärdokuments gelesen."
+    },
+    {
+      "id": "S047",
+      "title": "Wissenschaftliche Dienste des Bundestages: Ausscheiden aus der Eurozone",
+      "url": "https://www.bundestag.de/resource/blob/414520/WD-11-144-12-pdf.pdf",
+      "details": "WD 11 – 3000 – 144/12, Abschnitte 2.2.2.2 und 2.2.4; wissenschaftliche Ausarbeitung, kein bindendes Urteil.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Primärdokuments gelesen."
+    },
+    {
+      "id": "S048",
+      "title": "Berliner Senatskanzlei: Vorschau auf die Bundesratssitzung am 18. Dezember 2026",
+      "url": "https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php",
+      "details": "Vorschau für die zweite Beratung der Nachrichtendienstreform (BR-Drs. 694/26); kein Beschluss.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Primärdokuments gelesen."
+    },
+    {
+      "id": "S049",
+      "title": "Vertrag über die Arbeitsweise der EU: Artikel 140",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A12016E140",
+      "details": "Absatz 3: Verfahren bei Euro-Einführung und unwiderrufliche Festlegung des Umrechnungskurses.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Vertragstexts gelesen."
     }
   ],
   "speakers": [
@@ -561,10 +609,10 @@
       "chapter": 3,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Die Zahl der Ausreisepflichtigen liege zwischen rund 200.000 und 250.000.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die Bundesregierung weist zum Stichtag 30. September 2026 allein 200.601 geduldete Personen aus. Das ist noch nicht die Zahl sämtlicher Ausreisepflichtiger. Für die genannte Spanne wird die bundesweite Gesamtzahl mit und ohne Duldung am selben Stichtag benötigt.",
+      "description": "In Deutschland seien ungefähr eine Viertelmillion Menschen ausreisepflichtig.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Für die vollziehbare Ausreisepflicht stützt die Registerauskunft diese gerundete Größenordnung: 258.845 Personen am 30. Juni 2026, darunter 199.271 mit Duldung. Für den 30. September 2026 nennt WELT unter Berufung auf das Bundesinnenministerium 256.873 Personen insgesamt; die gesonderte Antwort der Bundesregierung nennt 200.601 Geduldete. Beide Gesamtzahlen liegen etwas über 250.000. Die Einordnung gilt für die ausdrückliche Näherung und nicht für eine Obergrenze von 250.000. Geduldete sind Teil dieser Gesamtgruppe, nicht zusätzlich hinzuzurechnen.",
       "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -587,11 +635,17 @@
         {
           "sourceId": "S005",
           "note": "Ausreisepflicht bleibt bei Duldung grundsätzlich unberührt."
+        },
+        {
+          "sourceId": "S044",
+          "note": "Direkte bundesweite Gesamtzahl; Duldung ist Teilgruppe."
+        },
+        {
+          "sourceId": "S045",
+          "note": "Näheres Stichtagsdatum, Gesamtzahl über WELT mit Zuschreibung an das BMI."
         }
       ],
-      "openQuestions": [
-        "Bundesweiten AZR-Gesamtwert einschließlich Ausreisepflichtiger ohne Duldung und abweichende Angaben zu Teilgruppen abgleichen."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "zl7N0Yf9Iac-O0004",
@@ -1460,7 +1514,7 @@
       "description": "Der Bundestag beschloss die Reform des Nachrichtendienstrechts am 13. November 2026.",
       "status": "Abgeschlossen",
       "verdict": "Belegt",
-      "reason": "Das Bundestagsarchiv bestätigt den Beschluss vom Freitag, 13. November. Der Bundestagsbeschluss allein ist nicht mit Verkündung und Inkrafttreten gleichzusetzen.",
+      "reason": "Das Bundestagsarchiv bestätigt den Beschluss vom Freitag, 13. November. Der Bundestagsbeschluss allein ist nicht mit Verkündung und Inkrafttreten gleichzusetzen. Die Berliner Senatskanzlei kündigte die zweite Beratung im Bundesrat für den 18. Dezember an. Die Vorschau belegt keine Entscheidung des Bundesrates.",
       "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -1483,6 +1537,10 @@
         {
           "sourceId": "S021",
           "note": "Gesetzesbeschluss im Bundesratsverfahren."
+        },
+        {
+          "sourceId": "S048",
+          "note": "Zweite Beratung im Bundesrat am 18. Dezember angekündigt; keine Verkündung."
         }
       ],
       "openQuestions": [],
@@ -2552,10 +2610,10 @@
       "chapter": 6,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Das Bundesverfassungsgericht habe in den 1990er-Jahren einen Euro-Austritt für den Fall mangelnder Stabilität ohne institutionelle Hindernisse eröffnet.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die offizielle Verlautbarung zum Maastricht-Urteil ordnet die Währungsunion als Stabilitätsgemeinschaft ein. Davon zu trennen ist die Behauptung eines konkret verfügbaren Austrittsverfahrens. Artikel 50 regelt einen Austritt aus der EU, nicht einen bloßen Euro-Austritt bei fortdauernder EU-Mitgliedschaft.",
+      "description": "Das Bundesverfassungsgericht hielt eine Lösung aus der Währungsunion als letztes Mittel bei Scheitern der Stabilitätsgemeinschaft für denkbar.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Entscheidungsgründe von 1993 (BVerfGE 89, 155, 204 f.) behandeln eine Lösung aus der Währungsunion bei einem Scheitern der Stabilitätsgemeinschaft ausdrücklich als letztes Mittel. Ein konkreter und heute verfügbarer Austrittsweg folgt daraus nicht; dieser weitergehende Schluss ist separat geprüft.",
       "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -2578,11 +2636,13 @@
         {
           "sourceId": "S042",
           "note": "Vertragsnorm für den anderen Vorgang: EU-Austritt."
+        },
+        {
+          "sourceId": "S046",
+          "note": "Entscheidungsgründe, insbesondere Seite 204."
         }
       ],
-      "openQuestions": [
-        "Von Weidel gemeinte Urteilsstelle mit vollständigen Entscheidungsgründen, heutiger Vertragslage und konkret behauptetem Verfahren abgleichen."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "zl7N0Yf9Iac-O0035",
@@ -2612,6 +2672,84 @@
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
       }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0038",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Wenn der Euro keine Stabilitätswährung mehr sei, stehe einem deutschen Austritt aus dem Euroraum institutionell nichts im Weg.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Entscheidung von 1993 beschreibt einen Ausnahmefall beim Scheitern der Stabilitätsgemeinschaft. Sie nennt weder eine rechtliche Schwelle für dieses Scheitern noch ein Verfahren für einen einseitigen bloßen Euro-Austritt. Artikel 50 EUV regelt den Austritt aus der EU; Artikel 140 Absatz 3 AEUV regelt die unwiderrufliche Festlegung des Kurses bei Einführung des Euro, kein Verfahren für den isolierten Austritt. Die Wissenschaftlichen Dienste erläutern, dass ein isolierter einseitiger Austritt unionsrechtlich umstritten ist und das nationale Urteil diese Frage für die EU nicht entscheidet. Die Aussage macht aus dem Erwägen eines Ausnahmefalls einen Weg ohne institutionelle Hindernisse.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S043",
+          "note": "Offizielle Erläuterung des Maastricht-Urteils."
+        },
+        {
+          "sourceId": "S042",
+          "note": "Vertragsnorm für den anderen Vorgang: EU-Austritt."
+        },
+        {
+          "sourceId": "S046",
+          "note": "Begrenzter Ausnahmefall ohne ausgearbeitetes Verfahren."
+        },
+        {
+          "sourceId": "S047",
+          "note": "Unterscheidet nationale Entscheidung und unionsrechtliche Zulässigkeit, diskutiert verschiedene Rechtsauffassungen."
+        },
+        {
+          "sourceId": "S049",
+          "note": "Festlegung des Umrechnungskurses bei Euro-Einführung, keine Verfahrensnorm für den isolierten Austritt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0038",
+          "startSeconds": 4219,
+          "endSeconds": 4262,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Das Urteil erörtert einen Ausnahmefall, aber kein Verfahren für einen einseitigen Austritt nur aus dem Euro."
     },
     {
       "id": "zl7N0Yf9Iac-A0036",
