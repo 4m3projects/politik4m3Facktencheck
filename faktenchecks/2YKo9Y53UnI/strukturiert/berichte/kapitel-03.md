@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erneute vollständige Lektüre des im Originalplayer angezeigten deutschen Textes von 00:01 bis zum letzten Eintrag 48:28; Textsichtung über alle Themenabschnitte, siehe ERFASSUNG_2026-11-24.md. Teilbestand: noch offene Sachrecherche, unsichere Rollen und Zeitmarken, keine bestätigten Sprecherstimmen. Playerlaufzeit 48:39 gegenüber übernommenen 48:43 ungeklärt; letzter Texteintrag enthält Abspann, genauer Schluss nicht kontrolliert. Eine zweite unabhängige Vollinventur und vollständiger Bild-/Tonabgleich fehlen. Erfasste Fakten, Fundstellen und abgeschlossene Prüfungen sind getrennte Zählungen; keine Gesamtvideostatistik.
 
-Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle.
+Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 achtzehn Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
 
 ## 2YKo9Y53UnI-A0009
 
@@ -55,10 +55,10 @@ Bewertungsuebergang: Erstbewertung oder offen gelassener Prüfpunkt durch ChatGP
 ### Zugeordnete Quellen
 
 - [Bundestag: Reform des Nachrichtendienstrechts beschlossen](https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530) · Deutscher Bundestag, 13.11.2026.
-  Quellenzugriff am 2026-11-24. Parlamentsbericht zu verabschiedeter Reform und Beispiel für zulässige aktive Maßnahmen gelesen; die juristischen Detailvoraussetzungen nicht vollständig anhand der Endgesetzfassung abgeglichen. Sachquelle für die in reason genau abgegrenzte Bewertung; Originalwortlaut nicht durch diese Quelle belegt.
+  Quellenzugriff am 2026-11-29. Parlamentsbericht zu verabschiedeter Reform und Beispiel für zulässige aktive Maßnahmen gelesen; die juristischen Detailvoraussetzungen nicht vollständig anhand der Endgesetzfassung abgeglichen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Sachquelle für die in reason genau abgegrenzte Bewertung; Originalwortlaut nicht durch diese Quelle belegt.
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
 
 - [Ausschuss verabschiedet Reform des Nachrichtendienstrechts](https://www.bundestag.de/presse/hib/kurzmeldungen-1232798) · Deutscher Bundestag, Parlamentsnachrichten, 11.11.2026, hib 922/2026.
   Quellenzugriff am 2026-11-24. Codex öffnete und las die Erläuterungen zu begrenzten aktiven Maßnahmen, Hackerinfrastruktur, fehlerhaften Bauteilen und Kontrollorganisation. Bericht zum Ausschussstand, keine vollständige juristische Endnormprüfung. Konkrete Beispiele und Bedingungen im Ausschussbericht selbst gelesen.
@@ -129,7 +129,7 @@ Bewertungsuebergang: Erstbewertung oder offen gelassener Prüfpunkt durch ChatGP
   Quellenzugriff am 2026-11-24. Amtliche öffentliche Erläuterung zu Unabhängigem Kontrollrat, Vorabkontrolle, Überwachungsgrenzen und Schutz von Heilberufen im BND-Gesetz gelesen. Keine vollständige Prüfung jeder Endnorm. Sachquelle für abgegrenzten überprüfbaren Tatsachenkern; Sprecher-/Wortlautbeleg ist Dritttranskript.
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
 
 - [Ausschuss verabschiedet Reform des Nachrichtendienstrechts](https://www.bundestag.de/presse/hib/kurzmeldungen-1232798) · Deutscher Bundestag, Parlamentsnachrichten, 11.11.2026, hib 922/2026.
   Quellenzugriff am 2026-11-24. Codex öffnete und las die Erläuterungen zu begrenzten aktiven Maßnahmen, Hackerinfrastruktur, fehlerhaften Bauteilen und Kontrollorganisation. Bericht zum Ausschussstand, keine vollständige juristische Endnormprüfung. Kontrollorganisation im selbst gelesenen Ausschussbericht.
@@ -193,7 +193,7 @@ Bewertungsuebergang: Erstbewertung oder offen gelassener Prüfpunkt durch ChatGP
   Quellenzugriff am 2026-11-24. Text der fachlichen Pressemitteilung geöffnet und gelesen: §22 BNDG wurde verbessert, beim Verfassungsschutz verblieben nach Kammerdarstellung Schutzlücken. Keine eigene Rechtsentscheidung. Sachquelle für abgegrenzten überprüfbaren Tatsachenkern; Sprecher-/Wortlautbeleg ist Dritttranskript.
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -237,13 +237,13 @@ Bewertungsuebergang: Neuer Prüfgegenstand durch Codex am 24.11.2026; keine frü
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Originalplayertext: Inhalt und ungefährer Zeitbezug, keine unabhängige Sachquelle.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Originalplayertext: Inhalt und ungefährer Zeitbezug, keine unabhängige Sachquelle.
 
 - [Bundesregierung: FAQ Reform des Nachrichtendienstrechts](https://www.bundesregierung.de/breg-de/aktuelles/bnd-nachrichtendienste-reform-2449400) · Bundesregierung, 13.11.2026.
   Quellenzugriff am 2026-11-24. Amtliche öffentliche Erläuterung zu Unabhängigem Kontrollrat, Vorabkontrolle, Überwachungsgrenzen und Schutz von Heilberufen im BND-Gesetz gelesen. Keine vollständige Prüfung jeder Endnorm. Quelle selbst geöffnet und im beschriebenen Umfang gelesen; trägt nur den jeweils abgegrenzten Sachbefund.
 
 - [Amtliches Protokoll der 109. Sitzung des Deutschen Bundestages](https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf) · Deutscher Bundestag, 13.11.2026, Tagesordnungspunkt 26, Seite 1.
-  Quellenzugriff am 2026-11-24. Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens. Quelle selbst geöffnet und im beschriebenen Umfang gelesen; trägt nur den jeweils abgegrenzten Sachbefund.
+  Quellenzugriff am 2026-11-29. Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Quelle selbst geöffnet und im beschriebenen Umfang gelesen; trägt nur den jeweils abgegrenzten Sachbefund.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -311,10 +311,10 @@ Bewertungsuebergang: Neuer Prüfgegenstand durch Codex am 24.11.2026; keine frü
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Originalplayertext: Inhalt und ungefährer Zeitbezug, keine unabhängige Sachquelle.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Originalplayertext: Inhalt und ungefährer Zeitbezug, keine unabhängige Sachquelle.
 
 - [Amtliches Protokoll der 109. Sitzung des Deutschen Bundestages](https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf) · Deutscher Bundestag, 13.11.2026, Tagesordnungspunkt 26, Seite 1.
-  Quellenzugriff am 2026-11-24. Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens. Quelle selbst geöffnet und im beschriebenen Umfang gelesen; trägt nur den jeweils abgegrenzten Sachbefund.
+  Quellenzugriff am 2026-11-29. Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Quelle selbst geöffnet und im beschriebenen Umfang gelesen; trägt nur den jeweils abgegrenzten Sachbefund.
 
 - [Parlamentsbericht zur Schlussberatung der Nachrichtendienstreform](https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1043) · Deutscher Bundestag, 13.11.2026. Seitenkopf: erster Änderungsantrag der Grünen; Abschnitt Debatte: Schlussberatung und Parteienpositionen.
   Quellenzugriff am 2026-11-24. Codex las den Debattenabschnitt einschließlich der getrennten Position der Grünen zu BND und BfV sowie ihrer Kritik an einzelnen Eingriffen. Die Abstimmungszahl im Seitenkopf gehört zum Änderungsantrag; Schlussabstimmung separat mit S026 abgeglichen. Quelle selbst geöffnet und im beschriebenen Umfang gelesen; trägt nur den jeweils abgegrenzten Sachbefund.
@@ -359,7 +359,7 @@ Bewertungsuebergang: Neuer Prüfgegenstand durch Codex am 24.11.2026; keine frü
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Originalplayertext: Inhalt und ungefährer Zeitbezug, keine unabhängige Sachquelle.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Originalplayertext: Inhalt und ungefährer Zeitbezug, keine unabhängige Sachquelle.
 
 - [Bundesregierung: FAQ Reform des Nachrichtendienstrechts](https://www.bundesregierung.de/breg-de/aktuelles/bnd-nachrichtendienste-reform-2449400) · Bundesregierung, 13.11.2026.
   Quellenzugriff am 2026-11-24. Amtliche öffentliche Erläuterung zu Unabhängigem Kontrollrat, Vorabkontrolle, Überwachungsgrenzen und Schutz von Heilberufen im BND-Gesetz gelesen. Keine vollständige Prüfung jeder Endnorm. Quelle selbst geöffnet und im beschriebenen Umfang gelesen; trägt nur den jeweils abgegrenzten Sachbefund.
@@ -381,7 +381,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Dobrindt habe die Reform mit äußeren und inneren Bedrohungen der Demokratie begründet.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -400,24 +400,31 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Parlamentsrede im offiziellen Protokoll prüfen; Begründung als Position des Ministers erfassen.
+Der amtliche Parlamentsbericht gibt Dobrindts Begründung mit Terrorismus, Extremismus, fremden Mächten und der Gefährdung der Demokratie wieder. Damit ist belegt, dass er die Reform so begründete. Ob jede neue Befugnis notwendig oder verhältnismäßig ist, folgt daraus nicht.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0078; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Parlamentsrede im offiziellen Protokoll prüfen; Begründung als Position des Ministers erfassen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg.
+
+- [Bundestag: Reform des Nachrichtendienstrechts beschlossen](https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530) · Deutscher Bundestag, 13.11.2026.
+  Quellenzugriff am 2026-11-29. Parlamentsbericht zu verabschiedeter Reform und Beispiel für zulässige aktive Maßnahmen gelesen; die juristischen Detailvoraussetzungen nicht vollständig anhand der Endgesetzfassung abgeglichen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Rededarstellung zur ersten und abschließenden Beratung erneut gelesen.
 
 ### Offene Fragen und Unsicherheiten
 
-- Parlamentsrede im offiziellen Protokoll prüfen; Begründung als Position des Ministers erfassen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen. Gepruefte Quellen: S024, S009. Ergebnis: Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen.
 
 ## 2YKo9Y53UnI-A0079
 
@@ -425,7 +432,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** AfD und Linke lehnten die Befugniserweiterung im Bundestag ab.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -444,24 +451,34 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Schlussabstimmung und Fraktionsreden im Parlamentsprotokoll lesen.
+Der Bundestagsbericht hält für die zweite Beratung die Ablehnung durch AfD und Die Linke fest. Das amtliche Protokoll bestätigt die Annahme des Gesamtentwurfs in dritter Beratung. Die Fraktionsposition zum Regierungsvorhaben ist von der Abstimmung über einzelne Änderungsanträge und eigene Reformvorschläge zu unterscheiden.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0079; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Schlussabstimmung und Fraktionsreden im Parlamentsprotokoll lesen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg.
+
+- [Bundestag: Reform des Nachrichtendienstrechts beschlossen](https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530) · Deutscher Bundestag, 13.11.2026.
+  Quellenzugriff am 2026-11-29. Parlamentsbericht zu verabschiedeter Reform und Beispiel für zulässige aktive Maßnahmen gelesen; die juristischen Detailvoraussetzungen nicht vollständig anhand der Endgesetzfassung abgeglichen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Fraktionspositionen bei der Gesetzesberatung.
+
+- [Amtliches Protokoll der 109. Sitzung des Deutschen Bundestages](https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf) · Deutscher Bundestag, 13.11.2026, Tagesordnungspunkt 26, Seite 1.
+  Quellenzugriff am 2026-11-29. Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Gesamtbeschluss vom 13.11.2026.
 
 ### Offene Fragen und Unsicherheiten
 
-- Schlussabstimmung und Fraktionsreden im Parlamentsprotokoll lesen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen. Gepruefte Quellen: S024, S009, S026. Ergebnis: Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen.
 
 ## 2YKo9Y53UnI-A0080
 
@@ -499,7 +516,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -569,7 +586,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -613,7 +630,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 - [Ausschuss verabschiedet Reform des Nachrichtendienstrechts](https://www.bundestag.de/presse/hib/kurzmeldungen-1232798) · Deutscher Bundestag, Parlamentsnachrichten, 11.11.2026, hib 922/2026.
   Quellenzugriff am 2026-11-24. Codex öffnete und las die Erläuterungen zu begrenzten aktiven Maßnahmen, Hackerinfrastruktur, fehlerhaften Bauteilen und Kontrollorganisation. Bericht zum Ausschussstand, keine vollständige juristische Endnormprüfung. Am 24.11.2026 selbst gelesene Sachquelle; Reichweite und Einschränkungen in der Begründung.
@@ -674,7 +691,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 - [Ausschuss verabschiedet Reform des Nachrichtendienstrechts](https://www.bundestag.de/presse/hib/kurzmeldungen-1232798) · Deutscher Bundestag, Parlamentsnachrichten, 11.11.2026, hib 922/2026.
   Quellenzugriff am 2026-11-24. Codex öffnete und las die Erläuterungen zu begrenzten aktiven Maßnahmen, Hackerinfrastruktur, fehlerhaften Bauteilen und Kontrollorganisation. Bericht zum Ausschussstand, keine vollständige juristische Endnormprüfung. Am 24.11.2026 selbst gelesene Sachquelle; Reichweite und Einschränkungen in der Begründung.
@@ -722,7 +739,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 - [Ausschuss verabschiedet Reform des Nachrichtendienstrechts](https://www.bundestag.de/presse/hib/kurzmeldungen-1232798) · Deutscher Bundestag, Parlamentsnachrichten, 11.11.2026, hib 922/2026.
   Quellenzugriff am 2026-11-24. Codex öffnete und las die Erläuterungen zu begrenzten aktiven Maßnahmen, Hackerinfrastruktur, fehlerhaften Bauteilen und Kontrollorganisation. Bericht zum Ausschussstand, keine vollständige juristische Endnormprüfung. Am 24.11.2026 selbst gelesene Sachquelle; Reichweite und Einschränkungen in der Begründung.
@@ -770,7 +787,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 - [Bundesregierung: FAQ Reform des Nachrichtendienstrechts](https://www.bundesregierung.de/breg-de/aktuelles/bnd-nachrichtendienste-reform-2449400) · Bundesregierung, 13.11.2026.
   Quellenzugriff am 2026-11-24. Amtliche öffentliche Erläuterung zu Unabhängigem Kontrollrat, Vorabkontrolle, Überwachungsgrenzen und Schutz von Heilberufen im BND-Gesetz gelesen. Keine vollständige Prüfung jeder Endnorm. Am 24.11.2026 selbst gelesene Sachquelle; Reichweite und Einschränkungen in der Begründung.
@@ -815,7 +832,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 - [Ausschuss verabschiedet Reform des Nachrichtendienstrechts](https://www.bundestag.de/presse/hib/kurzmeldungen-1232798) · Deutscher Bundestag, Parlamentsnachrichten, 11.11.2026, hib 922/2026.
   Quellenzugriff am 2026-11-24. Codex öffnete und las die Erläuterungen zu begrenzten aktiven Maßnahmen, Hackerinfrastruktur, fehlerhaften Bauteilen und Kontrollorganisation. Bericht zum Ausschussstand, keine vollständige juristische Endnormprüfung. Am 24.11.2026 selbst gelesene Sachquelle; Reichweite und Einschränkungen in der Begründung.
@@ -863,7 +880,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -905,7 +922,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 - [Bundestagswahl 2025 – endgültiges Ergebnis](https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html) · Die Bundeswahlleiterin, Wahl vom 23.02.2025; endgültiges amtliches Ergebnis.
   Quellenzugriff am 2026-11-24. Ergebnistabelle selbst gelesen; FDP 4,3 Prozent der Zweitstimmen. Am 24.11.2026 selbst gelesene Sachquelle; Reichweite und Einschränkungen in der Begründung.
@@ -953,7 +970,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -997,7 +1014,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1041,7 +1058,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1085,7 +1102,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1099,7 +1116,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Geheimdienstbeschäftigte unterliegen auch im privaten Umfeld weitreichender beruflicher Verschwiegenheit.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -1118,23 +1135,30 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Öffentliche Hinweise zur Bewerbung und gesetzliche Verschwiegenheitspflichten lesen.
+Das Bundesverwaltungsgericht beschreibt eine gesteigerte Verschwiegenheitspflicht für BND-Bedienstete. Dienstlich geschützte Informationen dürfen daher auch im privaten Umfeld nicht beliebig weitergegeben werden. Daraus folgt weder ein Verbot sämtlicher Gespräche über den Beruf noch, dass alle Beschäftigten ihre Arbeitsstelle gegenüber jeder nahestehenden Person geheim halten müssen.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0093; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Öffentliche Hinweise zur Bewerbung und gesetzliche Verschwiegenheitspflichten lesen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg.
+
+- [BVerwG: Urteil 2 A 19.21](https://www.bverwg.de/020323U2A19.21.0) · Bundesverwaltungsgericht, 02.03.2023, besonders Randnummern 36 und 48.
+  Quellenzugriff am 2026-11-29. Amtliche Gründe zur gesteigerten Verschwiegenheit beim BND gelesen. § 67 BBG war gesondert nicht abrufbar; deshalb keine vollständige aktuelle Normprüfung behauptet. Randnummer 48: besonderer Geheimnisschutz im Nachrichtendienst.
 
 ### Offene Fragen und Unsicherheiten
 
-- Öffentliche Hinweise zur Bewerbung und gesetzliche Verschwiegenheitspflichten lesen.
+- Aktuelle Einzelnorm und konkrete Ausnahmen bei einer weitergehenden rechtlichen Detailprüfung nachlesen.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen. Gepruefte Quellen: S024, S057. Ergebnis: Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

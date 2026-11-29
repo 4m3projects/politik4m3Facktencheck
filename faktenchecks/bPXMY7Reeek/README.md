@@ -37,3 +37,7 @@ Zwei bislang offene Aussagen wurden anhand der Video-Untertitel und externer Ori
 - [Zentrale Daten](strukturiert/aussagen.json)
 
 Nur eigene Paraphrasen und Begründungen werden veröffentlicht. Fremdquellen bleiben extern. Eine Speicherung oder bestandene technische Prüfung bedeutet keine Sachverifikation.
+
+## Statusabgleich am 29. November 2026 (Codex)
+
+Die Webseiten-Metadaten führen den bereits im Bericht ausgewiesenen Stand nun ebenfalls als Teilbestand geprüft. Die sieben offenen Sachprüfungen bleiben offen; keine Sachbewertung oder Prüfstichtag wurde durch diesen Metadatenabgleich geändert.

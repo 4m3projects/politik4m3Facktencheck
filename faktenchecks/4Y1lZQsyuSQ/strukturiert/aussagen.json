@@ -5,13 +5,13 @@
     "videoId": "4Y1lZQsyuSQ",
     "videoUrl": "https://www.youtube.com/watch?v=4Y1lZQsyuSQ",
     "durationSeconds": 3297,
-    "asOf": "2026-11-26",
+    "asOf": "2026-11-29",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "Kai: Das deutsche Transkript im YouTube-Originalplayer geprüft. Belegte Einzelstellen bis zum Schlussteil, keine gesonderte Bild-/Tonprüfung. Bewertungsstichtag 18.05.2019 (Aufnahmedatum nicht gesichert); spätere Erkenntnisse werden separat behandelt.",
-    "coverageNote": "Achter Teilbestand: Erbschaft und Vermögensaufbau eingeordnet; die verbundene Stelle zu Wetterextremen, Schäden und Binnenvertreibungen in drei Aussagen getrennt. Keine durchgehende Erfassung, Gesamtfehlerzahl oder vollständige audiovisuelle Prüfung."
+    "researchNote": "Kai: Deutsches Transkript im YouTube-Originalplayer und einzelne archivierte Videostandbilder geprüft. Kein vollständiger Bild- oder Tonabgleich. Bewertungsstichtag 18.05.2019 (Aufnahmedatum nicht gesichert); spätere Sachentwicklungen sind davon getrennt.",
+    "coverageNote": "Achter Teilbestand mit vertiefter Quellenprüfung zu Einblendungen und Erbschaft. Keine durchgehende Erfassung, Gesamtfehlerzahl oder vollständige audiovisuelle Prüfung."
   },
   "speakers": [
     {
@@ -573,6 +573,30 @@
       "details": "Weltweite Neuzählung für 2018: 28 Mio. Binnenvertreibungen, davon 10,8 Mio. durch Konflikt und Gewalt, rund 17,2 Mio. durch Katastrophen insgesamt. Unterscheidet Ereignisse und vertriebene Menschen.",
       "accessBasis": "Originalstudie, Originalbericht oder veröffentlichte Originaldaten mit Bezugsgrößen geprüft.",
       "accessedOn": "2026-11-26"
+    },
+    {
+      "id": "S070",
+      "title": "Climate Thinking (Universität Kassel) – Rezos Einblendungen",
+      "url": "https://www.climate-thinking.de/index.php?title=Die_Zerst%C3%B6rung_der_CDU_%E2%80%93_Einblendungen",
+      "details": "Nachträgliche audiovisuelle Untersuchung des Videos von 2019. Dokumentiert das Nachschlagesystem anhand des verlinkten Dokuments mit 252 Einträgen und eines W5-Standbilds bei 02:45.",
+      "accessBasis": "Methodikabschnitt zu Quellenangaben und archiviertes Standbild geprüft.",
+      "accessedOn": "2026-11-29"
+    },
+    {
+      "id": "S071",
+      "title": "Sozi-Stunde bei Herrn Griesar – Rezo redet über Armut in Deutschland (29.10.2019)",
+      "url": "https://sozialkunde.jimdofree.com/2019/10/29/sozistunde-11153-rezo-redet-%C3%BCber-armut-in-deutschland/",
+      "details": "Zeitgenössische Wiedergabe des Auszugs W1–W11; archivierte Videostandbilder mit eingeblendeten Kürzeln W2 bei 02:33 und W5 bei 02:54.",
+      "accessBasis": "Kürzel in den Standbildern und Zieladressen der Quellenliste gegengeprüft.",
+      "accessedOn": "2026-11-29"
+    },
+    {
+      "id": "S072",
+      "title": "Brülhart, Dupertuis und Moreau (2018) – Inheritance flows in Switzerland, 1911–2011, Abb. 7",
+      "url": "https://link.springer.com/article/10.1186/s41937-017-0012-9#Fig7",
+      "details": "Die Deutschland-Kurve zeigt modelliertes kumuliert ererbtes Vermögen als Anteil am gesamten Privatvermögen, nicht den Anteil der Menschen mit überwiegend ererbtem Reichtum.",
+      "accessBasis": "Originalartikel, Achse und Deutschland-Kurve mit dem Video-Standbild abgeglichen.",
+      "accessedOn": "2026-11-29"
     }
   ],
   "claims": [
@@ -727,23 +751,29 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Die Quellenliste bildet die Kürzel der Einblendungen ab.",
-      "status": "Offen",
-      "reason": "Die verlinkte Originalfassung ist derzeit nicht zugänglich; eine zeitgenössische Spiegelung ist gefunden, aber Einblendungen noch nicht einzeln abgeglichen.",
-      "assessmentBasis": "Kai; damaliger Wissensstand bis 18.05.2019. Originalplayer-Transkript, keine separate Bild-/Tonkontrolle.",
+      "status": "Abgeschlossen",
+      "reason": "Die audiovisuelle Untersuchung der Universität Kassel dokumentiert, dass Rezos verlinkte Liste Videokürzel auflöst. Die Stichprobe passt: Das sichtbare W2 bei 02:33 führt zum isw-Beitrag, W5 bei 02:54 zur Erbschaftsstudie. Das verlinkte Originaldokument ist heute nicht abrufbar. Geprüft ist das Zuordnungsprinzip, nicht jedes Kürzel oder die sachliche Tragfähigkeit aller verlinkten Quellen.",
+      "assessmentBasis": "Kai; damaliger Stand 18.05.2019. Originalplayer-Transkript und archivierte nachfolgende Video-Standbilder; kein gesonderter Tonabgleich des Ansagefensters.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung.",
-        "assessmentChange": "Ersterfassung durch Kai am 2026-11-26"
+        "assessmentChange": "29.11.2026, Kai: Zuordnungsprinzip anhand archivierter Videoeinblendungen und der Kasseler Analyse belegt."
       },
       "sourceRefs": [
         {
           "sourceId": "S016",
           "note": "Fundstelle in den deutschen Originalplayer-Untertiteln."
+        },
+        {
+          "sourceId": "S070",
+          "note": "Audiovisuelle Analyse des Verweissystems."
+        },
+        {
+          "sourceId": "S071",
+          "note": "Zeitgenössischer Auszug; Videokürzel W2 und W5 im Bild und als Quellenverweise abgeglichen."
         }
       ],
-      "openQuestions": [
-        "Die verlinkte Originalfassung ist derzeit nicht zugänglich; eine zeitgenössische Spiegelung ist gefunden, aber Einblendungen noch nicht einzeln abgeglichen."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "4Y1lZQsyuSQ-O0004",
@@ -764,7 +794,8 @@
         }
       ],
       "relations": [],
-      "verdict": null
+      "verdict": "Belegt",
+      "shortReason": "Die Zuordnung der eingeblendeten Kürzel ist in Stichproben nachweisbar; kein Vollabgleich aller Quellen."
     },
     {
       "id": "4Y1lZQsyuSQ-A0005",
@@ -1012,12 +1043,12 @@
       "kind": "Tatsachenbehauptung",
       "description": "Die meisten reichen Menschen seien in erster Linie durch Erben oder Schenkungen statt eigener Arbeit reich geworden.",
       "status": "Abgeschlossen",
-      "reason": "Eine 2016 veröffentlichte DIW-Sondererhebung bei Haushalten mit mindestens einer Million Euro Geldvermögen zeigt: Gut drei Viertel der Befragten hatten schon eine Erbschaft oder Schenkung erhalten. Rund zwei Drittel bezeichneten die Übertragung als mindestens mit maßgeblich für den Vermögensaufbau. Damit stützt die Studie die Bedeutung von Übertragungen in ihrer Stichprobe. Da die Erhebung nicht repräsentativ ist und auch ein Mitgrund zählt, belegt sie nicht, dass die Mehrheit aller Reichen hauptsächlich oder statt eigener Arbeit dadurch reich wurde. Der Anteil von Erbschaften an einem Vermögenswert wäre wiederum eine andere Kennzahl.",
-      "assessmentBasis": "Kai; damaliger Wissensstand bis 18.05.2019. Originalplayer-Transkript, keine separate Bild-/Tonkontrolle.",
+      "reason": "Eine 2016 veröffentlichte DIW-Sondererhebung bei Haushalten mit mindestens einer Million Euro Geldvermögen zeigt: Gut drei Viertel der Befragten hatten schon eine Erbschaft oder Schenkung erhalten. Rund zwei Drittel bezeichneten die Übertragung als mindestens mit maßgeblich für den Vermögensaufbau. Damit stützt die Studie die Bedeutung von Übertragungen in ihrer Stichprobe. Da die Erhebung nicht repräsentativ ist und auch ein Mitgrund zählt, belegt sie nicht, dass die Mehrheit aller Reichen hauptsächlich oder statt eigener Arbeit dadurch reich wurde. Der Anteil von Erbschaften an einem Vermögenswert wäre wiederum eine andere Kennzahl. Der Abgleich mit Rezos eingeblendetem W5-Diagramm (02:54) bestätigt den Unterschied: Es zeigt den Deutschland-Ausschnitt aus Abb. 7 von Brülhart et al. Gemessen wird der Anteil historischer Erbschaften am gesamten Privatvermögen, nicht, wie viele reiche Menschen vor allem durch Erben oder Schenkungen reich wurden. Die Grafik trägt diesen Schluss nicht; daraus folgt aber nicht, dass die gegenteilige Behauptung erwiesen wäre.",
+      "assessmentBasis": "Kai; damaliger Wissensstand bis 18.05.2019. Originalplayer-Transkript und archiviertes Videostandbild bei 02:54; kein separater Tonabgleich.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung.",
-        "assessmentChange": "26.11.2026, Kai: zeitgenössische Quellen und Bezugsgrößen geprüft."
+        "assessmentChange": "29.11.2026, Kai: W5 direkt abgeglichen, Bezugsgrößenfehler als Irreführend / Kontext fehlt eingeordnet."
       },
       "sourceRefs": [
         {
@@ -1027,6 +1058,14 @@
         {
           "sourceId": "S066",
           "note": "Nicht repräsentative Stichprobe und subjektive Einschätzung „(mit) maßgeblich“."
+        },
+        {
+          "sourceId": "S071",
+          "note": "Archiviertes W5-Standbild bei 02:54 zeigt die Deutschland-Kurve."
+        },
+        {
+          "sourceId": "S072",
+          "note": "Abb. 7: Ererbtes Vermögen relativ zum gesamten Privatvermögen, keine Personenzählung."
         }
       ],
       "openQuestions": [],
@@ -1044,14 +1083,14 @@
           "role": "Behauptung",
           "roleStatus": "Plausibel",
           "roleBasis": "Eigene Darstellung des Moderators; erkennbare Fremdzitate nicht als Rezos Aussage gezählt.",
-          "note": "Suchfenster; noch kein unabhängiger Bild- und Tonabgleich.",
+          "note": "Suchfenster aus Untertiteln; W5 und die Deutschland-Kurve sind in einem archivierten Bild bei 02:54 sichtbar. Kein Tonabgleich.",
           "timeBasis": "Zeitmarken aus deutschem Originalplayer-Transkript.",
           "timeHistory": []
         }
       ],
       "relations": [],
-      "verdict": "Teilweise belegt",
-      "shortReason": "Viele Befragte nannten Erbschaften als wichtigen Grund; die Studie belegt weder eine Mehrheit aller Reichen noch Erbschaft statt Arbeit."
+      "verdict": "Irreführend / Kontext fehlt",
+      "shortReason": "Die eingeblendete Grafik misst Vermögen, nicht Personen; auch die DIW-Stichprobe belegt die behauptete Mehrheit nicht."
     },
     {
       "id": "4Y1lZQsyuSQ-A0011",
