@@ -80,6 +80,16 @@ async function step(name, fn) {
     });
   }
 
+  await step('Themenseite lädt nur Übersichtsdaten und zeigt dieselben Ampeln wie mit Volldaten', async () => {
+    const topic = JSON.parse(fs.readFileSync(path.join(dir, 'daten', 'wissen.json'), 'utf8')).topics?.find(t => t.id === 'geschlecht/selbstbestimmungsgesetz') ? '#/thema/geschlecht/selbstbestimmungsgesetz' : '#/themen';
+    requests.length = 0;
+    await open(url, topic);
+    assert.deepEqual(requests.filter(u => /\/daten\/[^/]+\/strukturiert\//.test(u)), [], 'keine vollständigen Aussagedateien');
+    const fast = await html();
+    await open(legacyUrl, topic);
+    assert.equal(fast, await html());
+  });
+
   await step('Videoseite: Details erst beim Öffnen aufgebaut, Inhalt vollständig', async () => {
     await open(url, '#/video/' + VIDEO);
     const pending = await page.locator('#claims details[data-claim-body="pending"]').count();
