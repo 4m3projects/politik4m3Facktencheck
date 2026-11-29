@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erneute vollständige Lektüre des im Originalplayer angezeigten deutschen Textes von 00:01 bis zum letzten Eintrag 48:28; Textsichtung über alle Themenabschnitte, siehe ERFASSUNG_2026-11-24.md. Teilbestand: noch offene Sachrecherche, unsichere Rollen und Zeitmarken, keine bestätigten Sprecherstimmen. Playerlaufzeit 48:39 gegenüber übernommenen 48:43 ungeklärt; letzter Texteintrag enthält Abspann, genauer Schluss nicht kontrolliert. Eine zweite unabhängige Vollinventur und vollständiger Bild-/Tonabgleich fehlen. Erfasste Fakten, Fundstellen und abgeschlossene Prüfungen sind getrennte Zählungen; keine Gesamtvideostatistik.
 
-Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 achtzehn Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
+Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 24 Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
 
 ## 2YKo9Y53UnI-A0001
 
@@ -1062,7 +1062,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Russlands Wirtschaftsleistung bleibt deutlich hinter den USA und China zurück.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -1081,24 +1081,31 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen.
+In der am Prüftag abgerufenen Weltbankreihe beträgt das nominale BIP 2025 rund 2,56 Billionen US-Dollar für Russland, 19,50 für China und 30,77 für die USA. Auch 2024 ist der Abstand groß. Damit ist der Größenvergleich beim BIP zu laufenden Wechselkursen gestützt. Er sagt nichts über militärische Macht oder einzelne Industrien; Kaufkraftbereinigung verändert Größen und Rangfolge. Die Reihe ist kein gesicherter historischer Abrufstand vom Aufnahmetag.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0039; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg.
+
+- [Weltbank: World Development Indicators, BIP in laufenden US-Dollar](https://databank.worldbank.org/reports.aspx?country=RUS%2CCHN%2CUSA&series=NY.GDP.MKTP.CD&source=2) · Jahreswerte 2024 und 2025 für Russland, China und USA; am 29.11.2026 abrufbare Reihe.
+  Quellenzugriff am 2026-11-29. Tabellenkopf, Einheit NY.GDP.MKTP.CD und alle drei Länderzeilen gelesen. Zahlen können gegenüber früheren Veröffentlichungen revidiert sein; kein Archivstand vom Aufnahmetag. Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage.
 
 ### Offene Fragen und Unsicherheiten
 
-- Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Vergleich derselben Weltbank-Jahresreihe und derselben Einheit statt Vermischung nominaler und kaufkraftbereinigter Werte. Gepruefte Quellen: S024, S067. Ergebnis: Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation.
 
 ## 2YKo9Y53UnI-A0040
 
@@ -1326,7 +1333,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Nvidia-Chips seien trotz US-Ausfuhrbeschränkungen nach China gelangt.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -1345,24 +1352,31 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen.
+Der allgemeine Kern ist amtlich dokumentiert: Das US-Justizministerium berichtet über Hsus und Hao Globals Schuldeingeständnisse sowie tatsächlich nach China und Hongkong gelieferte H100-/H200-GPUs trotz Exportbeschränkungen. Lieferungen und vereitelte Versuche werden getrennt genannt. Das bestätigt keinen unbewiesenen Megaspeed-Vorgang und keine persönliche Beteiligung Jensen Huangs.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0045; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg.
+
+- [US-Justizministerium: Operation Gatekeeper](https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network) · 08.12.2025, aktualisiert 09.12.2025; Schuldeingeständnis von Hsu und Hao Global am 10.10.2025.
+  Quellenzugriff am 2026-11-29. Behördenmitteilung einschließlich der Absätze zu tatsächlichen Lieferungen, Exportversuchen und gesonderten Beschuldigungen gelesen. Keine eigene Einsicht in sämtliche Verfahrensakten. Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage.
 
 ### Offene Fragen und Unsicherheiten
 
-- Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Amtliche Mitteilung zu Exporten mit Schuldeingeständnis gelesen; abgeschlossene Lieferungen von Vorwürfen und Exportversuchen getrennt. Gepruefte Quellen: S024, S068. Ergebnis: Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation.
 
 ## 2YKo9Y53UnI-A0046
 
@@ -1370,7 +1384,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Megaspeed spiele bei den mutmaßlichen Chip-Umleitungen eine wesentliche Rolle.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -1389,24 +1403,34 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen.
+Eine zentrale Stellung im untersuchten Verdachtskomplex ist belegt: Die Ministerien nennen Megaspeed als Gegenstand einer seit 2024 laufenden Exportkontrollermittlung, einschließlich Vor-Ort-Prüfung 2025. Das Unternehmen bestätigt eine BIS-Kontrolle und erklärt Kooperationsbereitschaft. Eine tatsächlich nachgewiesene Umleitung oder schuldhafte Beteiligung folgt daraus nicht. Die Bewertung gilt deshalb dem Verdachts- und Ermittlungsbezug, nicht feststehender Täterschaft.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0046; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Teilweise belegt. Frühere Begründung: Noch nicht geprüft – Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg.
+
+- [US-Handels- und Justizministerium: Megaspeed-Ermittlung](https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation) · 17.11.2026, aktualisiert 18.11.2026; Ermittlungsbeginn 2024 und Vor-Ort-Kontrolle Juni 2025.
+  Quellenzugriff am 2026-11-29. Gesamte amtliche Mitteilung gelesen. Belegt den behördlich mitgeteilten Ermittlungsstand, keinen rechtskräftigen Schuldnachweis. Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage.
+
+- [Megaspeed: Stellungnahme zu Exportkontrollen](https://megaspeed.ai/) · Datierte Unternehmensstellungnahme vom 12.11.2026 auf der Startseite.
+  Quellenzugriff am 2026-11-29. Abschnitt zur behördlichen Kontrolle und angekündigten eigenen Compliance-Prüfung gelesen. Parteidarstellung, keine unabhängige Entlastung. Datierte Selbstauskunft als Gegenposition zur laufenden Ermittlung.
 
 ### Offene Fragen und Unsicherheiten
 
-- Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Codex): Amtlichen Ermittlungsstand und zeitgenössische Unternehmensreaktion getrennt gelesen; Gegenposition berücksichtigt. Gepruefte Quellen: S024, S069, S071. Ergebnis: Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation.
 
 ## 2YKo9Y53UnI-A0047
 

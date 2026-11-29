@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erneute vollständige Lektüre des im Originalplayer angezeigten deutschen Textes von 00:01 bis zum letzten Eintrag 48:28; Textsichtung über alle Themenabschnitte, siehe ERFASSUNG_2026-11-24.md. Teilbestand: noch offene Sachrecherche, unsichere Rollen und Zeitmarken, keine bestätigten Sprecherstimmen. Playerlaufzeit 48:39 gegenüber übernommenen 48:43 ungeklärt; letzter Texteintrag enthält Abspann, genauer Schluss nicht kontrolliert. Eine zweite unabhängige Vollinventur und vollständiger Bild-/Tonabgleich fehlen. Erfasste Fakten, Fundstellen und abgeschlossene Prüfungen sind getrennte Zählungen; keine Gesamtvideostatistik.
 
-Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 achtzehn Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
+Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 24 Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
 
 ## 2YKo9Y53UnI-A0012
 
@@ -1874,7 +1874,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Eine Forbes-Darstellung über Usmanows Verhältnis zu Putin floss in die EU-Listungsbegründung ein.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -1893,24 +1893,34 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen.
+Das EuG führt den Forbes-Beitrag vom 2. Februar 2022 in Rn. 100 als Teil der ersten Belegakte auf. Rn. 174 bestätigt diesen Zusammenhang. Damit ist die Verwendung als Listungsbeleg dokumentiert; daraus folgt keine Bestätigung sämtlicher Artikelbehauptungen.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0127; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg.
+
+- [EuG: Usmanov gegen Rat, T-1117/23 – Wiedergabe bei lagen.nu](https://lagen.nu/celex/62023TJ1117) · Urteil vom 03.09.2025, ECLI:EU:T:2025:810; insbesondere Rn. 100, 155 und 173–181.
+  Quellenzugriff am 2026-11-29. Genannte Randnummern im wiedergegebenen Gerichtsentscheid gelesen; Primärentscheidung über Drittanbieter. Amtliche EUR-Lex-HTML-Fassung durch JavaScript-/Roboterprüfung nicht zugänglich, PDF-Abruf ebenfalls fehlgeschlagen. Tatsächlich gelesene Ersatzquelle ist diese Entscheidungswiedergabe; keine Einsicht in den vollständigen Hamburger Prozess. EuG-Urteil über Drittanbieter gelesen; begrenzte Aussage zur Belegakte beziehungsweise zum Verbreitungsverbot.
+
+- [EuG: T-1117/23 – amtlicher EUR-Lex-Nachweis](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A62023TJ1117) · Urteil vom 03.09.2025; amtliche Dokumentidentifikation.
+  Quellenzugriff am 2026-11-29. Erfolgloser Abrufversuch am 29.11.2026: JavaScript-/Roboterprüfung statt Entscheidungstext; auch englische HTML-/PDF-Varianten nicht zugänglich. Kein Sachbeleg aus diesem Abruf. Gelesene Ersatzquelle: S072. Erfolgloser Abrufversuch – kein Sachbeleg. Tatsächlich gelesen: Entscheidungswiedergabe S072.
 
 ### Offene Fragen und Unsicherheiten
 
-- Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Gerichtliche Beschreibung der Belegakten und des späteren Hamburger Verfahrens gelesen; erfolglosen amtlichen Abruf getrennt dokumentiert. Gepruefte Quellen: S024, S072, S073. Ergebnis: Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation.
 
 ## 2YKo9Y53UnI-A0128
 
@@ -1918,7 +1928,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Das Landgericht Hamburg untersagte Forbes eine bestimmte Tatsachenbehauptung über Usmanow.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -1937,24 +1947,34 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen.
+Rn. 155 und 180 des EuG-Urteils bestätigen ein Hamburger Verbreitungsverbot vom 19. Januar 2024 zur behaupteten geschäftlichen Vertretung Putins. Festgestellt wird hier das Verbot, keine umfassende Entlastung Usmanows. Das EuG dokumentiert zugleich den damaligen Berufungsstand. Vollständige Hamburger Urteilsgründe und spätere Rechtskraft wurden nicht eingesehen.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0128; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg.
+
+- [EuG: Usmanov gegen Rat, T-1117/23 – Wiedergabe bei lagen.nu](https://lagen.nu/celex/62023TJ1117) · Urteil vom 03.09.2025, ECLI:EU:T:2025:810; insbesondere Rn. 100, 155 und 173–181.
+  Quellenzugriff am 2026-11-29. Genannte Randnummern im wiedergegebenen Gerichtsentscheid gelesen; Primärentscheidung über Drittanbieter. Amtliche EUR-Lex-HTML-Fassung durch JavaScript-/Roboterprüfung nicht zugänglich, PDF-Abruf ebenfalls fehlgeschlagen. Tatsächlich gelesene Ersatzquelle ist diese Entscheidungswiedergabe; keine Einsicht in den vollständigen Hamburger Prozess. EuG-Urteil über Drittanbieter gelesen; begrenzte Aussage zur Belegakte beziehungsweise zum Verbreitungsverbot.
+
+- [EuG: T-1117/23 – amtlicher EUR-Lex-Nachweis](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A62023TJ1117) · Urteil vom 03.09.2025; amtliche Dokumentidentifikation.
+  Quellenzugriff am 2026-11-29. Erfolgloser Abrufversuch am 29.11.2026: JavaScript-/Roboterprüfung statt Entscheidungstext; auch englische HTML-/PDF-Varianten nicht zugänglich. Kein Sachbeleg aus diesem Abruf. Gelesene Ersatzquelle: S072. Erfolgloser Abrufversuch – kein Sachbeleg. Tatsächlich gelesen: Entscheidungswiedergabe S072.
 
 ### Offene Fragen und Unsicherheiten
 
-- Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Gerichtliche Erwähnung und Bestätigung des Verbreitungsverbots gelesen; Reichweite gegenüber einer pauschalen Wahrheits- oder Entlastungsfeststellung begrenzt. Gepruefte Quellen: S024, S072, S073. Ergebnis: Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation.
 
 ## 2YKo9Y53UnI-A0129
 

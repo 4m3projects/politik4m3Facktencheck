@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erneute vollständige Lektüre des im Originalplayer angezeigten deutschen Textes von 00:01 bis zum letzten Eintrag 48:28; Textsichtung über alle Themenabschnitte, siehe ERFASSUNG_2026-11-24.md. Teilbestand: noch offene Sachrecherche, unsichere Rollen und Zeitmarken, keine bestätigten Sprecherstimmen. Playerlaufzeit 48:39 gegenüber übernommenen 48:43 ungeklärt; letzter Texteintrag enthält Abspann, genauer Schluss nicht kontrolliert. Eine zweite unabhängige Vollinventur und vollständiger Bild-/Tonabgleich fehlen. Erfasste Fakten, Fundstellen und abgeschlossene Prüfungen sind getrennte Zählungen; keine Gesamtvideostatistik.
 
-Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 achtzehn Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
+Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 24 Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
 
 ## 2YKo9Y53UnI-A0005
 
@@ -802,7 +802,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Megaspeed wird als Unternehmen mit Sitz in Singapur bezeichnet.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -821,24 +821,34 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Handelsregister oder überprüfbare Unternehmensunterlagen lesen.
+Die US-Ministerien ordnen Megaspeed Singapur zu. Dazu passt der auf der eigenen Kontaktseite genannte Hauptstandort in Singapur. Das stützt die knappe Standortangabe. Eine darüber hinausgehende Prüfung von Konzernstruktur, Eigentümern und allen Betriebsstätten ist damit nicht geleistet.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0067; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Handelsregister oder überprüfbare Unternehmensunterlagen lesen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg.
+
+- [US-Handels- und Justizministerium: Megaspeed-Ermittlung](https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation) · 17.11.2026, aktualisiert 18.11.2026; Ermittlungsbeginn 2024 und Vor-Ort-Kontrolle Juni 2025.
+  Quellenzugriff am 2026-11-29. Gesamte amtliche Mitteilung gelesen. Belegt den behördlich mitgeteilten Ermittlungsstand, keinen rechtskräftigen Schuldnachweis. Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage.
+
+- [Megaspeed: Kontakt und Hauptstandort](https://megaspeed.ai/contacts.html) · Kontaktseite, ohne sichtbares Veröffentlichungsdatum; Singapur als Hauptstandort.
+  Quellenzugriff am 2026-11-29. Kontaktangaben auf der Unternehmensseite gelesen. Selbstauskunft; kein vollständiger Handelsregisterauszug. Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage.
 
 ### Offene Fragen und Unsicherheiten
 
-- Handelsregister oder überprüfbare Unternehmensunterlagen lesen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Amtliche geografische Einordnung gegen die ausdrücklich als Selbstauskunft behandelte Unternehmensadresse geprüft. Gepruefte Quellen: S024, S069, S070. Ergebnis: Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation.
 
 ## 2YKo9Y53UnI-A0068
 

@@ -6,15 +6,15 @@ Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
 Stand: 2026-11-29 · Video: 2YKo9Y53UnI
 
-Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 achtzehn Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
+Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 24 Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
 
 ## Umfang und Bearbeitungsstand
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
 - Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 134
-- Abgeschlossen: 74
-- Offen (noch nicht geprueft): 60
+- Abgeschlossen: 80
+- Offen (noch nicht geprueft): 54
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
 - Erfasste Behauptungsvorkommen: 146
@@ -30,16 +30,16 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 63 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 69 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 43 | 68.3 % |
-| Teilweise belegt | 11 | 17.5 % |
-| Irreführend / Kontext fehlt | 7 | 11.1 % |
-| Widerlegt | 2 | 3.2 % |
+| Belegt | 48 | 69.6 % |
+| Teilweise belegt | 12 | 17.4 % |
+| Irreführend / Kontext fehlt | 7 | 10.1 % |
+| Widerlegt | 2 | 2.9 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 11 | nicht anwendbar |
 

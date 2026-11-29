@@ -13,7 +13,7 @@
 
 ## Ergebnis und tatsächliche Abdeckung
 
-137 Datensätze, 123 eigenständige Tatsachenkandidaten mit plausiblem eigenem Aussagebezug, 11 Meinungen/Prognosen und 3 ausschließlich referenzierte Prüfkandidaten. 149 gespeicherte Fundstellen; 63 abgeschlossene Sachprüfungen, 60 noch offene eigene Tatsachenkandidaten (Nachrecherche 29.11.2026). Der neue [Erfassungs- und Recherchebericht](ERFASSUNG_2026-11-24.md) dokumentiert die gesamte Textzeitachse, neue Kandidaten, Zusammenführungen und Grenzen. Die frühere Auswahl von 21 Datensätzen war keine vollständige Aussageninventur.
+137 Datensätze, 123 eigenständige Tatsachenkandidaten mit plausiblem eigenem Aussagebezug, 11 Meinungen/Prognosen und 3 ausschließlich referenzierte Prüfkandidaten. 149 gespeicherte Fundstellen; 69 abgeschlossene Sachprüfungen, 54 noch offene eigene Tatsachenkandidaten (Nachrecherche 29.11.2026). Der neue [Erfassungs- und Recherchebericht](ERFASSUNG_2026-11-24.md) dokumentiert die gesamte Textzeitachse, neue Kandidaten, Zusammenführungen und Grenzen. Die frühere Auswahl von 21 Datensätzen war keine vollständige Aussageninventur.
 
 Unter anderem bestätigt wurden die dokumentierte Nvidia-Verdachtslage, Größenordnungen des VW-Datendiebstahls und des Bitkom-Schadenskorridors, der Reformbeschluss sowie kommunale Nichtzulassungen. Kontext brauchen sichere beziehungsweise vermutete Betroffenheit, Geheimdienstkontrolle und das politische EU-Sanktionsverfahren. Die chinesische Atomwaffenzahl widerspricht dem veröffentlichten Fachschätzstand; Jalta fand während des Zweiten Weltkriegs statt. Eine ungesicherte kategorische Spionagebehauptung und eine behauptete fortdauernde Usmanow-Listung werden dem Podcast nicht als eigene Fehler zugerechnet.
 
@@ -35,6 +35,6 @@ Am 24.11.2026 durch Codex: 116 zusätzliche Kandidaten angelegt, lokale Wahlfäl
 
 ## Nachrecherche vom 29. November 2026 (Codex)
 
-18 zuvor offene Sachprüfungen sind nun abgeschlossen: 14 Belegt, drei Teilweise belegt und eine Irreführend / Kontext fehlt. Damit stehen 63 abgeschlossene und 60 offene eigene Tatsachenprüfungen im erfassten Teilbestand; drei weitere offene Datensätze sind reine Referenzen oder eine Rückfrage. Es bleibt bei 137 Datensätzen und 149 Fundstellen. [Prüfbericht und verbleibende Arbeit](NACHRECHERCHE_2026-11-29.md).
+24 zuvor offene Sachprüfungen sind nun abgeschlossen: 19 Belegt, vier Teilweise belegt und eine Irreführend / Kontext fehlt. Damit stehen 69 abgeschlossene und 54 offene eigene Tatsachenprüfungen im erfassten Teilbestand; drei weitere offene Datensätze sind reine Referenzen oder eine Rückfrage. Es bleibt bei 137 Datensätzen und 149 Fundstellen. [Prüfbericht und verbleibende Arbeit](NACHRECHERCHE_2026-11-29.md).
 
 Die Originalplayer-Textanzeige wurde erneut von 00:04 bis zum letzten Eintrag bei 48:28 gelesen. Kein Originalton gehört, keine durchgehende Bildprüfung und keine neue bestätigte Personenstatistik. Die Sachrecherche ist weiterhin unvollständig.

@@ -10,7 +10,7 @@
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 achtzehn Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.",
+    "researchNote": "Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 24 Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.",
     "coverageNote": "Erneute vollständige Lektüre des im Originalplayer angezeigten deutschen Textes von 00:01 bis zum letzten Eintrag 48:28; Textsichtung über alle Themenabschnitte, siehe ERFASSUNG_2026-11-24.md. Teilbestand: noch offene Sachrecherche, unsichere Rollen und Zeitmarken, keine bestätigten Sprecherstimmen. Playerlaufzeit 48:39 gegenüber übernommenen 48:43 ungeklärt; letzter Texteintrag enthält Abspann, genauer Schluss nicht kontrolliert. Eine zweite unabhängige Vollinventur und vollständiger Bild-/Tonabgleich fehlen. Erfasste Fakten, Fundstellen und abgeschlossene Prüfungen sind getrennte Zählungen; keine Gesamtvideostatistik."
   },
   "legacyPoints": [],
@@ -542,6 +542,62 @@
       "details": "NVIDIA Newsroom, 14.07.2025, H20-Verkaufsanträge und öffentlich formulierte Strategie für US-Technologie.",
       "accessedOn": "2026-11-29",
       "accessBasis": "Gesamten Unternehmensbeitrag einschließlich der zugeschriebenen Strategieaussage gelesen. Unternehmensselbstauskunft, kein Nachweis tatsächlich eingetretener Abhängigkeit."
+    },
+    {
+      "id": "S067",
+      "title": "Weltbank: World Development Indicators, BIP in laufenden US-Dollar",
+      "url": "https://databank.worldbank.org/reports.aspx?country=RUS%2CCHN%2CUSA&series=NY.GDP.MKTP.CD&source=2",
+      "details": "Jahreswerte 2024 und 2025 für Russland, China und USA; am 29.11.2026 abrufbare Reihe.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Tabellenkopf, Einheit NY.GDP.MKTP.CD und alle drei Länderzeilen gelesen. Zahlen können gegenüber früheren Veröffentlichungen revidiert sein; kein Archivstand vom Aufnahmetag."
+    },
+    {
+      "id": "S068",
+      "title": "US-Justizministerium: Operation Gatekeeper",
+      "url": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+      "details": "08.12.2025, aktualisiert 09.12.2025; Schuldeingeständnis von Hsu und Hao Global am 10.10.2025.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Behördenmitteilung einschließlich der Absätze zu tatsächlichen Lieferungen, Exportversuchen und gesonderten Beschuldigungen gelesen. Keine eigene Einsicht in sämtliche Verfahrensakten."
+    },
+    {
+      "id": "S069",
+      "title": "US-Handels- und Justizministerium: Megaspeed-Ermittlung",
+      "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+      "details": "17.11.2026, aktualisiert 18.11.2026; Ermittlungsbeginn 2024 und Vor-Ort-Kontrolle Juni 2025.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Gesamte amtliche Mitteilung gelesen. Belegt den behördlich mitgeteilten Ermittlungsstand, keinen rechtskräftigen Schuldnachweis."
+    },
+    {
+      "id": "S070",
+      "title": "Megaspeed: Kontakt und Hauptstandort",
+      "url": "https://megaspeed.ai/contacts.html",
+      "details": "Kontaktseite, ohne sichtbares Veröffentlichungsdatum; Singapur als Hauptstandort.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Kontaktangaben auf der Unternehmensseite gelesen. Selbstauskunft; kein vollständiger Handelsregisterauszug."
+    },
+    {
+      "id": "S071",
+      "title": "Megaspeed: Stellungnahme zu Exportkontrollen",
+      "url": "https://megaspeed.ai/",
+      "details": "Datierte Unternehmensstellungnahme vom 12.11.2026 auf der Startseite.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Abschnitt zur behördlichen Kontrolle und angekündigten eigenen Compliance-Prüfung gelesen. Parteidarstellung, keine unabhängige Entlastung."
+    },
+    {
+      "id": "S072",
+      "title": "EuG: Usmanov gegen Rat, T-1117/23 – Wiedergabe bei lagen.nu",
+      "url": "https://lagen.nu/celex/62023TJ1117",
+      "details": "Urteil vom 03.09.2025, ECLI:EU:T:2025:810; insbesondere Rn. 100, 155 und 173–181.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Genannte Randnummern im wiedergegebenen Gerichtsentscheid gelesen; Primärentscheidung über Drittanbieter. Amtliche EUR-Lex-HTML-Fassung durch JavaScript-/Roboterprüfung nicht zugänglich, PDF-Abruf ebenfalls fehlgeschlagen. Tatsächlich gelesene Ersatzquelle ist diese Entscheidungswiedergabe; keine Einsicht in den vollständigen Hamburger Prozess."
+    },
+    {
+      "id": "S073",
+      "title": "EuG: T-1117/23 – amtlicher EUR-Lex-Nachweis",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A62023TJ1117",
+      "details": "Urteil vom 03.09.2025; amtliche Dokumentidentifikation.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Erfolgloser Abrufversuch am 29.11.2026: JavaScript-/Roboterprüfung statt Entscheidungstext; auch englische HTML-/PDF-Varianten nicht zugänglich. Kein Sachbeleg aus diesem Abruf. Gelesene Ersatzquelle: S072."
     }
   ],
   "speakers": [
@@ -3247,25 +3303,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Russlands Wirtschaftsleistung bleibt deutlich hinter den USA und China zurück.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "In der am Prüftag abgerufenen Weltbankreihe beträgt das nominale BIP 2025 rund 2,56 Billionen US-Dollar für Russland, 19,50 für China und 30,77 für die USA. Auch 2024 ist der Abstand groß. Damit ist der Größenvergleich beim BIP zu laufenden Wechselkursen gestützt. Er sagt nichts über militärische Macht oder einzelne Industrien; Kaufkraftbereinigung verändert Größen und Rangfolge. Die Reihe ist kein gesicherter historischer Abrufstand vom Aufnahmetag.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0039; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S067",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
         }
       ],
-      "openQuestions": [
-        "Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0044",
@@ -3294,6 +3351,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Vergleich derselben Weltbank-Jahresreihe und derselben Einheit statt Vermischung nominaler und kaufkraftbereinigter Werte.",
+            "sourceIds": [
+              "S024",
+              "S067"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -3579,25 +3654,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Nvidia-Chips seien trotz US-Ausfuhrbeschränkungen nach China gelangt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der allgemeine Kern ist amtlich dokumentiert: Das US-Justizministerium berichtet über Hsus und Hao Globals Schuldeingeständnisse sowie tatsächlich nach China und Hongkong gelieferte H100-/H200-GPUs trotz Exportbeschränkungen. Lieferungen und vereitelte Versuche werden getrennt genannt. Das bestätigt keinen unbewiesenen Megaspeed-Vorgang und keine persönliche Beteiligung Jensen Huangs.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0045; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S068",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
         }
       ],
-      "openQuestions": [
-        "Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0050",
@@ -3626,6 +3702,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Amtliche Mitteilung zu Exporten mit Schuldeingeständnis gelesen; abgeschlossene Lieferungen von Vorwürfen und Exportversuchen getrennt.",
+            "sourceIds": [
+              "S024",
+              "S068"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -3635,25 +3729,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Megaspeed spiele bei den mutmaßlichen Chip-Umleitungen eine wesentliche Rolle.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Eine zentrale Stellung im untersuchten Verdachtskomplex ist belegt: Die Ministerien nennen Megaspeed als Gegenstand einer seit 2024 laufenden Exportkontrollermittlung, einschließlich Vor-Ort-Prüfung 2025. Das Unternehmen bestätigt eine BIS-Kontrolle und erklärt Kooperationsbereitschaft. Eine tatsächlich nachgewiesene Umleitung oder schuldhafte Beteiligung folgt daraus nicht. Die Bewertung gilt deshalb dem Verdachts- und Ermittlungsbezug, nicht feststehender Täterschaft.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0046; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Teilweise belegt. Frühere Begründung: Noch nicht geprüft – Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
+        },
+        {
+          "sourceId": "S071",
+          "note": "Datierte Selbstauskunft als Gegenposition zur laufenden Ermittlung."
         }
       ],
-      "openQuestions": [
-        "Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0051",
@@ -3682,7 +3781,27 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
-      }
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Amtlichen Ermittlungsstand und zeitgenössische Unternehmensreaktion getrennt gelesen; Gegenposition berücksichtigt.",
+            "sourceIds": [
+              "S024",
+              "S069",
+              "S071"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
+      },
+      "shortReason": "Die Ermittlung gegen Megaspeed ist bestätigt; eine tatsächliche Chip-Umleitung und individuelle Schuld sind damit noch nicht nachgewiesen."
     },
     {
       "id": "2YKo9Y53UnI-A0047",
@@ -4902,25 +5021,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Megaspeed wird als Unternehmen mit Sitz in Singapur bezeichnet.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Handelsregister oder überprüfbare Unternehmensunterlagen lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die US-Ministerien ordnen Megaspeed Singapur zu. Dazu passt der auf der eigenen Kontaktseite genannte Hauptstandort in Singapur. Das stützt die knappe Standortangabe. Eine darüber hinausgehende Prüfung von Konzernstruktur, Eigentümern und allen Betriebsstätten ist damit nicht geleistet.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0067; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Handelsregister oder überprüfbare Unternehmensunterlagen lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
+        },
+        {
+          "sourceId": "S070",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
         }
       ],
-      "openQuestions": [
-        "Handelsregister oder überprüfbare Unternehmensunterlagen lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0072",
@@ -4949,6 +5073,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Amtliche geografische Einordnung gegen die ausdrücklich als Selbstauskunft behandelte Unternehmensadresse geprüft.",
+            "sourceIds": [
+              "S024",
+              "S069",
+              "S070"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -8666,25 +8809,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Eine Forbes-Darstellung über Usmanows Verhältnis zu Putin floss in die EU-Listungsbegründung ein.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das EuG führt den Forbes-Beitrag vom 2. Februar 2022 in Rn. 100 als Teil der ersten Belegakte auf. Rn. 174 bestätigt diesen Zusammenhang. Damit ist die Verwendung als Listungsbeleg dokumentiert; daraus folgt keine Bestätigung sämtlicher Artikelbehauptungen.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0127; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S072",
+          "note": "EuG-Urteil über Drittanbieter gelesen; begrenzte Aussage zur Belegakte beziehungsweise zum Verbreitungsverbot."
+        },
+        {
+          "sourceId": "S073",
+          "note": "Erfolgloser Abrufversuch – kein Sachbeleg. Tatsächlich gelesen: Entscheidungswiedergabe S072."
         }
       ],
-      "openQuestions": [
-        "Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0132",
@@ -8713,6 +8861,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gerichtliche Beschreibung der Belegakten und des späteren Hamburger Verfahrens gelesen; erfolglosen amtlichen Abruf getrennt dokumentiert.",
+            "sourceIds": [
+              "S024",
+              "S072",
+              "S073"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -8722,25 +8889,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Das Landgericht Hamburg untersagte Forbes eine bestimmte Tatsachenbehauptung über Usmanow.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Rn. 155 und 180 des EuG-Urteils bestätigen ein Hamburger Verbreitungsverbot vom 19. Januar 2024 zur behaupteten geschäftlichen Vertretung Putins. Festgestellt wird hier das Verbot, keine umfassende Entlastung Usmanows. Das EuG dokumentiert zugleich den damaligen Berufungsstand. Vollständige Hamburger Urteilsgründe und spätere Rechtskraft wurden nicht eingesehen.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0128; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S072",
+          "note": "EuG-Urteil über Drittanbieter gelesen; begrenzte Aussage zur Belegakte beziehungsweise zum Verbreitungsverbot."
+        },
+        {
+          "sourceId": "S073",
+          "note": "Erfolgloser Abrufversuch – kein Sachbeleg. Tatsächlich gelesen: Entscheidungswiedergabe S072."
         }
       ],
-      "openQuestions": [
-        "Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0133",
@@ -8769,6 +8941,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gerichtliche Erwähnung und Bestätigung des Verbreitungsverbots gelesen; Reichweite gegenüber einer pauschalen Wahrheits- oder Entlastungsfeststellung begrenzt.",
+            "sourceIds": [
+              "S024",
+              "S072",
+              "S073"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {

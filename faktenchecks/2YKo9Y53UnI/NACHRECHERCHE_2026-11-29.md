@@ -4,11 +4,15 @@ Codex · 29. November 2026 · Ausgangspunkt: main daf4bb7.
 
 ## Ergebnis
 
-18 zuvor offene Sachprüfungen abgeschlossen. Die Einträge mit Quellen, Begründung, Fundstelle und Änderungshistorie sind maßgeblich; die folgende Tabelle ist eine redaktionelle Übersicht.
+24 zuvor offene Sachprüfungen abgeschlossen. Die Einträge mit Quellen, Begründung, Fundstelle und Änderungshistorie sind maßgeblich; die folgende Tabelle ist eine redaktionelle Übersicht.
 
 | Aussagen | Ergebnis | Gegenstand |
 | --- | --- | --- |
 | A0022, A0023 | Belegt | Identität und historischer Rahmen des besprochenen fiktionalen Films |
+| A0039 | Belegt | Nominaler BIP-Größenvergleich Russland, USA und China mit gleicher Einheit |
+| A0045, A0067 | Belegt | Allgemeiner Nachweis verbotener Chipexporte und Singapur-Standort Megaspeeds |
+| A0046 | Teilweise belegt | Amtlich bestätigte Ermittlung, ohne daraus Täterschaft abzuleiten |
+| A0127, A0128 | Belegt | Forbes-Beitrag als Listungsbeleg und gerichtlich bestätigtes Verbreitungsverbot; keine pauschale Entlastung |
 | A0051, A0052 | Belegt | Öffentliche China-Zollpolitik und Huangs Strategie eines amerikanischen Technologie-Ökosystems |
 | A0062 | Belegt | Entwicklungsbereiche des berichteten VW-Datendiebstahls |
 | A0064 | Teilweise belegt | China-Anteil 2020 rund 41,4 % der Konzernauslieferungen; kein belegter Höchstwert nahe 50 % |
@@ -31,6 +35,6 @@ Kein Originalton gehört, keine durchgehende Bildprüfung, keine sichere Stimme 
 
 ## Was offen bleibt
 
-60 eigene Tatsachenkandidaten sowie A0003, A0013 und A0107 als drei reine Referenz-/Fragefälle. Vorrang haben die wirtschaftlichen Angaben und ihr genauer Maßstab, die konkreten Nvidia-/Megaspeed-Vorgänge, Endnormen der Reform und belegbare Details zum Usmanow-Komplex. Bei anonymen Firmenfällen muss zuerst die öffentliche Prüfgrundlage bestimmt werden. Grenzfälle der Tatsachen-/Meinungszuordnung sowie A0054/A0059 aus Review #131 bleiben ohne automatische Umklassifizierung oder Zusammenführung.
+54 eigene Tatsachenkandidaten sowie A0003, A0013 und A0107 als drei reine Referenz-/Fragefälle. Vorrang haben die wirtschaftlichen Angaben und ihr genauer Maßstab, die konkreten Nvidia-/Megaspeed-Vorgänge, Endnormen der Reform und belegbare Details zum Usmanow-Komplex. Bei anonymen Firmenfällen muss zuerst die öffentliche Prüfgrundlage bestimmt werden. Grenzfälle der Tatsachen-/Meinungszuordnung sowie A0054/A0059 aus Review #131 bleiben ohne automatische Umklassifizierung oder Zusammenführung.
 
 Zu A0047/A0048 wurde ergänzend die Anthropic-Preisfestsetzung und die Reuters-Berichterstattung erneut gelesen: Emissionsvolumen, Unternehmensbewertung, Umsatz und Gewinn sind verschiedene Größen. Vor Abschluss fehlen der genaue Rekordmaßstab und der historische Finanzabschluss als Primärbeleg; keine neue Endbewertung. Der Originalton sowie die gesamte Darstellungsprüfung bleiben weitere Aufgaben. Eine Speicherung und technische Prüfung schließen diese Lücken nicht.

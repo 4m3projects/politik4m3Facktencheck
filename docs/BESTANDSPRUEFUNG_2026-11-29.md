@@ -8,7 +8,7 @@ Die Tabelle ist nach dem Anteil noch offener eigener Sachprüfungen innerhalb de
 
 | Video | Erfasste Datensätze | Eigene Sachprüfungen abgeschlossen | Eigene Sachprüfungen offen/laufend | Ohne öffentliche Prüfgrundlage |
 | --- | ---: | ---: | ---: | ---: |
-| [2YKo9Y53UnI](../faktenchecks/2YKo9Y53UnI/README.md) | 137 | 63 | 60 | 0 |
+| [2YKo9Y53UnI](../faktenchecks/2YKo9Y53UnI/README.md) | 137 | 69 | 54 | 0 |
 | [CZEa85NHWog](../faktenchecks/CZEa85NHWog/README.md) | 22 | 18 | 3 | 0 |
 | [zl7N0Yf9Iac](../faktenchecks/zl7N0Yf9Iac/README.md) | 80 | 71 | 7 | 0 |
 | [bPXMY7Reeek](../faktenchecks/bPXMY7Reeek/README.md) | 170 | 77 | 7 | 48 |
@@ -44,7 +44,7 @@ Die Zähler stammen aus den generierten Statistikdateien; Meinungen, reine Fremd
 
 ## In diesem Durchgang umgesetzt
 
-Lanz + Precht erhielt 18 recherchierte Abschlüsse: 14 Belegt, drei Teilweise belegt, eine Irreführend / Kontext fehlt. Der Bestand enthält nun 63 abgeschlossene und 60 offene eigene Tatsachenprüfungen, daneben drei offene Referenz-/Fragedatensätze. [Recherchebericht](../faktenchecks/2YKo9Y53UnI/NACHRECHERCHE_2026-11-29.md). Bei IT Camper wurde der widersprüchliche Webseitenstatus Abgeschlossen an den bereits veröffentlichten Teilprüfungsstand angepasst; Sachurteile und Prüfstichtag bleiben erhalten.
+Lanz + Precht erhielt 24 recherchierte Abschlüsse: 19 Belegt, vier Teilweise belegt, eine Irreführend / Kontext fehlt. Der Bestand enthält nun 69 abgeschlossene und 54 offene eigene Tatsachenprüfungen, daneben drei offene Referenz-/Fragedatensätze. [Recherchebericht](../faktenchecks/2YKo9Y53UnI/NACHRECHERCHE_2026-11-29.md). Bei IT Camper wurde der widersprüchliche Webseitenstatus Abgeschlossen an den bereits veröffentlichten Teilprüfungsstand angepasst; Sachurteile und Prüfstichtag bleiben erhalten.
 
 ## Vorbereitete Veröffentlichungen und Grenzen
 

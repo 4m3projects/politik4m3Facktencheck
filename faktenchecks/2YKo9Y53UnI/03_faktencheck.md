@@ -2,7 +2,7 @@
 
 Stand 24.11.2026 · Erstprüfung ChatGPT (Kai), Aktualisierung Codex. **Prüfung in Bearbeitung; kein Gesamtabschluss.**
 
-137 Datensätze, 123 eigenständige Tatsachenkandidaten mit plausiblem eigenem Aussagebezug, 11 Meinungen/Prognosen und 3 ausschließlich referenzierte Prüfkandidaten. 149 gespeicherte Fundstellen; 63 abgeschlossene Sachprüfungen, 60 noch offene eigene Tatsachenkandidaten (Nachrecherche 29.11.2026).
+137 Datensätze, 123 eigenständige Tatsachenkandidaten mit plausiblem eigenem Aussagebezug, 11 Meinungen/Prognosen und 3 ausschließlich referenzierte Prüfkandidaten. 149 gespeicherte Fundstellen; 69 abgeschlossene Sachprüfungen, 54 noch offene eigene Tatsachenkandidaten (Nachrecherche 29.11.2026).
 
 ## Befunde
 
@@ -20,6 +20,6 @@ Die gesamte verfügbare Originalplayer-Textanzeige wurde erneut gelesen; keine k
 
 ## Nachrecherche vom 29. November 2026 (Codex)
 
-18 zuvor offene Sachprüfungen sind nun abgeschlossen: 14 Belegt, drei Teilweise belegt und eine Irreführend / Kontext fehlt. Damit stehen 63 abgeschlossene und 60 offene eigene Tatsachenprüfungen im erfassten Teilbestand; drei weitere offene Datensätze sind reine Referenzen oder eine Rückfrage. Es bleibt bei 137 Datensätzen und 149 Fundstellen. [Prüfbericht und verbleibende Arbeit](NACHRECHERCHE_2026-11-29.md).
+24 zuvor offene Sachprüfungen sind nun abgeschlossen: 19 Belegt, vier Teilweise belegt und eine Irreführend / Kontext fehlt. Damit stehen 69 abgeschlossene und 54 offene eigene Tatsachenprüfungen im erfassten Teilbestand; drei weitere offene Datensätze sind reine Referenzen oder eine Rückfrage. Es bleibt bei 137 Datensätzen und 149 Fundstellen. [Prüfbericht und verbleibende Arbeit](NACHRECHERCHE_2026-11-29.md).
 
 Die Originalplayer-Textanzeige wurde erneut von 00:04 bis zum letzten Eintrag bei 48:28 gelesen. Kein Originalton gehört, keine durchgehende Bildprüfung und keine neue bestätigte Personenstatistik. Die Sachrecherche ist weiterhin unvollständig.
