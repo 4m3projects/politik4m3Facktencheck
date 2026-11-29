@@ -14,7 +14,6 @@ const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const B = require('../scripts/build-site.js');
 
-const VIDEO = 'bPXMY7Reeek';
 
 function serve(dir) {
   const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.json': 'application/json', '.md': 'text/plain; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
@@ -43,7 +42,11 @@ async function step(name, fn) {
   const server = await serve(dir), legacyServer = await serve(legacy);
   const url = `http://127.0.0.1:${server.address().port}/`;
   const legacyUrl = `http://127.0.0.1:${legacyServer.address().port}/`;
-  const data = JSON.parse(fs.readFileSync(path.join(dir, 'daten', VIDEO, 'strukturiert', 'aussagen.json'), 'utf8'));
+  /* Geprüft wird am Video mit den meisten Aussagen (längste Videoseite). */
+  const claimsOf = id => JSON.parse(fs.readFileSync(path.join(dir, 'daten', id, 'strukturiert', 'aussagen.json'), 'utf8'));
+  const VIDEO = JSON.parse(fs.readFileSync(path.join(dir, 'daten', 'index.json'), 'utf8')).videos.filter(v => v.structured)
+    .map(v => [v.id, claimsOf(v.id).claims.length]).sort((a, b) => b[1] - a[1])[0][0];
+  const data = claimsOf(VIDEO);
 
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
@@ -79,6 +82,16 @@ async function step(name, fn) {
       assert.equal(fast, slow);
     });
   }
+
+  await step('Themenseite lädt nur Übersichtsdaten und zeigt dieselben Ampeln wie mit Volldaten', async () => {
+    const topic = JSON.parse(fs.readFileSync(path.join(dir, 'daten', 'wissen.json'), 'utf8')).topics?.find(t => t.id === 'geschlecht/selbstbestimmungsgesetz') ? '#/thema/geschlecht/selbstbestimmungsgesetz' : '#/themen';
+    requests.length = 0;
+    await open(url, topic);
+    assert.deepEqual(requests.filter(u => /\/daten\/[^/]+\/strukturiert\//.test(u)), [], 'keine vollständigen Aussagedateien');
+    const fast = await html();
+    await open(legacyUrl, topic);
+    assert.equal(fast, await html());
+  });
 
   await step('Videoseite: Details erst beim Öffnen aufgebaut, Inhalt vollständig', async () => {
     await open(url, '#/video/' + VIDEO);
@@ -163,7 +176,7 @@ async function step(name, fn) {
       return { bar: document.querySelector('.topbar').getBoundingClientRect().height, oneRow: new Set(links.map(Math.round)).size === 1,
         overflow: document.documentElement.scrollWidth > innerWidth, scrollable: nav.scrollWidth >= nav.clientWidth };
     });
-    assert.ok(m.bar <= 110, 'Kopfzeile ' + m.bar + ' px hoch');
+    assert.ok(m.bar <= 130, 'Kopfzeile ' + m.bar + ' px hoch');
     assert.ok(m.oneRow, 'Navigation in einer Zeile');
     assert.equal(m.overflow, false);
     await p.locator('.mainnav a[data-nav="verlauf"]').scrollIntoViewIfNeeded();

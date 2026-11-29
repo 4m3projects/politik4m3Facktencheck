@@ -169,6 +169,8 @@ p { margin: 0 0 1em; }
     overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
     mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
   }
+  /* Titelbereich darf schrumpfen und umbrechen; sonst verbreitert ein langer Titel die Kopfzeile über den Bildschirm. */
+  .topbar-inner > :not(.mainnav) { min-width: 0; max-width: 100%; }
   .mainnav::-webkit-scrollbar { display: none; }
   .mainnav a { flex: none; padding: 6px 9px; font-size: .92rem; }
 }
@@ -405,7 +407,7 @@ main h1[tabindex="-1"]:focus { outline: none; }
 .prose ul, .prose ol { padding-left: 1.3em; margin: 0 0 1em; }
 .prose li { margin: .2em 0; }
 .prose a { overflow-wrap: anywhere; }
-.prose code { font-family: var(--mono); font-size: .9em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; }
+.prose code { font-family: var(--mono); font-size: .9em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
 .prose pre { background: var(--surface-2); padding: 12px; border-radius: 8px; overflow-x: auto; font-size: .85rem; }
 .prose pre code { background: none; padding: 0; }
 .table-wrap { overflow-x: auto; margin: 0 0 1em; }
@@ -692,7 +694,7 @@ a .ampel[data-ampel-key] { cursor: pointer; }
 
 /* ---------- Themen-Wissensdatenbank (themen.js) ---------- */
 .topic-line { margin: 0 0 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.topic-chip { text-decoration: none; }
+.topic-chip { text-decoration: none; white-space: normal; max-width: 100%; }
 .topic-chip:hover { border-color: var(--accent); color: var(--text); }
 .topic-internal { opacity: .8; }
 .topic-others { display: flex; flex-wrap: wrap; gap: 6px; }

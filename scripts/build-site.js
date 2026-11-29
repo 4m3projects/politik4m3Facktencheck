@@ -30,6 +30,7 @@ const FactIndex = require(path.join(SITE, 'faktenindex.js'));
 const AUSGEBLENDET = ['mdo14671BPE', 'mlxFA9T88I0'];
 const PUBLIC_URL = 'https://4m3projects.github.io/politik4m3Facktencheck/';
 const SITE_NAME = 'Politik4M3 Faktencheck';
+const DEFAULT_REPOSITORY = '4m3projects/politik4m3Facktencheck';
 const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
 
 function fail(msg) { throw new Error(msg); }
@@ -246,7 +247,7 @@ function checkHidden(out, hidden = AUSGEBLENDET) {
 
 function build(out, opts = {}) {
   const commit = opts.commit || process.env.GITHUB_SHA || 'lokal';
-  const repository = opts.repository || process.env.GITHUB_REPOSITORY || '4m3projects/politik4m3Facktencheck';
+  const repository = opts.repository || process.env.GITHUB_REPOSITORY || DEFAULT_REPOSITORY;
   const generated = opts.generated || new Date().toISOString().replace(/\.\d+Z$/, 'Z');
   fs.rmSync(out, { recursive: true, force: true });
   copySiteFiles(out, commit.slice(0, 12));
@@ -266,7 +267,7 @@ function refresh(out) {
   writeSharePages(out);
 }
 
-module.exports = { AUSGEBLENDET, refresh, siteFiles, copySiteFiles, copyVideoData, writeOverview, writeSharePages, checkHidden, build, readmeHead, OVERVIEW_CLAIM_FIELDS };
+module.exports = { AUSGEBLENDET, PUBLIC_URL, DEFAULT_REPOSITORY, refresh, siteFiles, copySiteFiles, copyVideoData, writeOverview, writeSharePages, checkHidden, build, readmeHead, OVERVIEW_CLAIM_FIELDS };
 
 if (require.main === module) {
   const out = process.argv[2];

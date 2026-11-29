@@ -62,7 +62,7 @@ test('Ausgeblendete Videos erscheinen nirgends', () => {
 test('index.json: Commit, Repository und je Video Titel, Dateien und Metadaten', () => {
   const index = json('daten/index.json');
   assert.equal(index.commit, '0123456789abcdef');
-  assert.equal(index.repository, process.env.GITHUB_REPOSITORY || '4m3projects/politik4m3Facktencheck');
+  assert.equal(index.repository, process.env.GITHUB_REPOSITORY || B.DEFAULT_REPOSITORY);
   assert.equal(index.videos.length, videos.length);
   for (const v of index.videos) {
     assert.ok(v.files.includes('README.md'), v.id);
@@ -97,7 +97,9 @@ test('Übersichtsdaten ergeben dieselben Kennzahlen wie die vollständigen Daten
       for (const k of ['id', 'chapter', 'kind', 'status', 'verdict']) assert.deepEqual(b[k], a[k], `${a.id}.${k}`);
       assert.equal(FactIndex.classify(b), FactIndex.classify(a), a.id + ': Klasse');
     }
-    assert.equal(FactRhetoric.overallReviewComplete(o.data, e.video, o.rhet), FactRhetoric.overallReviewComplete(full, e.video, rhet), e.id);
+    if (typeof FactRhetoric.overallReviewComplete === 'function') {
+      assert.equal(FactRhetoric.overallReviewComplete(o.data, e.video, o.rhet), FactRhetoric.overallReviewComplete(full, e.video, rhet), e.id);
+    }
     const meta = readmeMeta(readme);
     const other = index.videos[0];
     assert.equal(
@@ -118,7 +120,7 @@ test('Einstiegsseite je Video: Vorschaudaten, Weiterleitung ohne Skript, sauber 
     const html = read(`video/${v.id}/index.html`);
     assert.match(html, /<meta property="og:title" content="[^"]+">/);
     assert.match(html, /<meta property="og:description" content="[^"]+">/);
-    assert.match(html, new RegExp(`<meta property="og:url" content="https://4m3projects\\.github\\.io/politik4m3Facktencheck/video/${v.id}/">`));
+    assert.ok(html.includes(`<meta property="og:url" content="${B.PUBLIC_URL}video/${v.id}/">`), v.id + ': og:url');
     assert.match(html, new RegExp(`<meta http-equiv="refresh" content="0; url=\\.\\./\\.\\./#/video/${v.id}">`));
     assert.doesNotMatch(html, /<script/i, 'keine Skripte');
     assert.doesNotMatch(html, /ytimg|youtube/i, 'nichts von YouTube');

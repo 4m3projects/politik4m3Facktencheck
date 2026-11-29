@@ -107,11 +107,12 @@ async function step(name, fn) {
     const items = page.locator('#belegt .kb-item, #falsch .kb-item, #teilweise .kb-item, #unbelegt .kb-item').filter({ has: page.locator('.kb-origin') });
     assert.ok(await items.count() > 0);
     assert.equal(await items.locator('.occ-ampel .ampel').count(), await items.count(), 'Video-Ampel je Aussage');
-    const checks = await page.locator('.kb-origin').evaluateAll(ps => ps.map(p => {
+    /* Vergleich mit den vollständigen Daten des Videos (die Themenseite selbst nutzt die Übersichtsdaten). */
+    const checks = await page.locator('.kb-origin').evaluateAll(ps => Promise.all(ps.map(async p => {
       const vid = p.querySelector('a[href^="#/video/"]').getAttribute('href').split('/')[2];
-      const v = state.videos.get(vid);
+      const v = await loadVideo(vid);
       return [vid, p.nextElementSibling.querySelector('.ampel').className, FactIndex.rate(v.data, v.video).key];
-    }));
+    })));
     for (const [vid, cls, key] of checks) assert.match(cls, new RegExp('ampel-' + key + '\\b'), vid);
   });
   await step('Unbelegt steht nie unter „falsch“', async () => {
