@@ -26,15 +26,17 @@
 
 - **Insolvenzen:** Von Januar bis August 2026 lagen die erfassten Unternehmensinsolvenzen laut Destatis 6,6 Prozent über dem Vorjahreszeitraum. Die Erhebung misst nicht, welcher Anteil davon auf Energiekosten zurückging.
 
+- **Syrische Diaspora:** Der Außenminister beschrieb sie als strategischen Wert und verwies in Berlin auf wirtschaftliche Zusammenarbeit. Daraus folgt kein Beleg für die im Interview unterstellte politische Einflussnahme.
+
 ## Prüfgrenzen und nächste Schritte
 
-Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung. Persönliche Erlebnisse, Wertungen und nicht als eigene Behauptungen vertretene Fragen werden nicht als falsche Tatsachen gezählt.
+Teilbestand: 80 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung. Persönliche Erlebnisse, Wertungen und nicht als eigene Behauptungen vertretene Fragen werden nicht als falsche Tatsachen gezählt.
 
 | Zeitfenster | Geprüfte Schwerpunkte und offene Arbeit |
 | --- | --- |
 | 00:00–24:50 | Der Vorspann wiederholt Aussagen aus dem späteren Gespräch. Der Hauptteil handelt überwiegend von persönlichen Erinnerungen. Die Promotion ist geprüft; einzelne öffentliche biografische Details und Moderatorenaussagen bleiben zu sichten. |
-| 24:51–44:59 | Sachsen-Anhalts Wahlregeln, Umgang mit Ausreisepflicht, Herkunftszahlen, Tatverdächtigenstatistik und syrische Ärzte geprüft. Herkunft des Remigrationsbegriffs, einzelne Fallbeispiele und syrische Regierungszitate noch nicht geklärt. |
+| 24:51–44:59 | Sachsen-Anhalts Wahlregeln, Umgang mit Ausreisepflicht, Herkunftszahlen, Tatverdächtigenstatistik und syrische Ärzte geprüft. Ergänzt: syrische Regierungszitate, der damalige BAMF-Forschungsbericht und die Grenzen des Belegs zum Schwimmunterricht. Andere Fallbeispiele bleiben offen. |
 | 45:00–58:59 | Fraktionsgröße, Nahost-Anträge, UNRWA, Berthold und mehrere Wahlresultate geprüft. Aussagen zu Parteikonflikten und konkrete Zitate Dritter noch nicht vollständig abgeglichen. |
-| 59:00–76:32 | Nachrichtendienstreform, Richterwahl, britisches Wahlrecht, Euro und EU-Institutionen geprüft. Internationale Aussagen zu Le Pen und weitere Detailbehauptungen zu Geldpolitik sowie Grenzen sind noch nicht abschließend geprüft. |
+| 59:00–76:32 | Nachrichtendienstreform, Richterwahl, britisches Wahlrecht, Euro und EU-Institutionen geprüft. AfD-Datenschutzmeldung und Le Pens Umfrageposition geprüft. Weitere Aussagen zu französischer Politik, zur Geldpolitik und zu Grenzen stehen noch aus. |
 | 76:33–92:59 | Istanbul, Minsk, Gundremmingen, Nord Stream und Umfragegrößenordnung einzeln bearbeitet. Übrige Kriegs-, Wirtschafts- und Koalitionsaussagen sind noch nicht durchgehend eingeordnet. |
 | 93:00–100:23 | Schwerpunkt auf Koalitionsstrategie, politischen Zielvorstellungen und Abschlussfrage. Unternehmensinsolvenzen, die behauptete Energiepreisursache und Bartschs Beitrag zur Haushaltsdebatte geprüft. Forderungen und Prognosen sind keine Tatsachenbelege. |

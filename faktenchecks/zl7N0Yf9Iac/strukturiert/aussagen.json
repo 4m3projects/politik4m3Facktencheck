@@ -11,7 +11,7 @@
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.",
-    "coverageNote": "Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
+    "coverageNote": "Teilbestand: 80 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
   },
   "legacyPoints": [],
   "sources": [
@@ -990,6 +990,70 @@
       "details": "Fraktionsgrößen: 208 CDU/CSU, 150 AfD.",
       "accessedOn": "2026-11-29",
       "accessBasis": "Fraktionsgrößen in der amtlichen Abstimmungsübersicht abgeglichen."
+    },
+    {
+      "id": "S123",
+      "title": "SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise",
+      "url": "https://sana.sy/syria-and-the-world/2440075/",
+      "details": "SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S124",
+      "title": "SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin",
+      "url": "https://sana.sy/presidency/2437390/",
+      "details": "SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S125",
+      "title": "Polizei Berlin, Sonderbericht Polizeiakademie vom 4. Dezember 2017, S. 46–47, Abschnitt 8.3",
+      "url": "https://www.berlin.de/polizei/_assets/polizeimeldungen/sonderbericht_pa.pdf#page=46",
+      "details": "Polizei Berlin, Sonderbericht Polizeiakademie vom 4. Dezember 2017, S. 46–47, Abschnitt 8.3",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S126",
+      "title": "BAMF: Rückkehr aus Deutschland, Forschungsbericht 4, 2007, besonders S. 42–43 und 209–233",
+      "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/fb04-rueckkehr-emn.pdf?__blob=publicationFile&v=12",
+      "details": "BAMF: Rückkehr aus Deutschland, Forschungsbericht 4, 2007, besonders S. 42–43 und 209–233",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S127",
+      "title": "Universität Bamberg: Nachweis der Erstveröffentlichung von Edda Currles Beitrag im Jahr 2006",
+      "url": "https://extern.fis.uni-bamberg.de/entities/publication/9cfd1df5-4341-40fc-941f-b532e130c0bc/",
+      "details": "Universität Bamberg: Nachweis der Erstveröffentlichung von Edda Currles Beitrag im Jahr 2006",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S128",
+      "title": "AfD-Bundesverband: öffentliche Datenschutzmeldung vom 13. November 2026",
+      "url": "https://www.afd.de/datenpanne/",
+      "details": "AfD-Bundesverband: öffentliche Datenschutzmeldung vom 13. November 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S129",
+      "title": "Toluna Harris Interactive: Befragung vom 18.–19. November, Veröffentlichung am 23. November 2026",
+      "url": "https://tolunacorporate.com/fr/intentions-de-vote-a-lelection-presidentielle-2027-vague-10/",
+      "details": "Toluna Harris Interactive: Befragung vom 18.–19. November, Veröffentlichung am 23. November 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S130",
+      "title": "Le Monde, 27. Oktober 2026: Direktinterview mit Didier Guérin und dokumentierter Gegenposition des Generalstaatsanwalts",
+      "url": "https://www.lemonde.fr/idees/article/2026/10/27/didier-guerin-magistrat-marine-le-pen-est-actuellement-ineligible-jusqu-a-la-decision-de-la-cour-de-cassation-sur-son-pourvoi_6801093_3232.html",
+      "details": "Le Monde, 27. Oktober 2026: Direktinterview mit Didier Guérin und dokumentierter Gegenposition des Generalstaatsanwalts",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
     }
   ],
   "speakers": [
@@ -5381,6 +5445,349 @@
           "candidateSpeakerId": "SP01",
           "attributionStatus": "Plausibel",
           "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0075",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Syriens Außenminister bezeichnete die syrische Diaspora als strategischen Vermögenswert.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Nach der Reise nach Berlin und London beschrieb Außenminister Asaad al-Shaibani laut der staatlichen Nachrichtenagentur SANA am 1. April 2026 die Syrerinnen und Syrer im Ausland als strategische nationale Werte statt als Last. In Berlin hatte er die syrische Diaspora in Deutschland konkreter als Vorteil für wirtschaftliche Zusammenarbeit und Investitionen bezeichnet. Das erste Zitat betrifft die Diaspora insgesamt; das zweite bezieht sich ausdrücklich auf Deutschland.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S123",
+          "note": "SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise"
+        },
+        {
+          "sourceId": "S124",
+          "note": "SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0075",
+          "startSeconds": 1884,
+          "endSeconds": 1905,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Gastrolle aus dem Gesprächskontext des Herausgebertranskripts; kein eigenständiger Stimmabgleich und keine ausdrückliche Widerlegung im erfassten Abschnitt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0076",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel deutet die Bezeichnung der syrischen Diaspora als Beleg für eine beabsichtigte politische Einflussnahme über diese Menschen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die öffentliche Aussage belegt die Wertschätzung der Diaspora, nicht die ihr zugeschriebene Absicht. Im Berliner Forum nannte al-Shaibani Sprachkenntnisse, Kenntnis deutscher Gesetze und Erfahrung als Vorteile für wirtschaftliche Zusammenarbeit. Nach der Reise sprach er außerdem über freiwillige Rückkehr. Die Einordnung bewertet die behauptete Schlussfolgerung aus dem Zitat; sie behauptet nicht, sämtliche politischen Motive beweisen oder ausschließen zu können.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S124",
+          "note": "SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin"
+        },
+        {
+          "sourceId": "S123",
+          "note": "SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0076",
+          "startSeconds": 1905,
+          "endSeconds": 1925,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die zitierten Aussagen begründen wirtschaftliche Zusammenarbeit; eine politische Einflussnahme über Geflüchtete belegen sie nicht.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Gastrolle aus dem Gesprächskontext des Herausgebertranskripts; kein eigenständiger Stimmabgleich und keine ausdrückliche Widerlegung im erfassten Abschnitt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0077",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel führt Berichte über muslimische Polizeianwärter an, die angeblich nicht schwimmen wollten, nachdem Frauen dasselbe Becken benutzt hatten.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Solche Vorwürfe sind dokumentiert. Die Berliner Polizei untersuchte einen inhaltlich übereinstimmenden Vorwurf 2017 und konnte ihn nicht erhärten. Auch gesonderte Schwimmzeiten für Muslime verneinte sie. Weidel nennt keinen Ort und kein Jahr; deshalb lässt sich der Berliner Bericht nicht sicher ihrem Beispiel zuordnen und er schließt anderswo liegende Einzelfälle nicht aus. Die bloße Existenz der Berichte bestätigt die behaupteten Vorfälle nicht.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S125",
+          "note": "Polizei Berlin, Sonderbericht Polizeiakademie vom 4. Dezember 2017, S. 46–47, Abschnitt 8.3"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0077",
+          "startSeconds": 2195,
+          "endSeconds": 2209,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Berliner Polizei konnte einen gleichartigen Vorwurf nicht erhärten. Im Gespräch wird kein anderer konkreter Fall benannt.",
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Gastrolle aus dem Gesprächskontext des Herausgebertranskripts; kein eigenständiger Stimmabgleich und keine ausdrückliche Widerlegung im erfassten Abschnitt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0078",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Moderation führt Remigration als einen seit 2006 vom BAMF verwendeten Fachbegriff für freiwillige oder erzwungene Rückkehr von Drittstaatsangehörigen an.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der BAMF-Forschungsband von 2007 enthält eine als Forschungsstudie 2006 bezeichnete Untersuchung von Axel Kreienbrink zur freiwilligen und zwangsweisen Rückkehr von Drittstaatsangehörigen. Dafür verwendet er überwiegend den Oberbegriff Rückkehr, mit Rückführung in engerem Sinn. Ein 2006 zunächst separat veröffentlichter Beitrag von Edda Currle im selben Band behandelt Remigration als breiteren migrationswissenschaftlichen Begriff. Damit ist der ältere fachliche Gebrauch gestützt, aber keine einheitliche amtliche Definition mit genau diesem Personenkreis.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S126",
+          "note": "BAMF: Rückkehr aus Deutschland, Forschungsbericht 4, 2007, besonders S. 42–43 und 209–233"
+        },
+        {
+          "sourceId": "S127",
+          "note": "Universität Bamberg: Nachweis der Erstveröffentlichung von Edda Currles Beitrag im Jahr 2006"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0078",
+          "startSeconds": 2240,
+          "endSeconds": 2258,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der BAMF-Band unterscheidet den breiteren Forschungsbegriff Remigration von der engeren Untersuchung zur Rückkehr aus Deutschland."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0079",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Unbefugte verschafften sich 2026 Zugriff auf E-Mail-Postfächer der AfD.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bundesverband bestätigte in seiner Datenschutzmeldung vom 13. November 2026 nach seinem damaligen Kenntnisstand unbefugten Zugriff auf zehn E-Mail-Postfächer Mitte September und weitere Systeme Anfang Oktober. Die Meldung bestätigt den Vorfall, aber keine staatliche Beteiligung und keine Identität der Verantwortlichen. Gegenstand dieser Prüfung ist allein der bestätigte Zugriff.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S128",
+          "note": "AfD-Bundesverband: öffentliche Datenschutzmeldung vom 13. November 2026"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0079",
+          "startSeconds": 3835,
+          "endSeconds": 3839,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Gastrolle aus dem Gesprächskontext des Herausgebertranskripts; kein eigenständiger Stimmabgleich und keine ausdrückliche Widerlegung im erfassten Abschnitt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0080",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Marine Le Pen zählte Ende November 2026 laut Umfragen zu den Favoriten für die französische Präsidentschaftswahl 2027, sofern sie antreten kann.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "In der am 23. November veröffentlichten Befragung von Toluna Harris Interactive führte Le Pen in allen getesteten Erstwahlgangs-Szenarien mit 30 bis 31 Prozent. Der gemessene Vorsprung ist kein Wahlergebnis und setzt ihre Teilnahme voraus. Die Wirkung der bisherigen gerichtlichen Entscheidungen während des Kassationsverfahrens war umstritten; das Gespräch belegt keine endgültig gesicherte Kandidatur.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S129",
+          "note": "Toluna Harris Interactive: Befragung vom 18.–19. November, Veröffentlichung am 23. November 2026"
+        },
+        {
+          "sourceId": "S130",
+          "note": "Le Monde, 27. Oktober 2026: Direktinterview mit Didier Guérin und dokumentierter Gegenposition des Generalstaatsanwalts"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0080",
+          "startSeconds": 3854,
+          "endSeconds": 3859,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
           "legacySpeaker": null,
           "role": "Behauptung",
           "roleStatus": "Plausibel",

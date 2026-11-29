@@ -646,6 +646,47 @@
         "wahlen",
         "rechtsstaat"
       ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0075",
+      "topics": [
+        "migration",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0076",
+      "topics": [
+        "migration",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0077",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0078",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0079",
+      "topics": [
+        "geheimdienste",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0080",
+      "topics": [
+        "wahlen",
+        "internationale-politik"
+      ]
     }
   ],
   "history": [
@@ -663,6 +704,11 @@
       "date": "2026-11-29",
       "agent": "Kai",
       "change": "Weitere Checks zu Remigration, Parteien, US-Wahlmotiven, EU-Recht und Insolvenzen bis zum Schlussabschnitt."
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "Kai",
+      "change": "Regierungszitate, Polizeibericht, Fachbegriff Remigration, Datenschutzmeldung und französische Wahlumfrage ergänzt."
     }
   ]
 }

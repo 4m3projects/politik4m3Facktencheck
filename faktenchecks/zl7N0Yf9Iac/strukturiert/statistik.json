@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
   "scope": "Teilbestand",
-  "coverageNote": "Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.",
+  "coverageNote": "Teilbestand: 80 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.",
   "videoId": "zl7N0Yf9Iac",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
-  "statementRecords": 74,
-  "uniqueStatements": 74,
+  "statementRecords": 80,
+  "uniqueStatements": 80,
   "referenceOnlyStatements": 0,
   "unresolvedRoleOnlyStatements": 0,
-  "assertionOccurrences": 74,
+  "assertionOccurrences": 80,
   "additionalAssertionOccurrences": 0,
   "sameSpeakerRepeatedAssertionOccurrences": 0,
   "referenceOccurrences": 0,
@@ -18,24 +18,24 @@
     "Offen": 7,
     "In Bearbeitung": 0,
     "Nicht überprüfbar": 0,
-    "Abgeschlossen": 67
+    "Abgeschlossen": 73
   },
   "kindCounts": {
-    "Tatsachenbehauptung": 72,
+    "Tatsachenbehauptung": 78,
     "Meinung": 0,
     "Prognose": 2
   },
-  "completedFacts": 65,
+  "completedFacts": 71,
   "openFacts": 7,
   "inProgressFacts": 0,
   "unverifiableFacts": 0,
-  "percentageDenominator": 65,
+  "percentageDenominator": 71,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
-      "completedCount": 30,
-      "completedFactPercent": 46.2
+      "completedCount": 33,
+      "completedFactPercent": 46.5
     },
     {
       "category": "Teilweise belegt",
@@ -44,13 +44,13 @@
     },
     {
       "category": "Irreführend / Kontext fehlt",
-      "completedCount": 27,
-      "completedFactPercent": 41.5
+      "completedCount": 30,
+      "completedFactPercent": 42.3
     },
     {
       "category": "Widerlegt",
       "completedCount": 8,
-      "completedFactPercent": 12.3
+      "completedFactPercent": 11.3
     },
     {
       "category": "Nicht ausreichend belegbar",
@@ -193,19 +193,19 @@
         ]
       }
     ],
-    "eligibleFacts": 72,
+    "eligibleFacts": 78,
     "reliablyAssignedFacts": 0,
-    "factsWithoutReliablePerson": 72,
-    "factsWithUncertainAttribution": 72,
-    "factsWithUncertainOwnRole": 72,
+    "factsWithoutReliablePerson": 78,
+    "factsWithUncertainAttribution": 78,
+    "factsWithUncertainOwnRole": 78,
     "occurrenceAttributionCounts": {
       "Bestätigt": 0,
-      "Plausibel": 61,
-      "Ungeklärt": 13
+      "Plausibel": 65,
+      "Ungeklärt": 15
     },
     "occurrenceRoleStatusCounts": {
       "Bestätigt": 0,
-      "Plausibel": 74,
+      "Plausibel": 80,
       "Ungeklärt": 0
     }
   }

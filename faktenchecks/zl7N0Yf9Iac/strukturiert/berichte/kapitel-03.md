@@ -1,6 +1,6 @@
 # Kapitel 03: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 80 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -749,6 +749,195 @@ Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
 
 - [AfD: eigene Darstellung zu Remigration](https://www.afd.de/remigration/) · AfD: eigene Darstellung zu Remigration
   Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. AfD: eigene Darstellung zu Remigration
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0075
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Syriens Außenminister bezeichnete die syrische Diaspora als strategischen Vermögenswert.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:31:24–00:31:45](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1884s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Nach der Reise nach Berlin und London beschrieb Außenminister Asaad al-Shaibani laut der staatlichen Nachrichtenagentur SANA am 1. April 2026 die Syrerinnen und Syrer im Ausland als strategische nationale Werte statt als Last. In Berlin hatte er die syrische Diaspora in Deutschland konkreter als Vorteil für wirtschaftliche Zusammenarbeit und Investitionen bezeichnet. Das erste Zitat betrifft die Diaspora insgesamt; das zweite bezieht sich ausdrücklich auf Deutschland.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise](https://sana.sy/syria-and-the-world/2440075/) · SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise
+
+- [SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin](https://sana.sy/presidency/2437390/) · SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0076
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Weidel deutet die Bezeichnung der syrischen Diaspora als Beleg für eine beabsichtigte politische Einflussnahme über diese Menschen.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:31:45–00:32:05](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1905s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die öffentliche Aussage belegt die Wertschätzung der Diaspora, nicht die ihr zugeschriebene Absicht. Im Berliner Forum nannte al-Shaibani Sprachkenntnisse, Kenntnis deutscher Gesetze und Erfahrung als Vorteile für wirtschaftliche Zusammenarbeit. Nach der Reise sprach er außerdem über freiwillige Rückkehr. Die Einordnung bewertet die behauptete Schlussfolgerung aus dem Zitat; sie behauptet nicht, sämtliche politischen Motive beweisen oder ausschließen zu können.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin](https://sana.sy/presidency/2437390/) · SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. SANA, 30. März 2026: Aussagen beim deutsch-syrischen Wirtschaftsforum in Berlin
+
+- [SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise](https://sana.sy/syria-and-the-world/2440075/) · SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. SANA, 1. April 2026: Wiedergabe der öffentlichen Erklärung des Außenministers nach der Reise
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0077
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Weidel führt Berichte über muslimische Polizeianwärter an, die angeblich nicht schwimmen wollten, nachdem Frauen dasselbe Becken benutzt hatten.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:36:35–00:36:49](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2195s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Solche Vorwürfe sind dokumentiert. Die Berliner Polizei untersuchte einen inhaltlich übereinstimmenden Vorwurf 2017 und konnte ihn nicht erhärten. Auch gesonderte Schwimmzeiten für Muslime verneinte sie. Weidel nennt keinen Ort und kein Jahr; deshalb lässt sich der Berliner Bericht nicht sicher ihrem Beispiel zuordnen und er schließt anderswo liegende Einzelfälle nicht aus. Die bloße Existenz der Berichte bestätigt die behaupteten Vorfälle nicht.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Polizei Berlin, Sonderbericht Polizeiakademie vom 4. Dezember 2017, S. 46–47, Abschnitt 8.3](https://www.berlin.de/polizei/_assets/polizeimeldungen/sonderbericht_pa.pdf#page=46) · Polizei Berlin, Sonderbericht Polizeiakademie vom 4. Dezember 2017, S. 46–47, Abschnitt 8.3
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Polizei Berlin, Sonderbericht Polizeiakademie vom 4. Dezember 2017, S. 46–47, Abschnitt 8.3
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0078
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die Moderation führt Remigration als einen seit 2006 vom BAMF verwendeten Fachbegriff für freiwillige oder erzwungene Rückkehr von Drittstaatsangehörigen an.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:37:20–00:37:38](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2240s) · nicht bestaetigt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Ungeklärt**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der BAMF-Forschungsband von 2007 enthält eine als Forschungsstudie 2006 bezeichnete Untersuchung von Axel Kreienbrink zur freiwilligen und zwangsweisen Rückkehr von Drittstaatsangehörigen. Dafür verwendet er überwiegend den Oberbegriff Rückkehr, mit Rückführung in engerem Sinn. Ein 2006 zunächst separat veröffentlichter Beitrag von Edda Currle im selben Band behandelt Remigration als breiteren migrationswissenschaftlichen Begriff. Damit ist der ältere fachliche Gebrauch gestützt, aber keine einheitliche amtliche Definition mit genau diesem Personenkreis.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [BAMF: Rückkehr aus Deutschland, Forschungsbericht 4, 2007, besonders S. 42–43 und 209–233](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/fb04-rueckkehr-emn.pdf?__blob=publicationFile&v=12) · BAMF: Rückkehr aus Deutschland, Forschungsbericht 4, 2007, besonders S. 42–43 und 209–233
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. BAMF: Rückkehr aus Deutschland, Forschungsbericht 4, 2007, besonders S. 42–43 und 209–233
+
+- [Universität Bamberg: Nachweis der Erstveröffentlichung von Edda Currles Beitrag im Jahr 2006](https://extern.fis.uni-bamberg.de/entities/publication/9cfd1df5-4341-40fc-941f-b532e130c0bc/) · Universität Bamberg: Nachweis der Erstveröffentlichung von Edda Currles Beitrag im Jahr 2006
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Universität Bamberg: Nachweis der Erstveröffentlichung von Edda Currles Beitrag im Jahr 2006
 
 ### Offene Fragen und Unsicherheiten
 
