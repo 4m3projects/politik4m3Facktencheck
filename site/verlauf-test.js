@@ -68,12 +68,31 @@ test('Darstellungshinweise, Themen, Videoangaben und Berichte', () => {
   assert.deepEqual(kinds(V.sortItems(V.diffSnapshots(prev, cur))), ['rhetorik', 'angaben', 'themen', 'bericht']);
 });
 
+test('Zeitzonen und Mitternacht ändern die zeitliche Reihenfolge nicht', () => {
+  const video = (id, date) => ({ id, events: [{ date }] });
+  const input = [
+    video('vorher', '2026-11-30T00:15:00+01:00'),
+    video('nachher', '2026-11-29T23:30:00Z'),
+    video('noch-frueher', '2026-11-29T23:45:00+02:00')
+  ];
+  assert.deepEqual(V.sortVideos(input).map(v => v.id), ['nachher', 'vorher', 'noch-frueher']);
+  assert.equal(input[0].id, 'vorher', 'Eingabe unverändert');
+});
+
+test('gleiche Zeitpunkte mit verschiedenen Offsets behalten ihre Reihenfolge', () => {
+  const input = [
+    { id: 'a', events: [{ date: '2026-11-30T00:15:00+01:00' }] },
+    { id: 'b', events: [{ date: '2026-11-29T23:15:00Z' }] }
+  ];
+  assert.deepEqual(V.sortVideos(input).map(v => v.id), ['a', 'b']);
+});
+
 test('echte Historie: jedes Video höchstens einmal, neueste Änderung zuerst', () => {
   const h = V.buildHistory();
   assert.equal(h.schemaVersion, 1);
   const ids = h.videos.map(v => v.id);
   assert.equal(new Set(ids).size, ids.length);
-  for (let i = 1; i < h.videos.length; i++) assert.ok(h.videos[i - 1].events[0].date >= h.videos[i].events[0].date);
+  for (let i = 1; i < h.videos.length; i++) assert.ok(new Date(h.videos[i - 1].events[0].date) >= new Date(h.videos[i].events[0].date));
   for (const v of h.videos) {
     assert.ok(v.events.length > 0);
     for (const e of v.events) { assert.match(e.commit, /^[0-9a-f]{40}$/); assert.ok(e.items.length > 0); for (const i of e.items) assert.ok(V.KINDS[i.kind], i.kind); }

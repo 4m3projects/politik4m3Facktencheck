@@ -10,6 +10,7 @@ Die Tabelle ist nach dem Anteil noch offener eigener Sachprüfungen innerhalb de
 | --- | ---: | ---: | ---: | ---: |
 | [2YKo9Y53UnI](../faktenchecks/2YKo9Y53UnI/README.md) | 137 | 69 | 54 | 0 |
 | [CZEa85NHWog](../faktenchecks/CZEa85NHWog/README.md) | 22 | 18 | 3 | 0 |
+| [gVQeb83GHDQ](../faktenchecks/gVQeb83GHDQ/README.md) | 12 | 7 | 1 | 2 |
 | [zl7N0Yf9Iac](../faktenchecks/zl7N0Yf9Iac/README.md) | 80 | 71 | 7 | 0 |
 | [bPXMY7Reeek](../faktenchecks/bPXMY7Reeek/README.md) | 170 | 77 | 7 | 48 |
 | [P9TJDchfOIw](../faktenchecks/P9TJDchfOIw/README.md) | 24 | 22 | 1 | 0 |
@@ -18,7 +19,6 @@ Die Tabelle ist nach dem Anteil noch offener eigener Sachprüfungen innerhalb de
 | [6qxCPP_tva4](../faktenchecks/6qxCPP_tva4/README.md) | 24 | 21 | 0 | 0 |
 | [CT4W1KwVY9Q](../faktenchecks/CT4W1KwVY9Q/README.md) | 11 | 7 | 0 | 0 |
 | [GbhI-p_ycJE](../faktenchecks/GbhI-p_ycJE/README.md) | 66 | 62 | 0 | 4 |
-| [gVQeb83GHDQ](../faktenchecks/gVQeb83GHDQ/README.md) | 12 | 7 | 1 | 2 |
 | [JPZ3yqVJR8c](../faktenchecks/JPZ3yqVJR8c/README.md) | 140 | 102 | 0 | 0 |
 | [nrnpcqzhd44](../faktenchecks/nrnpcqzhd44/README.md) | 76 | 57 | 0 | 0 |
 | [Rxl7rShgdTs](../faktenchecks/Rxl7rShgdTs/README.md) | 28 | 12 | 0 | 2 |
