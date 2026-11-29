@@ -1,6 +1,6 @@
 # Kapitel 04: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -461,6 +461,102 @@ Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
 
 - [DFB: Länderspielstatistik Thomas Berthold](https://datencenter.dfb.de/personen/thomas-berthold/spieler/spiele-in-wettbewerb/laenderspiel/deutschland) · DFB: Länderspielstatistik Thomas Berthold
   Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. DFB: Länderspielstatistik Thomas Berthold
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0065
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Weidel ist seit fast zehn Jahren Vorsitzende der AfD-Bundestagsfraktion.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:46:05–00:46:13](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2765s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Bundestag dokumentiert ihre erste Wahl zur Co-Fraktionsvorsitzenden am 26. September 2017 und die Fortsetzung in den späteren Wahlperioden. Ende November 2026 sind etwa neun Jahre und zwei Monate vergangen; fast zehn ist eine grobe Zeitangabe.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Bundestag: Wahl der Fraktionsspitzen 2017](https://www.bundestag.de/webarchiv/textarchiv/2017/kw39-fraktionsspitzen-527132) · Bundestag: Wahl der Fraktionsspitzen 2017
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Bundestag: Wahl der Fraktionsvorsitzenden 2017
+
+- [Bundestag: Amtierende AfD-Fraktion](https://www.bundestag.de/parlament/fraktionen/afd/afd-inhalt-527374) · Bundestag: Amtierende AfD-Fraktion
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Bundestag: Amtierende AfD-Fraktion
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0066
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die Linke im Berliner Abgeordnetenhaus trennte sich von Vanessa Emde auf Fraktionsebene.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:47:34–00:47:52](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2854s) · nicht bestaetigt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Ungeklärt**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die gemeinsame Erklärung des Fraktionsvorstands und der Landesvorsitzenden dokumentiert 33 Ja-Stimmen, sechs Nein-Stimmen, vier Enthaltungen und eine ungültige Stimme zum Ausschluss. Fraktionsausschluss ist kein Verlust des Abgeordnetenmandats. Die Bewertung einzelner Äußerungen ist ein separater Punkt.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Die Linke Berlin: gemeinsame Erklärung zum Fraktionsausschluss](https://dielinke.berlin/aktuelles/news/gemeinsame-erklaerung-des-fraktionsvorstandes-und-der-landesvorsitzenden-der-linken-berlin-zum-ausschluss-von-vanessa-emde/) · Die Linke Berlin: gemeinsame Erklärung zum Fraktionsausschluss
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Die Linke Berlin: gemeinsame Erklärung zum Fraktionsausschluss
+
+- [Abgeordnetenhaus: Vanessa Emde](https://parlament-berlin.de/Abgeordnete/vanessa-emde?groupStrategy=fraktion) · Abgeordnetenhaus: Vanessa Emde
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Abgeordnetenhaus: Vanessa Emde
 
 ### Offene Fragen und Unsicherheiten
 

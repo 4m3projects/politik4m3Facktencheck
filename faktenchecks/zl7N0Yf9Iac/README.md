@@ -24,9 +24,11 @@
 - **UNRWA:** Der AfD-Antrag von 2021 und das ablehnende Votum der übrigen Fraktionen im Auswärtigen Ausschuss sind dokumentiert. Problematische Lehrinhalte sind in Teilen belegt. Das ist kein Nachweis, dass deutsche Mittel konkrete islamistische Schulmaterialien finanzierten.
 - **Internationale Wahlen:** Für den nächsten US-Kongress gingen beide Mehrheiten an die Demokraten. In Ungarn verlor das Orbán-Lager; in Serbien verlor das bisherige Regierungslager, nicht nachweisbar ein einheitlicher Block der gesamten Rechten.
 
+- **Insolvenzen:** Von Januar bis August 2026 lagen die erfassten Unternehmensinsolvenzen laut Destatis 6,6 Prozent über dem Vorjahreszeitraum. Die Erhebung misst nicht, welcher Anteil davon auf Energiekosten zurückging.
+
 ## Prüfgrenzen und nächste Schritte
 
-Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung. Persönliche Erlebnisse, Wertungen und nicht als eigene Behauptungen vertretene Fragen werden nicht als falsche Tatsachen gezählt.
+Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung. Persönliche Erlebnisse, Wertungen und nicht als eigene Behauptungen vertretene Fragen werden nicht als falsche Tatsachen gezählt.
 
 | Zeitfenster | Geprüfte Schwerpunkte und offene Arbeit |
 | --- | --- |
@@ -35,4 +37,4 @@ Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen F
 | 45:00–58:59 | Fraktionsgröße, Nahost-Anträge, UNRWA, Berthold und mehrere Wahlresultate geprüft. Aussagen zu Parteikonflikten und konkrete Zitate Dritter noch nicht vollständig abgeglichen. |
 | 59:00–76:32 | Nachrichtendienstreform, Richterwahl, britisches Wahlrecht, Euro und EU-Institutionen geprüft. Internationale Aussagen zu Le Pen und weitere Detailbehauptungen zu Geldpolitik sowie Grenzen sind noch nicht abschließend geprüft. |
 | 76:33–92:59 | Istanbul, Minsk, Gundremmingen, Nord Stream und Umfragegrößenordnung einzeln bearbeitet. Übrige Kriegs-, Wirtschafts- und Koalitionsaussagen sind noch nicht durchgehend eingeordnet. |
-| 93:00–100:23 | Schwerpunkt auf Koalitionsstrategie, politischen Zielvorstellungen und Abschlussfrage. Noch kein gesonderter Abgleich aller überprüfbaren Nebenbehauptungen; Forderungen und Prognosen sind keine Tatsachenbelege. |
+| 93:00–100:23 | Schwerpunkt auf Koalitionsstrategie, politischen Zielvorstellungen und Abschlussfrage. Unternehmensinsolvenzen, die behauptete Energiepreisursache und Bartschs Beitrag zur Haushaltsdebatte geprüft. Forderungen und Prognosen sind keine Tatsachenbelege. |

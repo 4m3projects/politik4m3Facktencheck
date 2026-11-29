@@ -1,6 +1,6 @@
 # Kapitel 06: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -581,6 +581,102 @@ Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
 
 - [Europäische Kommission: Einnahmen und Ausgaben des EU-Haushalts nach Land und Jahr](https://commission.europa.eu/strategy-and-policy/eu-budget/long-term-eu-budget/2021-2027/spending-and-revenue_en) · Europäische Kommission: Einnahmen und Ausgaben des EU-Haushalts nach Land und Jahr
   Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Europäische Kommission: Einnahmen und Ausgaben des EU-Haushalts nach Land und Jahr
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0069
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Islam und Scharia seien identisch; der Islam sei ein einheitliches Rechtssystem und eine umfassende politische Ordnung.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:06:09–01:06:46](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3969s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Scharia ist mit dem Islam verbunden, aber nicht mit der Religion als Ganzes gleichzusetzen. Die historische Forschung unterscheidet religiöse Normen, verschiedene Rechtsschulen und deren konkrete Rechtsauslegung; wie Gläubige Religion praktizieren, ist nicht einheitlich. Daraus folgt auch keine automatische Gleichsetzung mit Islamismus.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [bpb: Islam und Recht, rechtshistorische Einordnung](https://www.bpb.de/themen/islamismus/dossier-islamismus/36351/islam-und-recht/) · bpb: Islam und Recht, rechtshistorische Einordnung
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. bpb: Islam und Recht, rechtshistorische Einordnung
+
+- [BAMF: Muslimisches Leben in Deutschland 2020](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/fb38-muslimisches-leben.pdf?__blob=publicationFile&v=15) · BAMF: Muslimisches Leben in Deutschland 2020
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. BAMF: Muslimisches Leben in Deutschland 2020
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0070
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die EU-Kommission könne auf eigene Entscheidung nationales Recht durch supranationales Recht brechen.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:14:20–01:14:31](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=4460s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Anwendungsvorrang betrifft gültiges Unionsrecht im Rahmen seiner Anwendbarkeit, nicht eine jederzeitige Aufhebung nationaler Gesetze durch die Kommission. Gesetzgebungsakte werden grundsätzlich im vertraglichen Verfahren beschlossen; Befugnisse der Kommission zum Erlass delegierter oder Durchführungsrechtsakte sind davon zu unterscheiden.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [EUR-Lex: Erklärung Nr. 17 zum Vorrang](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A12016L%2FAFI%2FDCL%2F17) · EUR-Lex: Erklärung Nr. 17 zum Vorrang
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. EUR-Lex: Erklärung Nr. 17 zum Vorrang
+
+- [EUR-Lex: AEUV, insbesondere Art. 289–291](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=de) · EUR-Lex: AEUV, insbesondere Art. 289–291
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. EUR-Lex: AEUV, insbesondere Art. 289–291
 
 ### Offene Fragen und Unsicherheiten
 

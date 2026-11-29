@@ -11,7 +11,7 @@
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.",
-    "coverageNote": "Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
+    "coverageNote": "Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
   },
   "legacyPoints": [],
   "sources": [
@@ -854,6 +854,142 @@
       "details": "Wahlrecht.de: institutsübergreifende datierte Sonntagsfragen im November 2026",
       "accessedOn": "2026-11-29",
       "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S106",
+      "title": "BVerwG 6 A 4.24, Rn. 247–249 und 603–618",
+      "url": "https://www.bverwg.de/240625U6A4.24.0",
+      "details": "BVerwG 6 A 4.24, Rn. 247–249 und 603–618",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S107",
+      "title": "AfD: eigene Darstellung zu Remigration",
+      "url": "https://www.afd.de/remigration/",
+      "details": "AfD: eigene Darstellung zu Remigration",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S108",
+      "title": "Bundestag: Amtierende AfD-Fraktion",
+      "url": "https://www.bundestag.de/parlament/fraktionen/afd/afd-inhalt-527374",
+      "details": "Bundestag: Amtierende AfD-Fraktion",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S109",
+      "title": "Die Linke Berlin: gemeinsame Erklärung zum Fraktionsausschluss",
+      "url": "https://dielinke.berlin/aktuelles/news/gemeinsame-erklaerung-des-fraktionsvorstandes-und-der-landesvorsitzenden-der-linken-berlin-zum-ausschluss-von-vanessa-emde/",
+      "details": "Die Linke Berlin: gemeinsame Erklärung zum Fraktionsausschluss",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S110",
+      "title": "Abgeordnetenhaus: Vanessa Emde",
+      "url": "https://parlament-berlin.de/Abgeordnete/vanessa-emde?groupStrategy=fraktion",
+      "details": "Abgeordnetenhaus: Vanessa Emde",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S111",
+      "title": "AP: AP-Voter-Poll am 3. November, veröffentlicht bei ITV",
+      "url": "https://www.itv.com/news/2026-11-03/midterm-election-voters-pass-judgment-on-trump",
+      "details": "AP: AP-Voter-Poll am 3. November, veröffentlicht bei ITV",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S112",
+      "title": "Institute for Global Affairs / YouGov: Vorwahlbefragung und Methode",
+      "url": "https://instituteforglobalaffairs.org/wp-content/uploads/2026/11/IGA-War-President-Midterm-Poll-Nov-2026.pdf",
+      "details": "Institute for Global Affairs / YouGov: Vorwahlbefragung und Methode",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S113",
+      "title": "Bureau of Labor Statistics: Verbraucherpreisindex Oktober 2026",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "details": "Bureau of Labor Statistics: Verbraucherpreisindex Oktober 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S114",
+      "title": "bpb: Islam und Recht, rechtshistorische Einordnung",
+      "url": "https://www.bpb.de/themen/islamismus/dossier-islamismus/36351/islam-und-recht/",
+      "details": "bpb: Islam und Recht, rechtshistorische Einordnung",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S115",
+      "title": "BAMF: Muslimisches Leben in Deutschland 2020",
+      "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/fb38-muslimisches-leben.pdf?__blob=publicationFile&v=15",
+      "details": "BAMF: Muslimisches Leben in Deutschland 2020",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S116",
+      "title": "EUR-Lex: Erklärung Nr. 17 zum Vorrang",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A12016L%2FAFI%2FDCL%2F17",
+      "details": "EUR-Lex: Erklärung Nr. 17 zum Vorrang",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S117",
+      "title": "EUR-Lex: AEUV, insbesondere Art. 289–291",
+      "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=de",
+      "details": "EUR-Lex: AEUV, insbesondere Art. 289–291",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S118",
+      "title": "Destatis: Unternehmensinsolvenzen und methodische Hinweise, 13.11.2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_398_52411.html",
+      "details": "Destatis: Unternehmensinsolvenzen und methodische Hinweise, 13.11.2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S119",
+      "title": "BMWE: Wirtschaftslage im November 2026",
+      "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Wirtschaftliche-Lage/2026/20261113-wirt-lage-deutschland-nov-2026.html",
+      "details": "BMWE: Wirtschaftslage im November 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S120",
+      "title": "Bundestag: Dietmar Bartsch zum Finanzetat, 24. November 2026",
+      "url": "https://www.bundestag.de/mediathek/video?videoid=7668148",
+      "details": "Bundestag: Dietmar Bartsch zum Finanzetat, 24. November 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S121",
+      "title": "Bundestag: Dietmar Bartsch zum Umweltetat, 25. November 2026",
+      "url": "https://www.bundestag.de/mediathek/video?videoid=7668494",
+      "details": "Bundestag: Dietmar Bartsch zum Umweltetat, 25. November 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S122",
+      "title": "Deutscher Bundestag: namentliche Abstimmung vom 25. November 2026",
+      "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1047",
+      "details": "Fraktionsgrößen: 208 CDU/CSU, 150 AfD.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Fraktionsgrößen in der amtlichen Abstimmungsübersicht abgeglichen."
     }
   ],
   "speakers": [
@@ -4680,6 +4816,571 @@
           "candidateSpeakerId": null,
           "attributionStatus": "Ungeklärt",
           "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0064",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Einbeziehung von Doppelstaatlern in den Begriff Remigration sei bloß erfunden, und die AfD meine keine deutschen Staatsbürger.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Das Bundesverwaltungsgericht dokumentiert für Sellners Konzept ausdrücklich auch nicht assimilierte deutsche Staatsbürger (Rn. 247–249, 603, 617–618). Das ist kein Beleg dafür, dass die AfD als Partei Sellners Konzept übernommen hat: Sie beruft sich in ihrer eigenen Darstellung auf Rückführung ausreisepflichtiger Ausländer. Der Begriff allein lässt keine Gleichsetzung oder pauschale Entwarnung zu.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S106",
+          "note": "BVerwG 6 A 4.24, Rn. 247–249 und 603–618"
+        },
+        {
+          "sourceId": "S107",
+          "note": "AfD: eigene Darstellung zu Remigration"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0064",
+          "startSeconds": 2298,
+          "endSeconds": 2328,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Sellners Konzept bezieht ausdrücklich deutsche Staatsbürger ein; eine Übernahme durch die AfD folgt daraus nicht."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0065",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel ist seit fast zehn Jahren Vorsitzende der AfD-Bundestagsfraktion.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bundestag dokumentiert ihre erste Wahl zur Co-Fraktionsvorsitzenden am 26. September 2017 und die Fortsetzung in den späteren Wahlperioden. Ende November 2026 sind etwa neun Jahre und zwei Monate vergangen; fast zehn ist eine grobe Zeitangabe.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S080",
+          "note": "Bundestag: Wahl der Fraktionsvorsitzenden 2017"
+        },
+        {
+          "sourceId": "S108",
+          "note": "Bundestag: Amtierende AfD-Fraktion"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0065",
+          "startSeconds": 2765,
+          "endSeconds": 2773,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0066",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Linke im Berliner Abgeordnetenhaus trennte sich von Vanessa Emde auf Fraktionsebene.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die gemeinsame Erklärung des Fraktionsvorstands und der Landesvorsitzenden dokumentiert 33 Ja-Stimmen, sechs Nein-Stimmen, vier Enthaltungen und eine ungültige Stimme zum Ausschluss. Fraktionsausschluss ist kein Verlust des Abgeordnetenmandats. Die Bewertung einzelner Äußerungen ist ein separater Punkt.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S109",
+          "note": "Die Linke Berlin: gemeinsame Erklärung zum Fraktionsausschluss"
+        },
+        {
+          "sourceId": "S110",
+          "note": "Abgeordnetenhaus: Vanessa Emde"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0066",
+          "startSeconds": 2854,
+          "endSeconds": 2872,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0067",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel führt die republikanische Niederlage im Wesentlichen auf den Iran-Krieg zurück.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der Iran-Krieg war für einen Teil der Befragten wichtig. Der am Wahltag veröffentlichte AP Voter Poll, hier in der AP-Meldung bei ITV, verzeichnet Lebenshaltungskosten und Korruption häufiger als ausschlaggebend. Eine unabhängige YouGov-Vorwahlbefragung für das Institute for Global Affairs kam ebenfalls zum Ergebnis, dass Preise öfter als Krieg priorisiert wurden. Das sind Motivangaben, keine kausale Zerlegung des Wahlresultats; sie geben keine Grundlage für eine Ein-Thema-Erklärung.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S111",
+          "note": "AP: AP-Voter-Poll am 3. November, veröffentlicht bei ITV"
+        },
+        {
+          "sourceId": "S112",
+          "note": "Institute for Global Affairs / YouGov: Vorwahlbefragung und Methode"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0067",
+          "startSeconds": 3443,
+          "endSeconds": 3476,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Krieg war ein Wahlmotiv, aber Befragte nannten auch Preise und Korruption. Ein einziger Wahlgrund ist nicht belegt."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0068",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die US-Lebenshaltungskosten waren im Herbst 2026 gegenüber dem Vorjahr gestiegen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die offizielle BLS-Mitteilung vom 10. November weist für Oktober einen positiven Verbraucherpreisanstieg sowohl gegenüber dem Vormonat als auch gegenüber dem Vorjahr aus. Die tatsächliche Preisentwicklung ist von der getrennten Frage zu unterscheiden, zu welchem Anteil der Krieg sie verursachte oder Wahlentscheidungen beeinflusste.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S113",
+          "note": "Bureau of Labor Statistics: Verbraucherpreisindex Oktober 2026"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0068",
+          "startSeconds": 3454,
+          "endSeconds": 3474,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0069",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Islam und Scharia seien identisch; der Islam sei ein einheitliches Rechtssystem und eine umfassende politische Ordnung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Scharia ist mit dem Islam verbunden, aber nicht mit der Religion als Ganzes gleichzusetzen. Die historische Forschung unterscheidet religiöse Normen, verschiedene Rechtsschulen und deren konkrete Rechtsauslegung; wie Gläubige Religion praktizieren, ist nicht einheitlich. Daraus folgt auch keine automatische Gleichsetzung mit Islamismus.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S114",
+          "note": "bpb: Islam und Recht, rechtshistorische Einordnung"
+        },
+        {
+          "sourceId": "S115",
+          "note": "BAMF: Muslimisches Leben in Deutschland 2020"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0069",
+          "startSeconds": 3969,
+          "endSeconds": 4006,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Religiöse Normen, ihre unterschiedlichen Auslegungen und politische Ideologien sind keine deckungsgleichen Begriffe."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0070",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die EU-Kommission könne auf eigene Entscheidung nationales Recht durch supranationales Recht brechen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der Anwendungsvorrang betrifft gültiges Unionsrecht im Rahmen seiner Anwendbarkeit, nicht eine jederzeitige Aufhebung nationaler Gesetze durch die Kommission. Gesetzgebungsakte werden grundsätzlich im vertraglichen Verfahren beschlossen; Befugnisse der Kommission zum Erlass delegierter oder Durchführungsrechtsakte sind davon zu unterscheiden.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S116",
+          "note": "EUR-Lex: Erklärung Nr. 17 zum Vorrang"
+        },
+        {
+          "sourceId": "S117",
+          "note": "EUR-Lex: AEUV, insbesondere Art. 289–291"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0070",
+          "startSeconds": 4460,
+          "endSeconds": 4471,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Vorrang gültigen Unionsrechts ist keine freie Befugnis der Kommission, nationale Gesetze aufzuheben."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0071",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Hohe Energiekosten erklärten die derzeit erhöhte Zahl an Unternehmensinsolvenzen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Energiepreise können Unternehmen belasten. Die amtliche Insolvenzstatistik dokumentiert die Zahl und die Häufigkeit nach Branchen, aber keine Verursachungsanteile. Die im Gespräch behauptete Ursache folgt aus den Zahlen nicht; der Wirtschaftsbericht nennt den Befund, nicht einen kausalen Nachweis für diese Schlussfolgerung.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S118",
+          "note": "Destatis: Unternehmensinsolvenzen und methodische Hinweise, 13.11.2026"
+        },
+        {
+          "sourceId": "S119",
+          "note": "BMWE: Wirtschaftslage im November 2026"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0071",
+          "startSeconds": 5830,
+          "endSeconds": 5842,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Anstieg ist messbar; der Anteil, den Energiekosten daran haben, ist mit diesen Zahlen nicht belegt."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0072",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Zahl der Unternehmensinsolvenzen liegt höher als im Vorjahreszeitraum.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Destatis zählte in den ersten acht Monaten 2026 17.252 beantragte Unternehmensinsolvenzen, 6,6 Prozent mehr als ein Jahr zuvor. Im August waren es 2.067, plus 4,4 Prozent gegenüber August 2025. Die Statistik erfasst die Anträge zeitverzögert und nicht sämtliche Geschäftsaufgaben.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S118",
+          "note": "Destatis: Unternehmensinsolvenzen im August 2026, 13.11.2026"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0072",
+          "startSeconds": 5838,
+          "endSeconds": 5842,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0073",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Dietmar Bartsch sprach in der gerade laufenden Haushaltswoche im Bundestag.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Mediathek dokumentiert mehrere Reden Bartschs zum Bundeshaushalt 2027, darunter am 24. November zum Finanzetat und am 25. November zum Etat des Umweltministeriums. Welche Rede Weidel gut fand, lässt sich aus dem Satz nicht unterscheiden; die Bewertung der Rede ist ihre Meinung.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S120",
+          "note": "Bundestag: Dietmar Bartsch zum Finanzetat, 24. November 2026"
+        },
+        {
+          "sourceId": "S121",
+          "note": "Bundestag: Dietmar Bartsch zum Umweltetat, 25. November 2026"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0073",
+          "startSeconds": 5987,
+          "endSeconds": 5995,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0074",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 8,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "CDU/CSU und AfD hätten im derzeitigen Bundestag zusammen rechnerisch eine Mehrheit.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die amtliche Abstimmungsübersicht vom 25. November führt 208 Mitglieder der CDU/CSU-Fraktion und 150 der AfD-Fraktion. Gemeinsam sind das 358 Mandate und damit mehr als die erforderlichen 316 bei 630 Sitzen. Das ist eine rechnerische Möglichkeit, keine Aussage über einen Koalitionswillen oder tatsächliche Stimmen.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S122",
+          "note": "Fraktionsgrößen laut Bundestag."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0074",
+          "startSeconds": 5500,
+          "endSeconds": 5510,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
           "legacySpeaker": null,
           "role": "Behauptung",
           "roleStatus": "Plausibel",
