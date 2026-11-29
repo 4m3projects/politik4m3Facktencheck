@@ -1,6 +1,6 @@
 # Kapitel 06: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 80 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -677,6 +677,99 @@ Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
 
 - [EUR-Lex: AEUV, insbesondere Art. 289–291](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=de) · EUR-Lex: AEUV, insbesondere Art. 289–291
   Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. EUR-Lex: AEUV, insbesondere Art. 289–291
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0079
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Unbefugte verschafften sich 2026 Zugriff auf E-Mail-Postfächer der AfD.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:03:55–01:03:59](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3835s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Bundesverband bestätigte in seiner Datenschutzmeldung vom 13. November 2026 nach seinem damaligen Kenntnisstand unbefugten Zugriff auf zehn E-Mail-Postfächer Mitte September und weitere Systeme Anfang Oktober. Die Meldung bestätigt den Vorfall, aber keine staatliche Beteiligung und keine Identität der Verantwortlichen. Gegenstand dieser Prüfung ist allein der bestätigte Zugriff.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [AfD-Bundesverband: öffentliche Datenschutzmeldung vom 13. November 2026](https://www.afd.de/datenpanne/) · AfD-Bundesverband: öffentliche Datenschutzmeldung vom 13. November 2026
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. AfD-Bundesverband: öffentliche Datenschutzmeldung vom 13. November 2026
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0080
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Marine Le Pen zählte Ende November 2026 laut Umfragen zu den Favoriten für die französische Präsidentschaftswahl 2027, sofern sie antreten kann.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:04:14–01:04:19](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3854s) · nicht bestaetigt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Ungeklärt**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+In der am 23. November veröffentlichten Befragung von Toluna Harris Interactive führte Le Pen in allen getesteten Erstwahlgangs-Szenarien mit 30 bis 31 Prozent. Der gemessene Vorsprung ist kein Wahlergebnis und setzt ihre Teilnahme voraus. Die Wirkung der bisherigen gerichtlichen Entscheidungen während des Kassationsverfahrens war umstritten; das Gespräch belegt keine endgültig gesicherte Kandidatur.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und gekennzeichnete Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vierte Quellenrunde mit eigenständigem Abgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Toluna Harris Interactive: Befragung vom 18.–19. November, Veröffentlichung am 23. November 2026](https://tolunacorporate.com/fr/intentions-de-vote-a-lelection-presidentielle-2027-vague-10/) · Toluna Harris Interactive: Befragung vom 18.–19. November, Veröffentlichung am 23. November 2026
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Toluna Harris Interactive: Befragung vom 18.–19. November, Veröffentlichung am 23. November 2026
+
+- [Le Monde, 27. Oktober 2026: Direktinterview mit Didier Guérin und dokumentierter Gegenposition des Generalstaatsanwalts](https://www.lemonde.fr/idees/article/2026/10/27/didier-guerin-magistrat-marine-le-pen-est-actuellement-ineligible-jusqu-a-la-decision-de-la-cour-de-cassation-sur-son-pourvoi_6801093_3232.html) · Le Monde, 27. Oktober 2026: Direktinterview mit Didier Guérin und dokumentierter Gegenposition des Generalstaatsanwalts
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Le Monde, 27. Oktober 2026: Direktinterview mit Didier Guérin und dokumentierter Gegenposition des Generalstaatsanwalts
 
 ### Offene Fragen und Unsicherheiten
 
