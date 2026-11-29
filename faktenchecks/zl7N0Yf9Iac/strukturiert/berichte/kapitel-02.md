@@ -1,6 +1,6 @@
 # Kapitel 02: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 40 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -149,6 +149,96 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 
 - [Landeswahlleitung Sachsen-Anhalt: Sitzverteilung 2026](https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/sitze.html) · Endergebnis vom September 2026, 83 Sitze insgesamt.
   Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Ausgangslage, kein Wahlresultat für das Regierungsamt.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0042
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Als Termin für den ersten Versuch einer Ministerpräsidentenwahl in Sachsen-Anhalt war der 8. Dezember vorgesehen.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:24:52–00:25:09](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1492s) · nicht bestaetigt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Ungeklärt**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Pressemitteilung des Landtags vom Veröffentlichungstag bestätigt die geplante Sondersitzung. Das Datum belegt keine vorhersehbare Wahlentscheidung.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Landtag Sachsen-Anhalt: Sondersitzung am 8. Dezember](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2026/20261127_Sondersitzung_MP-Wahl.pdf) · Landtag Sachsen-Anhalt: Sondersitzung am 8. Dezember
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Landtag Sachsen-Anhalt: Sondersitzung am 8. Dezember
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0043
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Bei der Wahl zum Landtagspräsidium seien schon die drei für die Ministerpräsidentenwahl fehlenden Stimmen hinzugekommen.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:25:09–00:25:17](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=1509s) · nicht bestaetigt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Ungeklärt**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Tobias Rausch (AfD) erhielt bei der geheimen Wahl zum Landtagspräsidenten 48 Ja-Stimmen. Das sind mindestens neun mehr als die 39 AfD-Mandate, nicht genau drei. Die Parteizugehörigkeiten einzelner Stimmender oder eine Übertragbarkeit auf die Ministerpräsidentenwahl sind nicht feststellbar. Sollte die Formulierung lediglich mindestens drei zusätzliche Stimmen meinen, trifft dieser enge Kern zu.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Landtag: Konstituierende Sitzung und geheime Präsidentenwahl](https://www.landtag.sachsen-anhalt.de/artikel/landtag-hat-sich-konstituiert) · Landtag: Konstituierende Sitzung und geheime Präsidentenwahl
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Landtag: Konstituierende Sitzung und geheime Präsidentenwahl
 
 ### Offene Fragen und Unsicherheiten
 

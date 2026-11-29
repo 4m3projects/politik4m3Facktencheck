@@ -1,6 +1,6 @@
 # Kapitel 07: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 40 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -365,6 +365,96 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 
 - [Bundesregierung: Koalition der Willigen, 19. November 2026](https://www.bundesregierung.de/breg-de/aktuelles/koalition-der-willigen-in-berlin-2461162) · Dokumentiertes Treffen und Abstimmung über die Diplomatie zur Ukraine.
   Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Teilnehmer und Inhalt laufender diplomatischer Abstimmung.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0062
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die deutsche Politik habe die Sprengung der Nord-Stream-Pipelines geschehen lassen.
+
+Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:25:02–01:25:11](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=5102s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Sprengung und Ermittlungen sind unstrittig. Eine Regierungspressekonferenz verweist auf die Zuständigkeit des Generalbundesanwalts und laufende Ermittlungen. Wissen im Vorfeld, eine konkrete Verhinderungsmöglichkeit oder eine bewusste Duldung gehen daraus nicht hervor. Der Satz bleibt offen, soweit er mehr als eine politische Redewendung meint.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Bundesregierung: Regierungspressekonferenz zu den Nord-Stream-Ermittlungen](https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-24-august-2026-2450038) · Bundesregierung: Regierungspressekonferenz zu den Nord-Stream-Ermittlungen
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Bundesregierung: Regierungspressekonferenz zu den Nord-Stream-Ermittlungen
+
+### Offene Fragen und Unsicherheiten
+
+- Konkretisieren, ob der Satz einen bestimmten staatlichen Kenntnisstand oder eine vereitelte Schutzmaßnahme behauptet.
+
+## zl7N0Yf9Iac-A0063
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die AfD lag in bundesweiten Wahlumfragen Ende November ungefähr bei 30 Prozent.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:25:40–01:26:21](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=5140s) · nicht bestaetigt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Ungeklärt**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die zum Gespräch verfügbaren bundesweiten November-Reihen zeigen überwiegend 26 bis 29 Prozent. Eine Oktober-Erhebung wies 30 aus. Der Ausdruck knapp 30 beschreibt eine Größenordnung; er ist keine exakte Einzelmessung und keine Angabe über die nächste Bundestagswahl.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Wahlrecht.de: institutsübergreifende datierte Sonntagsfragen im November 2026](https://www.wahlrecht.de/umfragen/index.htm?level=1) · Wahlrecht.de: institutsübergreifende datierte Sonntagsfragen im November 2026
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Wahlrecht.de: institutsübergreifende datierte Sonntagsfragen im November 2026
 
 ### Offene Fragen und Unsicherheiten
 
