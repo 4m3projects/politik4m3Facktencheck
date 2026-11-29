@@ -1,0 +1,3272 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "zl7N0Yf9Iac",
+    "videoUrl": "https://www.youtube.com/watch?v=zl7N0Yf9Iac",
+    "durationSeconds": 6023,
+    "asOf": "2026-11-29",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "[Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.",
+    "coverageNote": "Teilbestand: 40 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
+  },
+  "legacyPoints": [],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "Originalvideo des WELT-Podcasts",
+      "url": "https://www.youtube.com/watch?v=zl7N0Yf9Iac",
+      "details": "Veröffentlichung 27. November 2026 (deutsche Ortszeit), Laufzeit 1:40:23.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Metadaten des YouTube-Originalplayers; deutsche ASR-Spur war gelistet, lieferte beim Abruf keinen Text."
+    },
+    {
+      "id": "S002",
+      "title": "WELT/Podigee: offizielle Parallelfassung",
+      "url": "https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin",
+      "details": "Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht."
+    },
+    {
+      "id": "S003",
+      "title": "Landeswahlleitung Sachsen-Anhalt: Sitzverteilung 2026",
+      "url": "https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/sitze.html",
+      "details": "Endergebnis vom September 2026, 83 Sitze insgesamt.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S004",
+      "title": "Landtag Sachsen-Anhalt: Landesverfassung",
+      "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Broschueren/Verfassung_Grundgesetz_barrierefrei_261125.pdf",
+      "details": "Artikel 65 Abs. 1 und 2.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S005",
+      "title": "Aufenthaltsgesetz § 60a",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html",
+      "details": "Aussetzung der Abschiebung; Abs. 3 zur fortbestehenden Ausreisepflicht.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S006",
+      "title": "Bundesregierung: Registerauskunft zur Duldung",
+      "url": "https://dserver.bundestag.de/btd/21/088/2108852.pdf",
+      "details": "BT-Drs. 21/8852, AZR-Stichtag 30.09.2026: 200.601 Geduldete.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S007",
+      "title": "Destatis: Ausländische Bevölkerung nach Staatsangehörigkeit",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Tabellen/auslaendische-bevoelkerung-staatsangehoerigkeit-jahre.html",
+      "details": "AZR, Stand 31. Dezember 2025; Staatsangehörigkeit, nicht Ausreisepflicht.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S008",
+      "title": "Destatis: Schutzsuchende zum Jahresende 2025",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/05/PD26_162_125.html",
+      "details": "Pressemitteilung 162 vom 7. Mai 2026; Schutzsuchende nach Staatsangehörigkeit.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S009",
+      "title": "Destatis: Russland und Ukraine",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/ukraine.html",
+      "details": "Bevölkerungsfortschreibung; 1.181.000 ukrainische Staatsangehörige im Juli 2026.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S010",
+      "title": "EU-Rat: Durchführungsbeschluss (EU) 2026/1912",
+      "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1912",
+      "details": "Art. 1; Verlängerung des vorübergehenden Schutzes bis 4. März 2028.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S011",
+      "title": "Asylgesetz §§ 13 und 18",
+      "url": "https://www.gesetze-im-internet.de/asylvfg_1992/BJNR111260992.html",
+      "details": "Asylantrag an der Grenze, Einreise und Zurückweisung.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S012",
+      "title": "Aufenthaltsgesetz § 95 Abs. 5",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__95.html",
+      "details": "Verweis auf den Strafschutz unter den Voraussetzungen von Art. 31 Abs. 1 der Genfer Flüchtlingskonvention.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S013",
+      "title": "Aufenthaltsgesetz §§ 50, 53 und 60",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/BJNR195010004.html",
+      "details": "Ausreisepflicht, Ausweisung, Abschiebungsverbote; getrennte Voraussetzungen.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S014",
+      "title": "Grundgesetz Artikel 16",
+      "url": "https://www.gesetze-im-internet.de/gg/art_16.html",
+      "details": "Schutz deutscher Staatsangehörigkeit vor Entziehung.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S015",
+      "title": "Staatsangehörigkeitsgesetz § 35",
+      "url": "https://www.gesetze-im-internet.de/stag/__35.html",
+      "details": "Voraussetzungen und Zehnjahresfrist der Rücknahme rechtswidriger Einbürgerungen.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S016",
+      "title": "Europäische Kommission: Meldungen zu Schengen-Binnengrenzkontrollen",
+      "url": "https://home-affairs.ec.europa.eu/document/download/11934a69-6a45-4842-af94-18400fd274b7_en?filename=Full+list+of+notifications.pdf",
+      "details": "Deutschland: laufende Meldung 16. September 2026 bis 15. März 2027.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S017",
+      "title": "Deutscher Bundestag: Vertrag mit dem Zentralrat der Juden",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2023/kw42-de-zentralrat-971400",
+      "details": "Einstimmige Annahme des Vertragsgesetzes am 19. Oktober 2023; Anhebung der jährlichen Staatsleistung auf 22 Mio. Euro.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S018",
+      "title": "Bundesregierung: Bericht zur Bekämpfung des Antisemitismus",
+      "url": "https://dserver.bundestag.de/btd/20/144/2014490.pdf",
+      "details": "BT-Drs. 20/14490; staatliche und zivilgesellschaftliche Schutz- und Fördermaßnahmen.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S019",
+      "title": "Bundestag: Reform des Nachrichtendienstrechts",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530",
+      "details": "Abstimmung am Freitag, 13. November 2026.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S020",
+      "title": "Bundestag: Regierungsentwurf zur Nachrichtendienstreform",
+      "url": "https://dserver.bundestag.de/btd/21/078/2107868.pdf",
+      "details": "§ 16 Abs. 6 BVerfSchG-E; Entwurf mit Anlass und Eingriffsschwellen.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S021",
+      "title": "Bundesrat: Gesetzesbeschluss des Bundestags zur Nachrichtendienstreform",
+      "url": "https://dserver.bundestag.de/brd/2026/0694-26.pdf",
+      "details": "BR-Drs. 694/26: Maßgaben, insbesondere zu §§ 59 und 60 BVerfSchG-E; keine Ausfertigung.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S022",
+      "title": "Bundesverfassungsgerichtsgesetz § 43",
+      "url": "https://www.gesetze-im-internet.de/bverfgg/__43.html",
+      "details": "Antragsberechtigung im Parteiverbotsverfahren.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S023",
+      "title": "Bundesverfassungsgerichtsgesetz § 6",
+      "url": "https://www.gesetze-im-internet.de/bverfgg/__6.html",
+      "details": "Vorschläge durch den Wahlausschuss; dafür mindestens acht seiner zwölf Stimmen.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S024",
+      "title": "Bundestag: Wahlausschuss für die Richterwahl",
+      "url": "https://www.bundestag.de/ausschuesse/weitere_gremien/wahlausschuss",
+      "details": "Institutionelle Erläuterung; Mitglieder und Verfahren.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S025",
+      "title": "Bundesverfassungsgericht: Häufig gefragt",
+      "url": "https://www.bundesverfassungsgericht.de/DE/DasBundesverfassungsgericht/HaeufigGefragt/haeufig-gefragt_node.html",
+      "details": "Bundestag und Bundesrat wählen jeweils die Hälfte.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S026",
+      "title": "Bundesverfassungsgericht: Treffen mit der Bundesregierung",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/EN/2021/bvg21-054.html",
+      "details": "Mitteilung zum gemeinsamen Treffen im Kanzleramt am 30. Juni 2021.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S027",
+      "title": "Bundesverfassungsgericht: Beschluss 1 BvR 781/21",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/10/rs20211012_1bvr078121.html",
+      "details": "Beschluss vom 12. Oktober 2021 zum Befangenheitsantrag nach dem Treffen.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S028",
+      "title": "EuGH: Pringle, C-370/12",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A62012CJ0370",
+      "details": "Urteil 27. November 2012, besonders Rn. 129–147 zu Art. 125 AEUV und ESM.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S029",
+      "title": "EuGH: Gauweiler, C-62/14",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A62014CJ0062",
+      "details": "Urteil 16. Juni 2015, Tenor und Rn. 93 ff.; Grenzen für Sekundärmarktkäufe.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S030",
+      "title": "Deutsche Bundesbank: TARGET-Salden",
+      "url": "https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/t2/target-salden-603478",
+      "details": "Abwicklung am Tagesende, übertragene Salden, Zahlungsbeispiel.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S031",
+      "title": "UN-Sicherheitsrat: Resolution 2202 und Minsker Maßnahmenpaket",
+      "url": "https://digitallibrary.un.org/record/787968",
+      "details": "17. Februar 2015; Maßnahmenpaket vom 12. Februar, Protokoll und Memorandum vom September 2014.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S032",
+      "title": "Werchowna Rada: Beschluss vom 22. Februar 2014",
+      "url": "https://www.rada.gov.ua/en/news/News/News%202/88138.html",
+      "details": "Parlamentsbeschluss über Amtsaufgabe und vorgezogene Präsidentschaftswahl.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S033",
+      "title": "UN-Unterrichtung über die Lage in der Ukraine",
+      "url": "https://dppa.un.org/en/node/78520",
+      "details": "UN-Briefing vom 6. März 2015 über Probleme mit der Waffenruhe und Umsetzung.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S034",
+      "title": "RWE: Abbruch der Kühltürme in Gundremmingen",
+      "url": "https://www.rwe.com/presse/rwe-nuclear/2025-10-25-kuehltuerme-der-rueckbauanlage-gundremmingen-erfolgreich-zu-boden-gebracht/",
+      "details": "Betreiberbericht vom 25. Oktober 2025.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S035",
+      "title": "Bayerische Polizei: Sicherheitsbericht",
+      "url": "https://www.polizei.bayern.de/mam/sicherheitsbericht_online_2026.pdf",
+      "details": "Abschnitt Kühlturmniederlegung; Kraftwerk seit 2021 stillgelegt.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S036",
+      "title": "Gemeinde Gundremmingen: Kühlturmsprengung",
+      "url": "https://gundremmingen.de/2025/10/10/weitere-informationen-zur-kuehlturmsprengung/",
+      "details": "Gemeinde nennt Betreiber RWE als für die Durchführung verantwortlich.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S037",
+      "title": "UN-Generalsekretär: Lagebericht Afghanistan",
+      "url": "https://digitallibrary.un.org/record/4127934/files/A_81_363--S_2026_724-EN.pdf",
+      "details": "A/81/363–S/2026/724, September 2026: grenzüberschreitende Feindseligkeiten und zivile Opfer.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S038",
+      "title": "Aufenthaltsgesetz §§ 18a und 18b",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/BJNR195010004.html",
+      "details": "Aufenthaltserlaubnis für Fachkräfte mit beruflicher oder akademischer Ausbildung.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S039",
+      "title": "Aufenthaltsgesetz § 20a",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html",
+      "details": "Chancenkarte mit anderem Zugang als Asyl; ein Zugangsweg verwendet ein Punktesystem.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S040",
+      "title": "Wissenschaftlicher Dienst des britischen Parlaments: Friedensgespräche zur Ukraine",
+      "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10251/CBP-10251.pdf",
+      "details": "Parlamentsbriefing zu den Verhandlungsrunden 2022 und später. Sekundäre institutionelle Chronologie.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S041",
+      "title": "Bundesregierung: Koalition der Willigen, 19. November 2026",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/koalition-der-willigen-in-berlin-2461162",
+      "details": "Dokumentiertes Treffen und Abstimmung über die Diplomatie zur Ukraine.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S042",
+      "title": "Vertrag über die Europäische Union, Art. 50",
+      "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_50/oj/deu",
+      "details": "Norm zum EU-Austritt, nicht eigenständiges Austrittsverfahren aus dem Euro.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S043",
+      "title": "Bundesverfassungsgericht: Verlautbarung zum Maastricht-Urteil",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/1993/bvg93-039.html",
+      "details": "Offizielle Zusammenfassung des Urteils vom 12. Oktober 1993; Inhalt des Urteils von einer behaupteten konkreten Austrittsprozedur trennen.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
+    },
+    {
+      "id": "S044",
+      "title": "Bundesregierung: Ausreisepflicht laut AZR im Juni 2026",
+      "url": "https://dserver.bundestag.de/btd/21/081/2108186.pdf#page=7",
+      "details": "BT-Drs. 21/8186, Antwort 14, bundesweite Registerauskunft zum 30. Juni 2026.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Primärdokuments gelesen."
+    },
+    {
+      "id": "S045",
+      "title": "WELT: Auskunft des Bundesinnenministeriums zum September-Stichtag",
+      "url": "https://www.welt.de/politik/deutschland/article6ae2fe9521fd087fed7ee577/abschiebung-ausgesetzt-zahl-der-geduldeten-in-deutschland-steigt-deutlich-an.html",
+      "details": "Artikel vom 29. Oktober 2026 mit dem dem BMI zugeschriebenen Stichtagswert.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Ausdrücklich als mittelbar veröffentlichte Behördenauskunft gelesen; kein eigener Registerauszug."
+    },
+    {
+      "id": "S046",
+      "title": "BVerfG: Maastricht-Urteil vom 12. Oktober 1993, Entscheidungsgründe",
+      "url": "https://www.servat.unibe.ch/dfr/bv089155.html",
+      "details": "BVerfGE 89, 155 (204 f.); Wiedergabe des Urteiltexts im Fallrechtsarchiv.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Primärdokuments gelesen."
+    },
+    {
+      "id": "S047",
+      "title": "Wissenschaftliche Dienste des Bundestages: Ausscheiden aus der Eurozone",
+      "url": "https://www.bundestag.de/resource/blob/414520/WD-11-144-12-pdf.pdf",
+      "details": "WD 11 – 3000 – 144/12, Abschnitte 2.2.2.2 und 2.2.4; wissenschaftliche Ausarbeitung, kein bindendes Urteil.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Primärdokuments gelesen."
+    },
+    {
+      "id": "S048",
+      "title": "Berliner Senatskanzlei: Vorschau auf die Bundesratssitzung am 18. Dezember 2026",
+      "url": "https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php",
+      "details": "Vorschau für die zweite Beratung der Nachrichtendienstreform (BR-Drs. 694/26); kein Beschluss.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Primärdokuments gelesen."
+    },
+    {
+      "id": "S049",
+      "title": "Vertrag über die Arbeitsweise der EU: Artikel 140",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A12016E140",
+      "details": "Absatz 3: Verfahren bei Euro-Einführung und unwiderrufliche Festlegung des Umrechnungskurses.",
+      "accessedOn": "2026-11-28",
+      "accessBasis": "Einschlägige Passage des Vertragstexts gelesen."
+    },
+    {
+      "id": "S050",
+      "title": "Zentralrat der Juden: öffentlich beschriebene Zusammensetzung der Organe",
+      "url": "https://www.zentralratderjuden.de/der-zentralrat/organe/",
+      "details": "Organe mit verlinkten Angaben zu Ratsversammlung, Direktorium und Präsidium.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S051",
+      "title": "Zentralrat der Juden: Ablauf der Wahl des Präsidiums und des Präsidenten 2022",
+      "url": "https://www.zentralratderjuden.de/presseerklaerungen/zeichen-der-kontinuitaet-dr-schuster-in-eine-dritte-amtszeit-gewaehlt/",
+      "details": "Offizielle Mitteilung über die Gremienwahlen und Wiederwahl von Josef Schuster.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S052",
+      "title": "WELT: Josef Schusters Stellungnahme zum Vorwurf von Weidel",
+      "url": "https://www.welt.de/politik/deutschland/article6b0964196a4ea151d91c23a0/zentralrat-reagiert-auf-weidel-die-afd-sucht-seit-jahren-nach-einem-feigenblatt-fuer-ihre-ressentimentgeladene-politik.html",
+      "details": "Marc Felix Serrao, 27. November 2026. Direkt eingeholte Stellungnahme des Betroffenen; bestätigt auch die Zuordnung der Interviewaussage.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S053",
+      "title": "Hamburgische Bürgerschaft: Inhalt des Antrags zur Prüfung eines AfD-Verbots",
+      "url": "https://www.hamburgische-buergerschaft.de/aktuelles/nachrichten/diese-woche-in-der-buergerschaft-kw40-1222072",
+      "details": "Amtliche Zusammenfassung: Prüfung durch Arbeitsgruppe, erst bei ausreichender Grundlage für Einleitung einsetzen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S054",
+      "title": "Hamburgische Bürgerschaft: Beschlussprotokoll vom 30. September 2026",
+      "url": "https://www.hamburgische-buergerschaft.de/resource/blob/1225322/3c2e8e2cd174e63c589c5041e2753892/30-vorl-beschlussprotokoll-30-09-2026-002--data.pdf#page=4",
+      "details": "Vorläufiges Beschlussprotokoll, Blatt 4, TOP 44, Drucksache 23/5399, mehrheitlich angenommen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S055",
+      "title": "Grundgesetz: Artikel 52 Absatz 3",
+      "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+      "details": "Abstimmung des Bundesrates grundsätzlich mit mindestens der Mehrheit seiner Stimmen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S056",
+      "title": "Ukrainische Delegation: Sicherheitsgarantien als Verhandlungsbedingung",
+      "url": "https://www.president.gov.ua/en/news/na-peregovorah-iz-rosiyeyu-ukrayinska-delegaciya-oficijno-pr-73933",
+      "details": "Presseunterrichtung des ukrainischen Präsidialamts vom 29. März 2022.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S057",
+      "title": "Britische Regierung: Besuch von Boris Johnson in Kyjiw am 9. April 2022",
+      "url": "https://www.gov.uk/government/news/prime-minister-pledges-uks-unwavering-support-to-ukraine-on-visit-to-kyiv-9-april-2022",
+      "details": "Mitteilung des britischen Premierministeramts am Tag des Treffens.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S058",
+      "title": "Vertragsentwürfe aus den Verhandlungen 2022: dokumentierte Textstellen",
+      "url": "https://censor.net/en/resonance/3494884/peregovor_ukrayn_y_rf_v_2022",
+      "details": "Wiedergabe der Recherche der New York Times; Auszüge und Links zu Dokumenten, darunter der Entwurf vom 15. April 2022.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Wiedergegebene Entwurfspassagen gelesen; Herkunft der veröffentlichten Version beachtet."
+    },
+    {
+      "id": "S059",
+      "title": "Dawyd Arachamija: Interview vom 24. November 2023, Transkript",
+      "url": "https://censor.net/ua/videonews/3458085/na_zahodi_jyvut_za_stsenariyem_ne_daty_ukrayini_prograty_ale_i_ne_daty_rosiyi_rozvalytysya_intervyu",
+      "details": "Ukrainische Wiedergabe des zusammenhängenden Gesprächs; Ausgangsvideo mit einschlägiger Passage ab etwa Minute 27.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S060",
+      "title": "Wolodymyr Selenskyj: Antwort auf die Frage nach Johnsons Rolle",
+      "url": "https://www.theguardian.com/world/video/2025/feb/12/zelenskyy-rejects-claim-boris-johnson-talked-him-out-of-peace-deal-with-russia-in-2022-video",
+      "details": "Interviewausschnitt und begleitende Wiedergabe vom Februar 2025.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Textliche Wiedergabe des aufgezeichneten Interviews gelesen."
+    },
+    {
+      "id": "S061",
+      "title": "Marc Felix Serrao: Bericht über Weidels Aussagen zu den Friedensverhandlungen",
+      "url": "https://www.aol.com/articles/afd-leader-blames-boris-johnson-190032000.html",
+      "details": "Am 27. November 2026 veröffentlichter englischsprachiger Bericht des Interviewmoderators.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S062",
+      "title": "Deutscher Bundestag: FDP-Antrag 19/30992",
+      "url": "https://dserver.bundestag.de/btd/19/309/1930992.pdf",
+      "details": "Entschließungsantrag vom 22. Juni 2021; verlangt unter anderem ein Betätigungsverbot der Hamas.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S063",
+      "title": "Deutscher Bundestag: Abstimmungsprotokoll zu 19/30992",
+      "url": "https://dserver.bundestag.de/btp/19/19236.pdf#page=253",
+      "details": "Plenarprotokoll 19/236, S. 30753: Ablehnung des FDP-Antrags bei Zustimmung der AfD, der FDP und der Grünen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S064",
+      "title": "Deutscher Bundestag: Einstimmig angenommener Entschließungsantrag 20/8736",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2023/kw41-de-regierungserklaerung-israel-entschliessungsantrag-973308",
+      "details": "12. Oktober 2023; Zustimmung aller Fraktionen und Wortlaut, Abschnitt II Nr. 7.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S065",
+      "title": "Deutscher Bundestag: AfD-Antrag 20/8738",
+      "url": "https://dserver.bundestag.de/btd/20/087/2008738.pdf",
+      "details": "Die operative Verbotsforderung nennt die PFLP und ihre Vorfeldorganisationen, nicht die Hamas selbst.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S066",
+      "title": "Deutscher Bundestag: Beratung des AfD-Antrags 19/10624",
+      "url": "https://dserver.bundestag.de/btp/19/19104.pdf#page=104",
+      "details": "Plenarprotokoll 19/104, TOP 8; Gegenstand war die Hisbollah. Die Hamas wurde in der Rede nach einer Korrektur ebenfalls erwähnt.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S067",
+      "title": "Bundesanzeiger: Verbot der Betätigung der Hamas",
+      "url": "https://www.bundesanzeiger.de/pub/publication/M0JVrk5Qop55DhqscjE/content/M0JVrk5Qop55DhqscjE/BAnz%20AT%2002.11.2023%20B10.pdf",
+      "details": "BAnz AT 02.11.2023 B10; Verbotsverfügung des Bundesinnenministeriums.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S068",
+      "title": "Deutscher Bundestag: Abstimmungen zu drei Hisbollah-Anträgen",
+      "url": "https://www.bundestag.de/webarchiv/textarchiv/2019/kw51-de-hisbollah-673044",
+      "details": "19. Dezember 2019: Ablehnung von 19/10624; Annahme von 19/16046 für ein Betätigungsverbot.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S069",
+      "title": "Deutscher Bundestag: namentliche Abstimmung zum AfD-Antrag 19/10624",
+      "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung/?id=646",
+      "details": "Fraktionsaufschlüsselung zum Votum über die Empfehlung zur Ablehnung: 569 Ja, 77 Nein, 3 Enthaltungen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S070",
+      "title": "Bundesanzeiger: Verbot der Betätigung der Hisbollah",
+      "url": "https://www.bundesanzeiger.de/pub/publication/eY1OuesFlIac4oHYYzy",
+      "details": "BAnz AT 30.04.2020 B1; Verfügung vom 26. März 2020.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Stelle des amtlichen Dokuments gelesen."
+    },
+    {
+      "id": "S071",
+      "title": "Bundeskriminalamt: Bundeslagebild Kriminalität im Kontext von Zuwanderung 2024",
+      "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/KriminalitaetImKontextVonZuwanderung/KriminalitaetImKontextVonZuwanderung_2024.pdf?__blob=publicationFile",
+      "details": "S. 4–6: Aufenthaltsanlässe und keine verlässliche Grundgesamtheit für diese PKS-Statusgruppe; S. 54, Tabelle 11: PKS-Schlüssel 200000, absolute Tatverdächtigenzahlen 2023 und 2024.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Offizielles BKA-PDF gelesen; Methodik und Tabelle direkt abgeglichen."
+    },
+    {
+      "id": "S072",
+      "title": "Bundeskriminalamt: PKS 2025, Bund, Tabelle T62 zu Staatsangehörigkeiten",
+      "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2025/Bund/Tatverdaechtige/BU-TV-22-T62-TV-Staatsangehoerigkeiten_xls.xlsx?__blob=publicationFile&v=2",
+      "details": "Blatt T62 BKA, Zeile 106, Schlüssel 200000, Afghanistan in Spalte EL: 14.422. Sechsthöchste Zahl unter den ausgewiesenen nichtdeutschen Staatsangehörigkeiten; Personen mit deutscher und weiterer Staatsangehörigkeit zählen als deutsch.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Offizielle Arbeitsmappe heruntergeladen und einzelne Staatsangehörigkeiten nach absoluten Tatverdächtigenzahlen sortiert."
+    }
+  ],
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "Alice Weidel",
+      "videoRole": "Gast",
+      "identityBasis": "Herausgeberinformation und Gesprächsrollen im Transkript."
+    },
+    {
+      "id": "SP02",
+      "name": "Marc Felix Serrao",
+      "videoRole": "Moderation",
+      "identityBasis": "Herausgeberinformation; keine individuelle Stimmzuordnung bei den Fundstellen."
+    },
+    {
+      "id": "SP03",
+      "name": "Andreas Rosenfelder",
+      "videoRole": "Moderation",
+      "identityBasis": "Herausgeberinformation; keine individuelle Stimmzuordnung bei den Fundstellen."
+    }
+  ],
+  "claims": [
+    {
+      "id": "zl7N0Yf9Iac-A0001",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die AfD erhielt in Sachsen-Anhalt 39 Mandate. Für die Mehrheit der Mitglieder sind 42 Stimmen nötig.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Endergebnis weist 39 von 83 Sitzen der AfD zu. Die Mehrheit aller Mitglieder beginnt bei 42. Drei weitere Stimmen wären nötig, wenn alle 39 für dieselbe Person stimmen.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Mandatszahlen."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Anforderung für die ersten beiden Wahlgänge."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0001",
+          "startSeconds": 1501,
+          "endSeconds": 1511,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle aus dem Gespräch; keine sichere Zuordnung zu einem der zwei Moderatoren.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0002",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im dritten Wahlgang für das Amt des Ministerpräsidenten genüge eine relative Mehrheit.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Artikel 65 Abs. 2 fordert für den weiteren Wahlgang die Mehrheit der abgegebenen Stimmen. Dieser Wahlgang findet nur statt, wenn nach zwei erfolglosen Wahlgängen die vorzeitige Beendigung der Wahlperiode keine Mitgliedermehrheit erhält. Ein bloßer Vorsprung vor anderen Kandidaten genügt nicht.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Wortlaut der Landesverfassung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0002",
+          "startSeconds": 1573,
+          "endSeconds": 1578,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle aus dem Gespräch; keine sichere Zuordnung zu einem der zwei Moderatoren.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Landesverfassung verlangt die Mehrheit der abgegebenen Stimmen, nicht nur mehr Stimmen als jeder andere Kandidat."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0003",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Prognose",
+      "description": "Weidel erwartet, dass Ulrich Siegmund im ersten Wahlgang Ministerpräsident wird.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Das ist eine Vorhersage über eine künftige geheime Abstimmung. Die Sitzverteilung beweist nicht, wie Abgeordnete abstimmen werden.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Geheime Wahl."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Ausgangslage, kein Wahlresultat für das Regierungsamt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0003",
+          "startSeconds": 1542,
+          "endSeconds": 1553,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0004",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Deutschland seien ungefähr eine Viertelmillion Menschen ausreisepflichtig.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Für die vollziehbare Ausreisepflicht stützt die Registerauskunft diese gerundete Größenordnung: 258.845 Personen am 30. Juni 2026, darunter 199.271 mit Duldung. Für den 30. September 2026 nennt WELT unter Berufung auf das Bundesinnenministerium 256.873 Personen insgesamt; die gesonderte Antwort der Bundesregierung nennt 200.601 Geduldete. Beide Gesamtzahlen liegen etwas über 250.000. Die Einordnung gilt für die ausdrückliche Näherung und nicht für eine Obergrenze von 250.000. Geduldete sind Teil dieser Gesamtgruppe, nicht zusätzlich hinzuzurechnen.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Zahl der Geduldeten, nicht der gesamten Gruppe."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Ausreisepflicht bleibt bei Duldung grundsätzlich unberührt."
+        },
+        {
+          "sourceId": "S044",
+          "note": "Direkte bundesweite Gesamtzahl; Duldung ist Teilgruppe."
+        },
+        {
+          "sourceId": "S045",
+          "note": "Näheres Stichtagsdatum, Gesamtzahl über WELT mit Zuschreibung an das BMI."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0004",
+          "startSeconds": 1800,
+          "endSeconds": 1819,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0005",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Eine Duldung habe abgelehnten Asylsuchenden nachträglich einen legalen Aufenthaltsstatus verschafft.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Duldung setzt die Abschiebung vorübergehend aus. Sie ist kein Aufenthaltstitel und beseitigt laut § 60a Abs. 3 die Ausreisepflicht nicht. Eine ausgesetzte Abschiebung darf nicht mit der Erteilung eines Aufenthaltsrechts gleichgesetzt werden.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S005",
+          "note": "§ 60a, insbesondere Abs. 3."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0005",
+          "startSeconds": 1846,
+          "endSeconds": 1870,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Eine Duldung ist kein Aufenthaltstitel und lässt die Ausreisepflicht grundsätzlich bestehen."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0006",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Deutschland leben in der Größenordnung von 900.000 Menschen mit syrischer Staatsangehörigkeit.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Ende 2025 weist die amtliche Statistik 936.285 Menschen mit syrischer Staatsangehörigkeit aus. Die Größenordnung stimmt für diesen Stichtag. Sie umfasst nicht nur Schutzsuchende: Destatis zählt davon getrennt 669.000 syrische Schutzsuchende.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Bestand nach Staatsangehörigkeit."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Gesonderter Bestand an Schutzsuchenden."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0006",
+          "startSeconds": 1937,
+          "endSeconds": 1948,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0007",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Aus der Lage in Syrien leitet Weidel die Rückkehr der gesamten genannten Gruppe ab.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Zahl der syrischen Staatsangehörigen ist keine Zahl der Ausreisepflichtigen. Die politische Forderung selbst ist kein Faktenurteil. Ihre rechtliche Begründung unterschlägt, dass Aufenthaltsrechte, Schutzstatus und Abschiebungsverbote nicht automatisch für alle durch eine veränderte Lage entfallen. Zu prüfen sind der jeweilige Aufenthaltsgrund und Schutz im Einzelfall.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Bevölkerung nach Staatsangehörigkeit."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Voraussetzungen von Ausreisepflicht und Abschiebung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0007",
+          "startSeconds": 1937,
+          "endSeconds": 1948,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Die Zahl syrischer Staatsangehöriger ist keine Zahl ausreisepflichtiger Menschen; Aufenthalts- und Schutzgründe unterscheiden sich."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0008",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Nach der Polizeilichen Kriminalstatistik gehöre die afghanische Gruppe bei Rohheitsdelikten zu den am stärksten belasteten.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Zwei amtliche Auswertungen stützen eine enge Lesart nach absoluten Tatverdächtigenzahlen. Im BKA-Lagebild für 2024 lag Afghanistan mit 7.622 hinter Syrien (16.601) und vor der Ukraine (7.029) auf Rang zwei unter den nach bestimmten Aufenthaltsanlässen erfassten Zuwanderern; 2023 ebenfalls Rang zwei. Die breitere Bundes-PKS 2025 (T62) weist für Afghanistan 14.422 aus, Rang sechs unter den nichtdeutschen Staatsangehörigkeiten. Beide Auswertungen nutzen dieselbe Deliktgruppe (Schlüssel 200000), aber nicht dieselbe Personengruppe. Es sind registrierte Tatverdächtige, nicht Verurteilte oder Quoten. Für die engere Statusgruppe fehlt laut BKA ein verlässlicher Bevölkerungsnenner. Die Formulierung im Gespräch legt weder Gruppe noch Maßstab oder Jahr fest; eine Rangfolge pro Kopf bzw. ein allgemeiner Schluss über afghanische Menschen ist dadurch nicht belegt.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Zwei BKA-Auswertungen für den absoluten Rang abgeglichen; pauschale Lesart bleibt offen."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S071",
+          "note": "S. 4–6 und Tabelle 11: Rang zwei nach absoluten Zahlen in der eingegrenzten Statusgruppe, keine belastbare Pro-Kopf-Quote."
+        },
+        {
+          "sourceId": "S072",
+          "note": "T62, Schlüssel 200000: Rang sechs nach absoluten Zahlen unter allen ausgewiesenen nichtdeutschen Staatsangehörigkeiten."
+        }
+      ],
+      "openQuestions": [
+        "Welche PKS-Auswertung, Statusgruppe und welcher Maßstab waren gemeint? Eine Pro-Kopf-Rangfolge für die engere Statusgruppe ist mit dem verfügbaren Nenner nicht ableitbar."
+      ],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0008",
+          "startSeconds": 1957,
+          "endSeconds": 1976,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0009",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Zahl ukrainischer Staatsangehöriger in Deutschland liegt in der Größenordnung von rund 1,1 Millionen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Destatis nennt für Juli 2026 rund 1,181 Millionen auf Basis der Bevölkerungsfortschreibung. Andere Registrierungen erfassen andere Gruppen. Dieser Sachkern ist getrennt von Weidels Rückkehrforderung zu lesen.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Bevölkerungsfortschreibung."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Andere Bezugsgruppe: Schutzsuchende, Ende 2025 etwa 1,164 Millionen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0009",
+          "startSeconds": 1984,
+          "endSeconds": 1997,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0010",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Nach Ende der Kriegshandlungen müssten die genannten Ukrainerinnen und Ukrainer insgesamt zurückkehren.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der EU-Ratsbeschluss verlängert den vorübergehenden Schutz bis 4. März 2028. Bei einer sicheren und dauerhaften Rückkehrmöglichkeit kommt eine Änderung auf EU-Ebene in Betracht; aus einem Ende der Kämpfe ergibt sich keine automatische pauschale Rückkehrpflicht aller ukrainischen Staatsangehörigen. Andere Aufenthaltsrechte sind unabhängig zu behandeln.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Befristete Verlängerung, kein automatischer Wegfall durch eine Waffenruhe."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Individuelle Voraussetzungen der Ausreisepflicht."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0010",
+          "startSeconds": 1984,
+          "endSeconds": 1997,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Ein Ende der Kämpfe löst keine automatische Rückkehrpflicht für alle in Deutschland lebenden ukrainischen Staatsangehörigen aus."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0011",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Jeder Grenzübertritt in dem beschriebenen Asylkontext sei rechtswidrig und verstoße gegen deutsche und internationale Normen.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Das Asylgesetz regelt ausdrücklich Schutzgesuche bei der Grenzbehörde und behandelt unerlaubte Einreise und Asylantrag als getrennte Fragen. § 95 Abs. 5 AufenthG lässt Art. 31 Abs. 1 der Genfer Flüchtlingskonvention unberührt. Je nach Ausgangslage kann eine Einreise erlaubt sein, zurückgewiesen werden oder ohne Strafe bleiben. Die widerlegte Aussage ist die pauschale Gleichsetzung, nicht die Behauptung, sämtliche Einreisen ohne Erlaubnis seien legal.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Insbesondere §§ 13 und 18."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Gesetzlicher Vorbehalt zugunsten der Flüchtlingskonvention."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0011",
+          "startSeconds": 2107,
+          "endSeconds": 2123,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Das Recht unterscheidet Einreise, Schutzgesuch und Strafbarkeit. Nicht jeder Grenzübertritt im Asylkontext ist rechtswidrig."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0012",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Deutschlands Grenzen seien auch im November 2026 ohne wirksame Kontrollen weit offen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Kommission führt angemeldete deutsche Kontrollen an den Landbinnengrenzen für den Zeitraum vom 16. September 2026 bis 15. März 2027. Kontrollen bedeuten keine lückenlose Sperrung, widerlegen aber den Eindruck, dass es keinerlei Kontrollen gebe. Ob die Maßnahmen eine politische Wende darstellen, ist eine gesonderte Wertung.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Meldezeitraum und räumlicher Umfang."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0012",
+          "startSeconds": 2358,
+          "endSeconds": 2380,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Deutschland hatte im November 2026 Kontrollen an seinen Landbinnengrenzen angemeldet; sie sind keine vollständige Grenzschließung."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0013",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Eine erschlichene rechtswidrige Einbürgerung kann nach individueller Prüfung zurückgenommen werden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "§ 35 StAG erlaubt die Rücknahme nur bei bestimmten Gründen, etwa arglistiger Täuschung, Bestechung oder bewusst falschen Angaben, und begrenzt sie auf zehn Jahre. Ein fehlender Sprachtest allein genügt nicht; es gibt außerdem gesetzliche Alternativen und Ausnahmen.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S015",
+          "note": "§ 35, einschließlich Frist."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Verfassungsrechtlicher Rahmen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0013",
+          "startSeconds": 2460,
+          "endSeconds": 2495,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0014",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Nur die AfD schütze jüdisches Leben in Deutschland.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Formulierung ist eine politische Selbstzuschreibung. Soweit sie andere organisierte Schutz- und Fördermaßnahmen ausschließt, fehlt entscheidender Kontext: Der Bundestag stimmte 2023 dem Vertrag zur Erhöhung der Staatsleistung für den Zentralrat zu. Der Regierungsbericht dokumentiert weitere staatliche und zivilgesellschaftliche Maßnahmen. Das misst weder die Wirksamkeit aller Maßnahmen noch die Haltung jedes Politikers.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Konkrete öffentlich beschlossene Förderung."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Bericht zu weiteren Schutz- und Fördermaßnahmen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0014",
+          "startSeconds": 3065,
+          "endSeconds": 3098,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Bund und Länder sowie zivilgesellschaftliche Träger unterstützen jüdisches Leben und bekämpfen Antisemitismus; das ist kein Alleinstellungsmerkmal."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0015",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die CDU steuere den Zentralrat der Juden in Deutschland.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die veröffentlichten Regeln sehen keine Ernennungsrolle der CDU vor. Jüdische Landesverbände und Großgemeinden entsenden Delegierte; Ratsversammlung und Direktorium wählen das Präsidium, dieses den Präsidenten. Die Wahl von 2022 dokumentiert dieses Verfahren. Die jährliche Bundesleistung stieg 2023 nach einstimmigem Bundestagsbeschluss von 13 auf 22 Millionen Euro. Daraus ergibt sich kein Steuerungsrecht einer Partei. Josef Schuster wies Weidels Vorwurf auf Anfrage der WELT zurück. Das ist die Stellungnahme des Betroffenen, kein unabhängiger Beweis gegen jede informelle Einflussnahme. Weidel nennt in der Passage keinen überprüfbaren Einflussvorgang; die weitergehende Behauptung bleibt offen.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Vertrag mit dem Bund, kein Nachweis eines Weisungsrechts einer Partei."
+        },
+        {
+          "sourceId": "S050",
+          "note": "Beschreibung der internen Wahl- und Kontrollzuständigkeiten."
+        },
+        {
+          "sourceId": "S051",
+          "note": "Dokumentiert die formellen Zuständigkeiten anhand einer tatsächlichen Wahl."
+        },
+        {
+          "sourceId": "S052",
+          "note": "Schuster widerspricht der Behauptung; als Stellungnahme des Betroffenen eingeordnet."
+        }
+      ],
+      "openQuestions": [
+        "Gibt es einen konkret bezeichneten Vorgang, bei dem die CDU eine Entscheidung oder öffentliche Position des Zentralrats veranlasst oder gesteuert hat?"
+      ],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0015",
+          "startSeconds": 3074,
+          "endSeconds": 3088,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel. Interviewmoderator Marc Felix Serrao ordnet die konkrete Behauptung in seiner WELT-Nachberichterstattung ausdrücklich Weidel zu.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0039",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die AfD habe im Bundestag ein Verbot der Hamas beantragt; der Antrag sei abgelehnt worden.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Ein abgelehnter Antrag mit der geforderten Maßnahme ist nachweisbar: 19/30992 verlangte 2021 ein Betätigungsverbot für die Hamas. Eingebracht hatte ihn die FDP; die AfD stimmte dafür. Ein anderer AfD-Antrag, 20/8738, richtete sich gegen die PFLP und ihre Vorfeldorganisationen und ist nicht mit einem Hamas-Verbotsantrag gleichzusetzen. In der Hisbollah-Debatte 2019 sprach eine AfD-Abgeordnete auch ein Hamas-Verbot an, doch die dort behandelte Vorlage galt der Hisbollah. Am 12. Oktober 2023 nahm der Bundestag mit Stimmen aller Fraktionen einen Antrag von SPD, CDU/CSU, Grünen und FDP an, der ein umgehendes Betätigungsverbot für die Hamas forderte. Das Bundesinnenministerium machte das Verbot am 2. November 2023 bekannt. Der im Interview behauptete, abgelehnte AfD-Antrag bleibt ohne identifizierbare Drucksache.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalvideo."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S062",
+          "note": "Tatsächliche Antragstellerin FDP."
+        },
+        {
+          "sourceId": "S063",
+          "note": "Votum und Unterstützung durch die AfD."
+        },
+        {
+          "sourceId": "S064",
+          "note": "Einstimmig angenommene Aufforderung zum Hamas-Verbot."
+        },
+        {
+          "sourceId": "S065",
+          "note": "Abweichender Gegenstand der AfD-Vorlage."
+        },
+        {
+          "sourceId": "S066",
+          "note": "Mündliche Wortmeldung ist kein Hamas-Verbotsantrag."
+        },
+        {
+          "sourceId": "S067",
+          "note": "Umsetzung durch das Bundesinnenministerium."
+        }
+      ],
+      "openQuestions": [
+        "Welche konkrete Drucksache meinte Weidel? Ein nicht gefundener Antrag ist kein Beweis, dass es keinen gab."
+      ],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0039",
+          "startSeconds": 3108,
+          "endSeconds": 3113,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts auf die Frage zu Israels Sicherheit. In der Parallelfassung klarer Sprecherwechsel von der Moderation zum Gast; keine bestätigte Einzelstimme im YouTube-Original.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0040",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die anderen Bundestagsfraktionen lehnten den AfD-Antrag zum Verbot der Hisbollah ab.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der AfD-Antrag 19/10624 zielte auf die Prüfung und gegebenenfalls den Erlass eines Verbots der Gesamtvereinigung. Am 19. Dezember 2019 stimmten die anderen Fraktionen für seine Ablehnung. In derselben Sitzung nahm der Bundestag allerdings den Antrag 19/16046 von CDU/CSU, SPD und FDP für ein Betätigungsverbot an. Die AfD enthielt sich dabei. Im April 2020 wurde das Betätigungsverbot im Bundesanzeiger bekannt gemacht. Die Ablehnung der AfD-Vorlage ist daher belegt, aber nicht mit der Ablehnung eines Betätigungsverbots gleichzusetzen.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalvideo."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S068",
+          "note": "Die beiden Vorlagen und ihr unterschiedliches Abstimmungsergebnis."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Fraktionsbezogene Stimmverteilung zur Ablehnung der AfD-Vorlage."
+        },
+        {
+          "sourceId": "S070",
+          "note": "Umsetzung des Betätigungsverbots 2020."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0040",
+          "startSeconds": 3113,
+          "endSeconds": 3119,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts auf die Frage zu Israels Sicherheit. In der Parallelfassung klarer Sprecherwechsel von der Moderation zum Gast; keine bestätigte Einzelstimme im YouTube-Original.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0016",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Prognose",
+      "description": "Weidel erwartet 2027 einen Versuch, ein AfD-Verbotsverfahren einzuleiten.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Das ist eine Vorhersage und keine Feststellung, dass bereits ein Antrag gestellt wurde. Bundestag, Bundesrat oder Bundesregierung können einen Antrag stellen; die Entscheidung liegt beim Bundesverfassungsgericht. Die Aussage über bereits vorhandene politische Mehrheiten wird separat geprüft.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Antragsberechtigung, kein Nachweis eines Antrags."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0016",
+          "startSeconds": 3555,
+          "endSeconds": 3570,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0017",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für einen AfD-Verbotsantrag gebe es im Bundesrat bereits eine Mehrheit.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die Frage der Moderation nennt den Bundesrat ausdrücklich; Weidel bestätigt daraufhin, dass die Mehrheiten bereits bestünden. Eine Mehrheit für die Einsetzung einer Arbeitsgruppe wäre nicht mit einer Mehrheit für einen späteren Antrag gleichzusetzen. Die Hamburgische Bürgerschaft stimmte am 30. September für die Prüfung und knüpfte die Unterstützung eines Antrags auf Bundesebene an ein ausreichendes Prüfergebnis. Das ist keine vorbehaltlose Stimmzusage des Landes für die Antragstellung. Für die behauptete Mehrheit von mindestens 35 der 69 Bundesratsstimmen ist zum Interviewstand keine belastbare Aufstellung belegt.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Antragsorgane, keine Mehrheitsfeststellung."
+        },
+        {
+          "sourceId": "S053",
+          "note": "Prüfauftrag und Unterstützung eines späteren Antrags unterschieden."
+        },
+        {
+          "sourceId": "S054",
+          "note": "Belegt die Annahme des konditionierten Prüfauftrags im Landesparlament, nicht eine Bundesratsabstimmung."
+        },
+        {
+          "sourceId": "S055",
+          "note": "Rechtsgrundlage für die Mehrheit der Bundesratsstimmen."
+        }
+      ],
+      "openQuestions": [
+        "Gab es zum Interviewstand eine dokumentierte Liste der für die Antragstellung zusagenden Landesregierungen oder einen entsprechenden Bundesratsbeschluss?"
+      ],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0017",
+          "startSeconds": 3560,
+          "endSeconds": 3570,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0018",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Bundestag beschloss die Reform des Nachrichtendienstrechts am 13. November 2026.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Bundestagsarchiv bestätigt den Beschluss vom Freitag, 13. November. Der Bundestagsbeschluss allein ist nicht mit Verkündung und Inkrafttreten gleichzusetzen. Die Berliner Senatskanzlei kündigte die zweite Beratung im Bundesrat für den 18. Dezember an. Die Vorschau belegt keine Entscheidung des Bundesrates.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Wahl- und Beschlussdatum."
+        },
+        {
+          "sourceId": "S021",
+          "note": "Gesetzesbeschluss im Bundesratsverfahren."
+        },
+        {
+          "sourceId": "S048",
+          "note": "Zweite Beratung im Bundesrat am 18. Dezember angekündigt; keine Verkündung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0018",
+          "startSeconds": 3586,
+          "endSeconds": 3596,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0019",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Reform erlaube den Nachrichtendiensten nun das heimliche Eindringen in Privatwohnungen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der Beschluss enthält tatsächlich eine Grundlage für verdecktes Betreten in bestimmten Fällen. Für den Verfassungsschutz nennt der Entwurf eine konkretisierte Gefahr für besonders gewichtige Rechtsgüter und eine besondere Anordnung. Die beschlossene Fassung präzisiert die Schutzmaßnahmen und die Vorabkontrolle mit einer Eilregelung. Das ist keine allgemeine Befugnis für beliebige Wohnungen und der Bundestagsbeschluss ist noch kein Nachweis des Inkrafttretens.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S020",
+          "note": "§ 16 Abs. 6 BVerfSchG-E."
+        },
+        {
+          "sourceId": "S021",
+          "note": "§§ 59 und 60 in der beschlossenen Fassung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0019",
+          "startSeconds": 3590,
+          "endSeconds": 3597,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Das verdeckte Betreten ist im Gesetzesbeschluss an besondere Voraussetzungen gebunden; er erlaubt keine beliebigen Wohnungseingriffe."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0020",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Reform ermögliche Datenänderungen durch Nachrichtendienste, auch im Sinne von erfundenen Beweisen gegen Betroffene.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Das Vorhaben enthält technische Eingriffsbefugnisse. Aus einer Befugnis zum Schutz vor einer Gefahr oder zum Ändern von Daten folgt keine Befugnis, Beweise zu fälschen. Der beschlossene Zusatz zu § 59 schließt Maßnahmen zur Diskreditierung durch Falschinformation ausdrücklich aus. Die Behauptung über ein geplantes Vorgehen gegen die AfD folgt daraus nicht.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Gesetzesentwurf mit getrennten Rechtsgrundlagen für technische Eingriffe."
+        },
+        {
+          "sourceId": "S021",
+          "note": "Maßgaben zu § 59 und unabhängiger Vorabkontrolle nach § 60."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0020",
+          "startSeconds": 3597,
+          "endSeconds": 3620,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Technische Eingriffsbefugnisse sind keine Befugnis, Beweise zu erfinden. Der Beschluss schließt Falschinformation zur Diskreditierung aus."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0021",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die AfD sei bei Vorschlägen für die Wahl der Verfassungsrichter ausgeschlossen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "§ 6 BVerfGG gibt das formelle Vorschlagsrecht dem Wahlausschuss, nicht einzelnen Parteien. Eine Nominierung braucht dort mindestens acht Stimmen. Davon zu trennen sind politische Absprachen der Fraktionen und die tatsächliche Möglichkeit, eigene Vorschläge durchzusetzen. Die Behauptung eines gesetzlichen parteispezifischen Ausschlusses wird durch das Gesetz nicht gestützt.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Formelles Verfahren und acht erforderliche Stimmen."
+        },
+        {
+          "sourceId": "S024",
+          "note": "Wahlausschuss des Bundestags."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0021",
+          "startSeconds": 3637,
+          "endSeconds": 3647,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Das formelle Vorschlagsrecht liegt beim Wahlausschuss, nicht bei einzelnen Parteien. Das Gesetz nennt keinen Ausschluss der AfD."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0022",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Bundestag bestimme die Auswahl der Verfassungsrichter.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der Bundestag wählt die Hälfte der Richter auf Vorschlag seines Ausschusses. Die andere Hälfte wählt der Bundesrat. Die parlamentarische Wahl ist von der Unabhängigkeit in einzelnen Entscheidungen zu unterscheiden.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Wahlverfahren im Bundestag."
+        },
+        {
+          "sourceId": "S025",
+          "note": "Aufteilung der Richterwahl zwischen Bundestag und Bundesrat."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0022",
+          "startSeconds": 3715,
+          "endSeconds": 3722,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Der Bundestag wählt die Hälfte der Richterinnen und Richter; für die andere Hälfte ist der Bundesrat zuständig."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0023",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bundesverfassungsrichter trafen sich 2021 mit der Bundesregierung zu einem Abendessen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das gemeinsame Abendessen am 30. Juni 2021 im Bundeskanzleramt ist durch das Bundesverfassungsgericht dokumentiert. Der darauf gestützte Befangenheitsantrag ist ein anderer Prüfgegenstand. Aus dem Treffen folgt kein Nachweis, dass anhängige Verfahren abgesprochen wurden.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S026",
+          "note": "Meldung des Gerichts über das Treffen."
+        },
+        {
+          "sourceId": "S027",
+          "note": "Beschluss zum Befangenheitsvorwurf."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0023",
+          "startSeconds": 3736,
+          "endSeconds": 3749,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0024",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "EU-Staaten müssen nicht für die Verbindlichkeiten anderer Mitgliedstaaten einstehen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Art. 125 AEUV untersagt grundsätzlich das Haften für oder die Übernahme von Verbindlichkeiten eines anderen Mitgliedstaats. Der EuGH unterscheidet davon Finanzhilfe, bei der der Empfängerstaat für seine Verbindlichkeiten selbst verantwortlich bleibt. Die Regel ist kein Verbot jeder Hilfe.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S028",
+          "note": "EuGH zur Reichweite des Haftungsausschlusses und zur ESM-Hilfe."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0024",
+          "startSeconds": 4272,
+          "endSeconds": 4275,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0025",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der EZB seien Käufe von Staatsanleihen grundsätzlich verboten.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Verboten ist insbesondere der unmittelbare Erwerb von Schuldtiteln öffentlicher Stellen nach Art. 123 Abs. 1 AEUV. Sekundärmarktkäufe können bei geldpolitischem Zweck und geeigneten Sicherungen zulässig sein, solange sie das Verbot der monetären Staatsfinanzierung nicht umgehen. Die pauschale Verbotsbehauptung ist falsch.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S029",
+          "note": "Tenor und Begründung zur Zulässigkeit in engen Grenzen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0025",
+          "startSeconds": 4275,
+          "endSeconds": 4284,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Art. 123 AEUV verbietet den unmittelbaren Erwerb; Sekundärmarktkäufe sind unter Bedingungen zulässig."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0026",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "TARGET-Salden müssten jedes Jahr auf null gestellt werden.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "TARGET verrechnet Zahlungen multilateraler Teilnehmer am Geschäftstag. Der daraus entstehende Nettosaldo einer nationalen Zentralbank bleibt als Forderung oder Verbindlichkeit gegenüber der EZB bestehen und kann sich weiter ändern. Eine jährliche Pflicht zur Rückführung auf null gehört nicht zu diesen Regeln.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S030",
+          "note": "Tagesverrechnung und Saldo in der Zentralbankbilanz."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0026",
+          "startSeconds": 4325,
+          "endSeconds": 4343,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "TARGET verrechnet die Zahlungen täglich; es gibt keine Pflicht, die fortgeschriebenen Salden jährlich auf null zu setzen."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0027",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Wegen der TARGET-Salden bezahle Deutschland seine eigenen Exporte im Euroraum selbst.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Im Zahlungsbeispiel der Bundesbank belastet die Bank des ausländischen Käufers dessen Konto; die deutsche Bank schreibt dem Exporteur die Zahlung gut. Ein TARGET-Saldo entsteht zwischen Zentralbanken und EZB. Bilanzrisiken sind eine andere Frage als die Bezahlung einer einzelnen Lieferung.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S030",
+          "note": "Beispiel einer Zahlung eines französischen Käufers an einen deutschen Verkäufer."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0027",
+          "startSeconds": 4340,
+          "endSeconds": 4355,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Der ausländische Käufer bezahlt den Exporteur; der TARGET-Saldo erfasst die Verrechnung zwischen Zentralbanken und EZB."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0028",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Es gab zwei Minsker Friedensvereinbarungen zum Krieg im Donbas.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Maßnahmenpaket von Februar 2015 nimmt ausdrücklich Bezug auf das Minsker Protokoll und das Memorandum von September 2014.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S031",
+          "note": "Originaldokumente und Daten."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0028",
+          "startSeconds": 4935,
+          "endSeconds": 4940,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0029",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Machtwechsel in Kyjiw folgte auf das Scheitern der beiden Minsker Abkommen.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Die Rada verabschiedete ihren Beschluss zur vorgezogenen Präsidentschaftswahl am 22. Februar 2014. Die Minsker Vereinbarungen datieren auf September 2014 und Februar 2015. Die in der Passage nahegelegte Abfolge ist damit falsch. Die Chronologie sagt für sich genommen nichts über die verfassungsrechtliche Bewertung des Machtwechsels.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S032",
+          "note": "Beschlussdatum."
+        },
+        {
+          "sourceId": "S031",
+          "note": "Termine der Minsker Vereinbarungen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0029",
+          "startSeconds": 4937,
+          "endSeconds": 4950,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Der Machtwechsel war im Februar 2014. Minsk I und Minsk II folgten erst im September 2014 und Februar 2015."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0030",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel führt die Nichtumsetzung der Minsker Vereinbarungen auf die Ukraine zurück.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Das Maßnahmenpaket enthält unterschiedliche Pflichten und nennt mehrere Akteure. Das UN-Briefing vom 6. März 2015 beschreibt Schwierigkeiten bei der Waffenruhe und beim Abzug schwerer Waffen, statt alle Nichtumsetzung einer Seite zuzuschreiben. Damit ist die vereinfachte Kausalität nicht belegt; einzelne unterbliebene Schritte der Ukraine werden dadurch nicht bestritten.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S031",
+          "note": "Maßnahmen mit mehreren Adressaten."
+        },
+        {
+          "sourceId": "S033",
+          "note": "Früher UN-Bericht zu den Umsetzungsproblemen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0030",
+          "startSeconds": 4937,
+          "endSeconds": 4945,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Minsk verlangte Schritte mehrerer Akteure. Die Quellen tragen keine pauschale Zurechnung der gescheiterten Umsetzung allein an die Ukraine."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0031",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Westliche Nichtregierungsorganisationen hätten den Machtwechsel in Kyjiw finanziert.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die parlamentarische Quelle dokumentiert einen Beschluss, nicht die Finanzierung von Organisationen oder einer gewaltsamen Machtübernahme. Beides muss getrennt von belegbaren Programmen zur zivilgesellschaftlichen Förderung geprüft werden. Ein Geldfluss an eine Organisation wäre noch kein Beleg für eine gesteuerte Amtsenthebung.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S032",
+          "note": "Parlamentarische Entscheidung, kein Beweis zur behaupteten Finanzierung."
+        }
+      ],
+      "openQuestions": [
+        "Welche Organisation, welcher Geldfluss und welche konkrete Handlung sind gemeint? Zeitgenössische Förderunterlagen und unabhängige Belege zur Verwendung suchen."
+      ],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0031",
+          "startSeconds": 4940,
+          "endSeconds": 4955,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0032",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Gundremmingen sei im Oktober 2025 ein voll funktionsfähiges Kernkraftwerk gesprengt worden.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Am 25. Oktober 2025 ließ der Betreiber zwei Kühltürme der Rückbauanlage kontrolliert abbrechen, nicht das ganze Kernkraftwerk. Der letzte Block war seit Jahresende 2021 außer Betrieb. Betreiber und Polizei dokumentieren ausdrücklich die Kühltürme; die örtliche Bekanntmachung weist RWE die Verantwortung für die Durchführung zu.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S034",
+          "note": "Abbruch der zwei Kühltürme."
+        },
+        {
+          "sourceId": "S035",
+          "note": "Objekte und Stilllegung."
+        },
+        {
+          "sourceId": "S036",
+          "note": "Verantwortung des Betreibers."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0032",
+          "startSeconds": 5079,
+          "endSeconds": 5101,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Gesprengt wurden zwei Kühltürme der Rückbauanlage. Der letzte Reaktor war seit 2021 abgeschaltet."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0033",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Afghanistan gebe es keine Kriegshandlungen mehr.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Weidel schränkt die Aussage im nächsten Satz selbst ein. Der UN-Bericht von September 2026 verzeichnet weiterhin grenzüberschreitende Feindseligkeiten zwischen Afghanistan und Pakistan mit zivilen Opfern und Vertreibungen. Begrenzte Angriffe bewaffneter Gruppen bedeuten nicht, dass das frühere landesweite Kriegsgeschehen unverändert fortdauert, aber auch nicht, dass es keine bewaffneten Kämpfe mehr gibt.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S037",
+          "note": "UN-Bericht über Kämpfe und zivile Folgen."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0033",
+          "startSeconds": 1948,
+          "endSeconds": 1957,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Die UN dokumentierten 2026 weiterhin bewaffnete Feindseligkeiten in Afghanistan, besonders an der Grenze zu Pakistan."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0034",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Deutschland habe kein geregeltes System zur Einwanderung qualifizierter Arbeitskräfte.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Ob die Regeln wirksam oder attraktiv genug sind, ist eine politische Bewertung. Entgegen der Darstellung eines fehlenden Systems gibt es Aufenthaltstitel für Fachkräfte mit beruflicher oder akademischer Ausbildung und als weiteren Weg die Chancenkarte, für die unter bestimmten Voraussetzungen ein Punktesystem gilt.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S038",
+          "note": "Aufenthaltserlaubnisse für qualifizierte Arbeit."
+        },
+        {
+          "sourceId": "S039",
+          "note": "Gesetzlicher Auswahlweg mit Punkten."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0034",
+          "startSeconds": 2123,
+          "endSeconds": 2136,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Deutschland hat eigene Aufenthaltstitel für Fachkräfte und mit der Chancenkarte auch einen Einreiseweg mit Punktesystem."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0035",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Bundesverfassungsgericht hielt eine Lösung aus der Währungsunion als letztes Mittel bei Scheitern der Stabilitätsgemeinschaft für denkbar.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Entscheidungsgründe von 1993 (BVerfGE 89, 155, 204 f.) behandeln eine Lösung aus der Währungsunion bei einem Scheitern der Stabilitätsgemeinschaft ausdrücklich als letztes Mittel. Ein konkreter und heute verfügbarer Austrittsweg folgt daraus nicht; dieser weitergehende Schluss ist separat geprüft.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S043",
+          "note": "Offizielle Erläuterung des Maastricht-Urteils."
+        },
+        {
+          "sourceId": "S042",
+          "note": "Vertragsnorm für den anderen Vorgang: EU-Austritt."
+        },
+        {
+          "sourceId": "S046",
+          "note": "Entscheidungsgründe, insbesondere Seite 204."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0035",
+          "startSeconds": 4219,
+          "endSeconds": 4262,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0038",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Wenn der Euro keine Stabilitätswährung mehr sei, stehe einem deutschen Austritt aus dem Euroraum institutionell nichts im Weg.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Entscheidung von 1993 beschreibt einen Ausnahmefall beim Scheitern der Stabilitätsgemeinschaft. Sie nennt weder eine rechtliche Schwelle für dieses Scheitern noch ein Verfahren für einen einseitigen bloßen Euro-Austritt. Artikel 50 EUV regelt den Austritt aus der EU; Artikel 140 Absatz 3 AEUV regelt die unwiderrufliche Festlegung des Kurses bei Einführung des Euro, kein Verfahren für den isolierten Austritt. Die Wissenschaftlichen Dienste erläutern, dass ein isolierter einseitiger Austritt unionsrechtlich umstritten ist und das nationale Urteil diese Frage für die EU nicht entscheidet. Die Aussage macht aus dem Erwägen eines Ausnahmefalls einen Weg ohne institutionelle Hindernisse.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S043",
+          "note": "Offizielle Erläuterung des Maastricht-Urteils."
+        },
+        {
+          "sourceId": "S042",
+          "note": "Vertragsnorm für den anderen Vorgang: EU-Austritt."
+        },
+        {
+          "sourceId": "S046",
+          "note": "Begrenzter Ausnahmefall ohne ausgearbeitetes Verfahren."
+        },
+        {
+          "sourceId": "S047",
+          "note": "Unterscheidet nationale Entscheidung und unionsrechtliche Zulässigkeit, diskutiert verschiedene Rechtsauffassungen."
+        },
+        {
+          "sourceId": "S049",
+          "note": "Festlegung des Umrechnungskurses bei Euro-Einführung, keine Verfahrensnorm für den isolierten Austritt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0038",
+          "startSeconds": 4219,
+          "endSeconds": 4262,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Das Urteil erörtert einen Ausnahmefall, aber kein Verfahren für einen einseitigen Austritt nur aus dem Euro."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0036",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Großbritannien und andere westliche Staaten hätten 2022 verhindert, dass die Ukraine mit Russland Frieden schloss.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die ukrainische Delegation machte am 29. März 2022 verbindliche Sicherheitsgarantien zur Bedingung für Neutralität. Boris Johnson besuchte Kyjiw am 9. April. Der von der New York Times veröffentlichte Vertragsentwurf vom 15. April entstand danach und enthält noch konkurrierende Bestimmungen. Russland schlug unter anderem vor, dass Hilfe bei einem erneuten Angriff die Zustimmung sämtlicher Garantiestaaten voraussetze, also auch Russlands. Das war keine vereinbarte Klausel. Verhandlungsführer Dawyd Arachamija erinnerte sich 2023 an Johnsons Rat, nichts zu unterzeichnen. In derselben Antwort widersprach er der Darstellung, der Besuch habe eine bereits mögliche Unterschrift gestoppt. Er nannte die Verfassung, Sicherheitsgarantien, fehlendes Vertrauen und die fehlende Unterschriftsbefugnis der Delegation. Wolodymyr Selenskyj bestritt 2025, dass Johnson seine Entscheidung bestimmt habe. Das sind Aussagen direkt Beteiligter. Die Dokumente belegen offene Kernfragen, nicht einen abgeschlossenen Vertrag. Sie entscheiden aber nicht, ob es ohne westliche Einflussnahme später zu Frieden gekommen wäre.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S040",
+          "note": "Institutionelle Chronologie, kein unabhängiger Beleg für die behauptete Absicht oder Kausalität."
+        },
+        {
+          "sourceId": "S056",
+          "note": "Zeitgenössische ukrainische Position: Neutralität an wirksame Garantien geknüpft."
+        },
+        {
+          "sourceId": "S057",
+          "note": "Belegt Datum und öffentliche Inhalte, nicht den privaten Gesprächswortlaut."
+        },
+        {
+          "sourceId": "S058",
+          "note": "Nach Johnsons Besuch blieben unter anderem Sicherheitsgarantien strittig."
+        },
+        {
+          "sourceId": "S059",
+          "note": "Abraten laut Arachamija; zugleich Widerspruch zur Darstellung einer unmittelbar gestoppten Unterzeichnung."
+        },
+        {
+          "sourceId": "S060",
+          "note": "Selenskyjs eigene Darstellung; kein unabhängiger Beweis für den hypothetischen Verlauf."
+        },
+        {
+          "sourceId": "S061",
+          "note": "Sprecherzuordnung und Gesprächskontext, kein unabhängiger Beleg für das behauptete Geschehen 2022."
+        }
+      ],
+      "openQuestions": [
+        "Welche zeitgenössischen Belege weisen westlichem Einfluss eine entscheidende Rolle zu, die sich von den dokumentierten offenen Vertrags- und Sicherheitsfragen abgrenzen lässt?"
+      ],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0036",
+          "startSeconds": 4747,
+          "endSeconds": 4784,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel. Auch Interviewmoderator Marc Felix Serrao ordnete die Darstellung in seinem Folgebericht Weidel zu.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      }
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0037",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die europäischen Regierungen hätten sämtliche Friedensbemühungen zur Ukraine unterlaufen.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Die Bundesregierung dokumentiert ein Treffen am 19. November 2026 mit europäischen und weiteren Partnern zur Abstimmung der diplomatischen Schritte und Sicherheitsgarantien. Die Quellen belegen aktive Teilnahme an Friedensbemühungen. Wer einen bestimmten Vorschlag aus welchen Gründen nicht unterstützte, wäre getrennt zu prüfen. Die Widerlegung bezieht sich auf die pauschale Behauptung über sämtliche Bemühungen.",
+      "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] Nach Quellenlage eingeordnet."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Zuordnung von Titel, Kanal und Videolaufzeit."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Gesprächszusammenhang und Zeitfenster; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S041",
+          "note": "Teilnehmer und Inhalt laufender diplomatischer Abstimmung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0037",
+          "startSeconds": 5029,
+          "endSeconds": 5044,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Sinngemäße Paraphrase, kein Originalzitat.",
+          "timeBasis": "Herausgebertranskript der offiziellen Audiofassung; gerundete Position. Audio und Video nahezu gleich lang, Position nicht bild- oder tonbestätigt.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Europäische Regierungen haben sich nachweislich an diplomatischen Bemühungen beteiligt; strittige Einzelfragen sind davon zu trennen."
+    }
+  ]
+}

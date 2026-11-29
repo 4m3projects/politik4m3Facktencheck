@@ -72,7 +72,15 @@ async function step(name, fn) {
     for (const n of ['Geschlecht', 'Corona', 'Reaktanz']) assert.ok(names.includes(n), n + ' fehlt: ' + names.join(', '));
     assert.ok(!names.includes('Waffenrecht'), 'Waffenrecht ist nur in einem Video ausreichend behandelt');
     assert.ok((await page.locator('.topic-others').innerText()).includes('Waffenrecht'));
-    for (const n of ['Klima', 'Geld']) assert.ok(!names.includes(n), n + ': ausgeblendete Videos dürfen keine Themen liefern');
+    const { AUSGEBLENDET } = require('../scripts/build-site.js');
+    const { topicStats } = JSON.parse(fs.readFileSync(path.join(dir, 'daten', 'wissen.json'), 'utf8'));
+    for (const { id, videos } of topicStats) {
+      for (const video of AUSGEBLENDET) assert.ok(!videos.includes(video), id + ': ausgeblendetes Video in der Themenzählung: ' + video);
+    }
+    for (const [id, name] of [['klima', 'Klima'], ['geld', 'Geld']]) {
+      const stats = topicStats.find(t => t.id === id);
+      assert.equal(names.includes(name), Boolean(stats?.public), name + ': Sichtbarkeit muss den veröffentlichten Themenstatistiken entsprechen');
+    }
     assert.equal(await page.locator('.mainnav a[aria-current="page"]').getAttribute('data-nav'), 'themen');
     await shot('themen');
   });

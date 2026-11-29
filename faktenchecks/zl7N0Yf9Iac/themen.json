@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "videoId": "zl7N0Yf9Iac",
+  "basis": "Themen anhand zusammenhängender Interviewabschnitte und konkreter Prüfpunkte zugeordnet. Bestehende Themen-IDs benutzt.",
+  "topics": [
+    {
+      "topic": "sachsen-anhalt",
+      "relevance": "Schwerpunkt",
+      "basis": "Wahl und Regierungsbildung in Sachsen-Anhalt.",
+      "segments": [
+        {
+          "startSeconds": 1491,
+          "endSeconds": 1730,
+          "note": "Wahl und Regierungsbildung in Sachsen-Anhalt."
+        }
+      ]
+    },
+    {
+      "topic": "wahlen",
+      "relevance": "Behandelt",
+      "basis": "Mandatszahlen und Regeln für die Ministerpräsidentenwahl.",
+      "segments": [
+        {
+          "startSeconds": 1491,
+          "endSeconds": 1578,
+          "note": "Mandatszahlen und Regeln für die Ministerpräsidentenwahl."
+        }
+      ]
+    },
+    {
+      "topic": "migration",
+      "relevance": "Schwerpunkt",
+      "basis": "Ausreisepflicht, Asyl, Schutzstatistik und Staatsangehörigkeit.",
+      "segments": [
+        {
+          "startSeconds": 1736,
+          "endSeconds": 2670,
+          "note": "Ausreisepflicht, Asyl, Schutzstatistik und Staatsangehörigkeit."
+        }
+      ]
+    },
+    {
+      "topic": "rechtsstaat",
+      "relevance": "Schwerpunkt",
+      "basis": "Verbotsverfahren, Eingriffsbefugnisse und Richterwahl.",
+      "segments": [
+        {
+          "startSeconds": 3540,
+          "endSeconds": 3780,
+          "note": "Verbotsverfahren, Eingriffsbefugnisse und Richterwahl."
+        }
+      ]
+    },
+    {
+      "topic": "extremismus",
+      "relevance": "Behandelt",
+      "basis": "Politische Selbstzuschreibung und jüdisches Leben.",
+      "segments": [
+        {
+          "startSeconds": 3010,
+          "endSeconds": 3126,
+          "note": "Politische Selbstzuschreibung und jüdisches Leben."
+        }
+      ]
+    },
+    {
+      "topic": "geheimdienste",
+      "relevance": "Schwerpunkt",
+      "basis": "Parlamentarisch beschlossene Reform und Befugnisse.",
+      "segments": [
+        {
+          "startSeconds": 3570,
+          "endSeconds": 3668,
+          "note": "Parlamentarisch beschlossene Reform und Befugnisse."
+        }
+      ]
+    },
+    {
+      "topic": "geld",
+      "relevance": "Schwerpunkt",
+      "basis": "Geldpolitik, Anleihekäufe und TARGET.",
+      "segments": [
+        {
+          "startSeconds": 4212,
+          "endSeconds": 4355,
+          "note": "Geldpolitik, Anleihekäufe und TARGET."
+        }
+      ]
+    },
+    {
+      "topic": "internationale-politik",
+      "relevance": "Schwerpunkt",
+      "basis": "Russland, Ukraine und die Minsker Vereinbarungen.",
+      "segments": [
+        {
+          "startSeconds": 4865,
+          "endSeconds": 5046,
+          "note": "Russland, Ukraine und die Minsker Vereinbarungen."
+        }
+      ]
+    },
+    {
+      "topic": "energie",
+      "relevance": "Behandelt",
+      "basis": "Rückbau und Energiepolitik.",
+      "segments": [
+        {
+          "startSeconds": 5076,
+          "endSeconds": 5140,
+          "note": "Rückbau und Energiepolitik."
+        }
+      ]
+    },
+    {
+      "topic": "wirtschaft",
+      "relevance": "Behandelt",
+      "basis": "Energieversorgung als wirtschaftlicher Standortfaktor.",
+      "segments": [
+        {
+          "startSeconds": 5076,
+          "endSeconds": 5140,
+          "note": "Energieversorgung als wirtschaftlicher Standortfaktor."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "zl7N0Yf9Iac-A0001",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0002",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0003",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0004",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0005",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0006",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0007",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0008",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0009",
+      "topics": [
+        "migration",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0010",
+      "topics": [
+        "migration",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0011",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0012",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0013",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0014",
+      "topics": [
+        "extremismus",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0015",
+      "topics": [
+        "extremismus",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0016",
+      "topics": [
+        "rechtsstaat",
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0017",
+      "topics": [
+        "rechtsstaat",
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0018",
+      "topics": [
+        "geheimdienste",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0019",
+      "topics": [
+        "geheimdienste",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0020",
+      "topics": [
+        "geheimdienste",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0021",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0022",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0023",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0024",
+      "topics": [
+        "geld",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0025",
+      "topics": [
+        "geld",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0026",
+      "topics": [
+        "geld"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0027",
+      "topics": [
+        "geld",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0028",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0029",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0030",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0031",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0032",
+      "topics": [
+        "energie",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0033",
+      "topics": [
+        "migration",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0034",
+      "topics": [
+        "migration",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0035",
+      "topics": [
+        "geld",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0036",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0037",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0038",
+      "topics": [
+        "geld",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0039",
+      "topics": [
+        "extremismus",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0040",
+      "topics": [
+        "extremismus",
+        "rechtsstaat"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-11-28",
+      "agent": "Kai",
+      "change": "Erstzuordnung aus dem Herausgebertranskript und einzeln recherchierten Aussagen."
+    }
+  ]
+}
