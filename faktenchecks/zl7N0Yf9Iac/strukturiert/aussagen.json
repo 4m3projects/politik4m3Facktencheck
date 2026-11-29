@@ -5,7 +5,7 @@
     "videoId": "zl7N0Yf9Iac",
     "videoUrl": "https://www.youtube.com/watch?v=zl7N0Yf9Iac",
     "durationSeconds": 6023,
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
@@ -146,8 +146,8 @@
     {
       "id": "S017",
       "title": "Deutscher Bundestag: Vertrag mit dem Zentralrat der Juden",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2023/kw38-de--965084",
-      "details": "Annahme des Vertragsgesetzes am 19. Oktober 2023; Anhebung der jährlichen Staatsleistung auf 22 Mio. Euro.",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2023/kw42-de-zentralrat-971400",
+      "details": "Einstimmige Annahme des Vertragsgesetzes am 19. Oktober 2023; Anhebung der jährlichen Staatsleistung auf 22 Mio. Euro.",
       "accessedOn": "2026-11-28",
       "accessBasis": "Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen."
     },
@@ -406,6 +406,54 @@
       "details": "Absatz 3: Verfahren bei Euro-Einführung und unwiderrufliche Festlegung des Umrechnungskurses.",
       "accessedOn": "2026-11-28",
       "accessBasis": "Einschlägige Passage des Vertragstexts gelesen."
+    },
+    {
+      "id": "S050",
+      "title": "Zentralrat der Juden: öffentlich beschriebene Zusammensetzung der Organe",
+      "url": "https://www.zentralratderjuden.de/der-zentralrat/organe/",
+      "details": "Organe mit verlinkten Angaben zu Ratsversammlung, Direktorium und Präsidium.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S051",
+      "title": "Zentralrat der Juden: Ablauf der Wahl des Präsidiums und des Präsidenten 2022",
+      "url": "https://www.zentralratderjuden.de/presseerklaerungen/zeichen-der-kontinuitaet-dr-schuster-in-eine-dritte-amtszeit-gewaehlt/",
+      "details": "Offizielle Mitteilung über die Gremienwahlen und Wiederwahl von Josef Schuster.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S052",
+      "title": "WELT: Josef Schusters Stellungnahme zum Vorwurf von Weidel",
+      "url": "https://www.welt.de/politik/deutschland/article6b0964196a4ea151d91c23a0/zentralrat-reagiert-auf-weidel-die-afd-sucht-seit-jahren-nach-einem-feigenblatt-fuer-ihre-ressentimentgeladene-politik.html",
+      "details": "Marc Felix Serrao, 27. November 2026. Direkt eingeholte Stellungnahme des Betroffenen; bestätigt auch die Zuordnung der Interviewaussage.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S053",
+      "title": "Hamburgische Bürgerschaft: Inhalt des Antrags zur Prüfung eines AfD-Verbots",
+      "url": "https://www.hamburgische-buergerschaft.de/aktuelles/nachrichten/diese-woche-in-der-buergerschaft-kw40-1222072",
+      "details": "Amtliche Zusammenfassung: Prüfung durch Arbeitsgruppe, erst bei ausreichender Grundlage für Einleitung einsetzen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S054",
+      "title": "Hamburgische Bürgerschaft: Beschlussprotokoll vom 30. September 2026",
+      "url": "https://www.hamburgische-buergerschaft.de/resource/blob/1225322/3c2e8e2cd174e63c589c5041e2753892/30-vorl-beschlussprotokoll-30-09-2026-002--data.pdf#page=4",
+      "details": "Vorläufiges Beschlussprotokoll, Blatt 4, TOP 44, Drucksache 23/5399, mehrheitlich angenommen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S055",
+      "title": "Grundgesetz: Artikel 52 Absatz 3",
+      "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+      "details": "Abstimmung des Bundesrates grundsätzlich mit mindestens der Mehrheit seiner Stimmen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
     }
   ],
   "speakers": [
@@ -1327,7 +1375,7 @@
       "description": "Die CDU steuere den Zentralrat der Juden in Deutschland.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Die vorliegenden amtlichen Unterlagen belegen einen staatlichen Vertrag und Fördermittel, aber keine Steuerung durch eine Partei. Eine belastbare Bewertung braucht einen konkret nachprüfbaren Vorgang oder eine bezeichnete Abhängigkeit. Ablehnung einer Partei durch den Zentralrat ist kein Beweis für externe Kontrolle.",
+      "reason": "Die veröffentlichten Regeln sehen keine Ernennungsrolle der CDU vor. Jüdische Landesverbände und Großgemeinden entsenden Delegierte; Ratsversammlung und Direktorium wählen das Präsidium, dieses den Präsidenten. Die Wahl von 2022 dokumentiert dieses Verfahren. Die jährliche Bundesleistung stieg 2023 nach einstimmigem Bundestagsbeschluss von 13 auf 22 Millionen Euro. Daraus ergibt sich kein Steuerungsrecht einer Partei. Josef Schuster wies Weidels Vorwurf auf Anfrage der WELT zurück. Das ist die Stellungnahme des Betroffenen, kein unabhängiger Beweis gegen jede informelle Einflussnahme. Weidel nennt in der Passage keinen überprüfbaren Einflussvorgang; die weitergehende Behauptung bleibt offen.",
       "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -1346,10 +1394,22 @@
         {
           "sourceId": "S017",
           "note": "Vertrag mit dem Bund, kein Nachweis eines Weisungsrechts einer Partei."
+        },
+        {
+          "sourceId": "S050",
+          "note": "Beschreibung der internen Wahl- und Kontrollzuständigkeiten."
+        },
+        {
+          "sourceId": "S051",
+          "note": "Dokumentiert die formellen Zuständigkeiten anhand einer tatsächlichen Wahl."
+        },
+        {
+          "sourceId": "S052",
+          "note": "Schuster widerspricht der Behauptung; als Stellungnahme des Betroffenen eingeordnet."
         }
       ],
       "openQuestions": [
-        "Satzung und Entscheidungsgremien, gegebenenfalls von Weidel benannte Vorgänge sowie eine unmittelbare Stellungnahme des Zentralrats abgleichen."
+        "Gibt es einen konkret bezeichneten Vorgang, bei dem die CDU eine Entscheidung oder öffentliche Position des Zentralrats veranlasst oder gesteuert hat?"
       ],
       "occurrences": [
         {
@@ -1376,7 +1436,7 @@
         "person": "Alice Weidel",
         "presentation": "Gespräch",
         "creatorStance": "Nur wiedergegeben",
-        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel. Interviewmoderator Marc Felix Serrao ordnet die konkrete Behauptung in seiner WELT-Nachberichterstattung ausdrücklich Weidel zu.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
       }
@@ -1448,10 +1508,10 @@
       "chapter": 5,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Die nötige politische Mehrheit für einen Verbotsantrag sei bereits vorhanden.",
+      "description": "Für einen AfD-Verbotsantrag gebe es im Bundesrat bereits eine Mehrheit.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Die Passage bezieht sich plausibel auf den Bundesrat. Zuschauerinnen und Zuschauer erfahren aber weder eine Länderaufstellung noch den geprüften Verfahrensstand. Antragsbefugnis, öffentliche Ankündigungen und Stimmen bei einem tatsächlich vorliegenden Antrag sind nicht dasselbe.",
+      "reason": "Die Frage der Moderation nennt den Bundesrat ausdrücklich; Weidel bestätigt daraufhin, dass die Mehrheiten bereits bestünden. Eine Mehrheit für die Einsetzung einer Arbeitsgruppe wäre nicht mit einer Mehrheit für einen späteren Antrag gleichzusetzen. Die Hamburgische Bürgerschaft stimmte am 30. September für die Prüfung und knüpfte die Unterstützung eines Antrags auf Bundesebene an ein ausreichendes Prüfergebnis. Das ist keine vorbehaltlose Stimmzusage des Landes für die Antragstellung. Für die behauptete Mehrheit von mindestens 35 der 69 Bundesratsstimmen ist zum Interviewstand keine belastbare Aufstellung belegt.",
       "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -1470,10 +1530,22 @@
         {
           "sourceId": "S022",
           "note": "Antragsorgane, keine Mehrheitsfeststellung."
+        },
+        {
+          "sourceId": "S053",
+          "note": "Prüfauftrag und Unterstützung eines späteren Antrags unterschieden."
+        },
+        {
+          "sourceId": "S054",
+          "note": "Belegt die Annahme des konditionierten Prüfauftrags im Landesparlament, nicht eine Bundesratsabstimmung."
+        },
+        {
+          "sourceId": "S055",
+          "note": "Rechtsgrundlage für die Mehrheit der Bundesratsstimmen."
         }
       ],
       "openQuestions": [
-        "Erklärungen der Landesregierungen, Bundesratsdrucksachen und etwaige Abstimmungsprotokolle zum Gesprächsstand prüfen."
+        "Gab es zum Interviewstand eine dokumentierte Liste der für die Antragstellung zusagenden Landesregierungen oder einen entsprechenden Bundesratsbeschluss?"
       ],
       "occurrences": [
         {

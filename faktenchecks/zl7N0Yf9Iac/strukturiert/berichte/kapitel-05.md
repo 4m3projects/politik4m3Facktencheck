@@ -56,7 +56,7 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Die nötige politische Mehrheit für einen Verbotsantrag sei bereits vorhanden.
+**Eigene Beschreibung:** Für einen AfD-Verbotsantrag gebe es im Bundesrat bereits eine Mehrheit.
 
 Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
 
@@ -77,7 +77,7 @@ Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Pos
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die Passage bezieht sich plausibel auf den Bundesrat. Zuschauerinnen und Zuschauer erfahren aber weder eine Länderaufstellung noch den geprüften Verfahrensstand. Antragsbefugnis, öffentliche Ankündigungen und Stimmen bei einem tatsächlich vorliegenden Antrag sind nicht dasselbe.
+Die Frage der Moderation nennt den Bundesrat ausdrücklich; Weidel bestätigt daraufhin, dass die Mehrheiten bereits bestünden. Eine Mehrheit für die Einsetzung einer Arbeitsgruppe wäre nicht mit einer Mehrheit für einen späteren Antrag gleichzusetzen. Die Hamburgische Bürgerschaft stimmte am 30. September für die Prüfung und knüpfte die Unterstützung eines Antrags auf Bundesebene an ein ausreichendes Prüfergebnis. Das ist keine vorbehaltlose Stimmzusage des Landes für die Antragstellung. Für die behauptete Mehrheit von mindestens 35 der 69 Bundesratsstimmen ist zum Interviewstand keine belastbare Aufstellung belegt.
 
 Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
 
@@ -96,9 +96,18 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 - [Bundesverfassungsgerichtsgesetz § 43](https://www.gesetze-im-internet.de/bverfgg/__43.html) · Antragsberechtigung im Parteiverbotsverfahren.
   Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Antragsorgane, keine Mehrheitsfeststellung.
 
+- [Hamburgische Bürgerschaft: Inhalt des Antrags zur Prüfung eines AfD-Verbots](https://www.hamburgische-buergerschaft.de/aktuelles/nachrichten/diese-woche-in-der-buergerschaft-kw40-1222072) · Amtliche Zusammenfassung: Prüfung durch Arbeitsgruppe, erst bei ausreichender Grundlage für Einleitung einsetzen.
+  Quellenzugriff am 2026-11-29. Einschlägige Passage gelesen. Prüfauftrag und Unterstützung eines späteren Antrags unterschieden.
+
+- [Hamburgische Bürgerschaft: Beschlussprotokoll vom 30. September 2026](https://www.hamburgische-buergerschaft.de/resource/blob/1225322/3c2e8e2cd174e63c589c5041e2753892/30-vorl-beschlussprotokoll-30-09-2026-002--data.pdf#page=4) · Vorläufiges Beschlussprotokoll, Blatt 4, TOP 44, Drucksache 23/5399, mehrheitlich angenommen.
+  Quellenzugriff am 2026-11-29. Einschlägige Passage gelesen. Belegt die Annahme des konditionierten Prüfauftrags im Landesparlament, nicht eine Bundesratsabstimmung.
+
+- [Grundgesetz: Artikel 52 Absatz 3](https://www.gesetze-im-internet.de/gg/art_52.html) · Abstimmung des Bundesrates grundsätzlich mit mindestens der Mehrheit seiner Stimmen.
+  Quellenzugriff am 2026-11-29. Einschlägige Passage gelesen. Rechtsgrundlage für die Mehrheit der Bundesratsstimmen.
+
 ### Offene Fragen und Unsicherheiten
 
-- Erklärungen der Landesregierungen, Bundesratsdrucksachen und etwaige Abstimmungsprotokolle zum Gesprächsstand prüfen.
+- Gab es zum Interviewstand eine dokumentierte Liste der für die Antragstellung zusagenden Landesregierungen oder einen entsprechenden Bundesratsbeschluss?
 
 ## zl7N0Yf9Iac-A0018
 
