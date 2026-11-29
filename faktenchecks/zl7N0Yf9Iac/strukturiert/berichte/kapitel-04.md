@@ -1,6 +1,6 @@
 # Kapitel 04: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 40 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -224,6 +224,243 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 
 - [Bundesanzeiger: Verbot der Betätigung der Hisbollah](https://www.bundesanzeiger.de/pub/publication/eY1OuesFlIac4oHYYzy) · BAnz AT 30.04.2020 B1; Verfügung vom 26. März 2020.
   Quellenzugriff am 2026-11-29. Einschlägige Stelle des amtlichen Dokuments gelesen. Umsetzung des Betätigungsverbots 2020.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0046
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die AfD-Fraktion zu Beginn der 19. Wahlperiode umfasste mehr als 90 Abgeordnete.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:46:19–00:46:33](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=2779s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die AfD erhielt 2017 94 Mandate. Bei der Konstituierung der Fraktion zählte der Bundestag 93 Mitglieder, nach einem weiteren Austritt 92; Mandatszahl und Fraktionsgröße sind nicht identisch. Beide stützen die genannte Größenordnung.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Bundeswahlleiterin: Endgültiges Ergebnis der Bundestagswahl 2017](https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html) · Bundeswahlleiterin: Endgültiges Ergebnis der Bundestagswahl 2017
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Bundeswahlleiterin: Endgültiges Ergebnis der Bundestagswahl 2017
+
+- [Bundestag: Wahl der Fraktionsspitzen 2017](https://www.bundestag.de/webarchiv/textarchiv/2017/kw39-fraktionsspitzen-527132) · Bundestag: Wahl der Fraktionsspitzen 2017
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Bundestag: Wahl der Fraktionsspitzen 2017
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0047
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** UNRWA fördere und finanziere islamistisches Schulmaterial, auch mit deutschem Steuergeld.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:52:11–00:52:24](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3131s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die unabhängige Colonna-Gruppe dokumentierte problematische Inhalte in Lehrbüchern von Gaststaaten, die in einigen UNRWA-Schulen verwendet wurden, und empfahl stärkere Kontrollen. Der US-Rechnungshof dokumentierte ebenfalls problematische Inhalte und Lücken in der Aufsicht. Deutschland hat UNRWA finanziell unterstützt; das allein weist weder eine Förderung islamistischer Inhalte als Politik der Organisation noch die Finanzierung eines konkreten Materials durch deutsche Mittel nach.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [UN: unabhängige Colonna-Prüfung zu UNRWA](https://www.un.org/unispal/document/report-independent-review-group-on-unrwa-22april2024/) · UN: unabhängige Colonna-Prüfung zu UNRWA
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. UN: unabhängige Colonna-Prüfung zu UNRWA
+
+- [Auswärtiges Amt: deutsche Unterstützung für UNRWA](https://www.auswaertiges-amt.de/de/aussenpolitik/humanitaere-hilfe/unrwa-konferenz-2538568) · Auswärtiges Amt: deutsche Unterstützung für UNRWA
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Auswärtiges Amt: deutsche Unterstützung für UNRWA
+
+- [US-Rechnungshof: Prüfung der Lehrmaterialien und Aufsicht](https://www.gao.gov/products/gao-26-107708) · US-Rechnungshof: Prüfung der Lehrmaterialien und Aufsicht
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. US-Rechnungshof: Prüfung der Lehrmaterialien und Aufsicht
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0048
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die AfD beantragte schon vor dem Hamas-Angriff im Oktober 2023, die deutschen Zahlungen an UNRWA einzustellen.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:52:25–00:52:38](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3145s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Antrag 19/30414 vom Juni 2021 existiert. Er verlangte einen Zahlungsstopp bis zur Aufklärung von Korruptionsvorwürfen sowie Reformen; er ist kein generelles gesetzliches Finanzierungsverbot.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Bundestag: AfD-Antrag 19/30414](https://dserver.bundestag.de/btd/19/304/1930414.pdf) · Bundestag: AfD-Antrag 19/30414
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Bundestag: AfD-Antrag 19/30414
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0049
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Alle anderen damaligen Bundestagsfraktionen votierten gegen den AfD-Antrag zum UNRWA-Zahlungsstopp.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:52:39–00:52:51](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3159s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Beschlussempfehlung 19/31017 nennt genau dieses Kräfteverhältnis im Auswärtigen Ausschuss. Der Befund gilt für die Ausschussabstimmung; ein eigener abschließender Plenarbeschluss ist damit nicht nachgewiesen.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Bundestag: Auswärtiger Ausschuss, Drucksache 19/31017, S. 2](https://dserver.bundestag.de/btd/19/310/1931017.pdf#page=2) · Bundestag: Auswärtiger Ausschuss, Drucksache 19/31017, S. 2
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Bundestag: Auswärtiger Ausschuss, Drucksache 19/31017, S. 2
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0050
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die AfD präsentierte den früheren Fußballweltmeister Thomas Berthold als Kandidaten für das Bundespräsidentenamt.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:52:54–00:53:20](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3174s) · nicht bestaetigt · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Ungeklärt**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die Parteimitteilung bestätigt die Nominierung. Berthold gehörte zur deutschen Weltmeistermannschaft 1990. Eine Nominierung ist keine Wahl durch die Bundesversammlung.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [AfD: Mitteilung zur Nominierung Thomas Bertholds](https://www.afd.de/tino-chrupalla-und-alice-weidel-weltmeister-ohne-parteibuch-als-bundespraesident-fuer-alle-deutschen/) · AfD: Mitteilung zur Nominierung Thomas Bertholds
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. AfD: Mitteilung zur Nominierung Thomas Bertholds
+
+- [DFB: Länderspielstatistik Thomas Berthold](https://datencenter.dfb.de/personen/thomas-berthold/spieler/spiele-in-wettbewerb/laenderspiel/deutschland) · DFB: Länderspielstatistik Thomas Berthold
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. DFB: Länderspielstatistik Thomas Berthold
 
 ### Offene Fragen und Unsicherheiten
 

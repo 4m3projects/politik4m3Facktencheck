@@ -11,7 +11,7 @@
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
     "researchNote": "[Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.",
-    "coverageNote": "Teilbestand: 40 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
+    "coverageNote": "Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung."
   },
   "legacyPoints": [],
   "sources": [
@@ -590,6 +590,270 @@
       "details": "Blatt T62 BKA, Zeile 106, Schlüssel 200000, Afghanistan in Spalte EL: 14.422. Sechsthöchste Zahl unter den ausgewiesenen nichtdeutschen Staatsangehörigkeiten; Personen mit deutscher und weiterer Staatsangehörigkeit zählen als deutsch.",
       "accessedOn": "2026-11-29",
       "accessBasis": "Offizielle Arbeitsmappe heruntergeladen und einzelne Staatsangehörigkeiten nach absoluten Tatverdächtigenzahlen sortiert."
+    },
+    {
+      "id": "S073",
+      "title": "Universität Bayreuth: Dissertation Alice Weidel",
+      "url": "https://www.eref.uni-bayreuth.de/id/eprint/24627/",
+      "details": "Universität Bayreuth: Dissertation Alice Weidel",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S074",
+      "title": "Landtag Sachsen-Anhalt: Sondersitzung am 8. Dezember",
+      "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2026/20261127_Sondersitzung_MP-Wahl.pdf",
+      "details": "Landtag Sachsen-Anhalt: Sondersitzung am 8. Dezember",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S075",
+      "title": "Landtag: Konstituierende Sitzung und geheime Präsidentenwahl",
+      "url": "https://www.landtag.sachsen-anhalt.de/artikel/landtag-hat-sich-konstituiert",
+      "details": "Landtag: Konstituierende Sitzung und geheime Präsidentenwahl",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S076",
+      "title": "Bundesärztekammer: Ärztestatistik 2025, S. 42",
+      "url": "https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Ueber_uns/Statistik/AErztestatistik_2025.pdf#page=42",
+      "details": "Bundesärztekammer: Ärztestatistik 2025, S. 42",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S077",
+      "title": "§ 58 AufenthG: Voraussetzungen der Abschiebung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__58.html",
+      "details": "§ 58 AufenthG: Voraussetzungen der Abschiebung",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S078",
+      "title": "§ 53 AufenthG: Ausweisung und Interessenabwägung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__53.html",
+      "details": "§ 53 AufenthG: Ausweisung und Interessenabwägung",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S079",
+      "title": "Bundeswahlleiterin: Endgültiges Ergebnis der Bundestagswahl 2017",
+      "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+      "details": "Bundeswahlleiterin: Endgültiges Ergebnis der Bundestagswahl 2017",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S080",
+      "title": "Bundestag: Wahl der Fraktionsspitzen 2017",
+      "url": "https://www.bundestag.de/webarchiv/textarchiv/2017/kw39-fraktionsspitzen-527132",
+      "details": "Bundestag: Wahl der Fraktionsspitzen 2017",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S081",
+      "title": "UN: unabhängige Colonna-Prüfung zu UNRWA",
+      "url": "https://www.un.org/unispal/document/report-independent-review-group-on-unrwa-22april2024/",
+      "details": "UN: unabhängige Colonna-Prüfung zu UNRWA",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S082",
+      "title": "Auswärtiges Amt: deutsche Unterstützung für UNRWA",
+      "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/humanitaere-hilfe/unrwa-konferenz-2538568",
+      "details": "Auswärtiges Amt: deutsche Unterstützung für UNRWA",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S083",
+      "title": "US-Rechnungshof: Prüfung der Lehrmaterialien und Aufsicht",
+      "url": "https://www.gao.gov/products/gao-26-107708",
+      "details": "US-Rechnungshof: Prüfung der Lehrmaterialien und Aufsicht",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S084",
+      "title": "Bundestag: AfD-Antrag 19/30414",
+      "url": "https://dserver.bundestag.de/btd/19/304/1930414.pdf",
+      "details": "Bundestag: AfD-Antrag 19/30414",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S085",
+      "title": "Bundestag: Auswärtiger Ausschuss, Drucksache 19/31017, S. 2",
+      "url": "https://dserver.bundestag.de/btd/19/310/1931017.pdf#page=2",
+      "details": "Bundestag: Auswärtiger Ausschuss, Drucksache 19/31017, S. 2",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S086",
+      "title": "AfD: Mitteilung zur Nominierung Thomas Bertholds",
+      "url": "https://www.afd.de/tino-chrupalla-und-alice-weidel-weltmeister-ohne-parteibuch-als-bundespraesident-fuer-alle-deutschen/",
+      "details": "AfD: Mitteilung zur Nominierung Thomas Bertholds",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S087",
+      "title": "DFB: Länderspielstatistik Thomas Berthold",
+      "url": "https://datencenter.dfb.de/personen/thomas-berthold/spieler/spiele-in-wettbewerb/laenderspiel/deutschland",
+      "details": "DFB: Länderspielstatistik Thomas Berthold",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S088",
+      "title": "Associated Press: Ergebnis der Mehrheiten im Repräsentantenhaus und Senat",
+      "url": "https://apnews.com/article/89678e61440def22506dff48bcdee301",
+      "details": "Associated Press: Ergebnis der Mehrheiten im Repräsentantenhaus und Senat",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S089",
+      "title": "US-Kongress: 20. Verfassungszusatz, Beginn der Amtsperioden",
+      "url": "https://constitution.congress.gov/constitution/amendment-20/",
+      "details": "US-Kongress: 20. Verfassungszusatz, Beginn der Amtsperioden",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S090",
+      "title": "Texas Council for Developmental Disabilities: Wahlüberblick, 10. November 2026",
+      "url": "https://tcdd.texas.gov/texas-legislative-news-nov-10-2026/",
+      "details": "Texas Council for Developmental Disabilities: Wahlüberblick, 10. November 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S091",
+      "title": "Ungarische Wahlbehörde: Mandatsverteilung, 12. April 2026",
+      "url": "https://valtor.valasztas.hu/valtort/jsp/ma1.jsp?EA=47",
+      "details": "Ungarische Wahlbehörde: Mandatsverteilung, 12. April 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S092",
+      "title": "Ungarische Regierung: Péter Magyar ist Ministerpräsident",
+      "url": "https://kormany.hu/en/hirek/magyar-peter-magyarorszag-miniszterelnoke",
+      "details": "Ungarische Regierung: Péter Magyar ist Ministerpräsident",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S093",
+      "title": "Serbische Regierung: Endergebnis der Wahlkommission",
+      "url": "https://www.srbija.gov.rs/vest/en/290859/final-results-of-parliamentary-elections-confirmed.php",
+      "details": "Serbische Regierung: Endergebnis der Wahlkommission",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S094",
+      "title": "Bundesverfassungsgericht: Biografie Stephan Harbarth",
+      "url": "https://www.bundesverfassungsgericht.de/DE/DasBundesverfassungsgericht/RichterinnenRichter/RichterinnenRichter/ErsterSenat/Harbarth/harbarth_node.html",
+      "details": "Bundesverfassungsgericht: Biografie Stephan Harbarth",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S095",
+      "title": "BVerfGG § 18: Ausschluss und Ausnahmen",
+      "url": "https://www.gesetze-im-internet.de/bverfgg/__18.html",
+      "details": "BVerfGG § 18: Ausschluss und Ausnahmen",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S096",
+      "title": "BVerfGG § 19: Ablehnung wegen Besorgnis der Befangenheit",
+      "url": "https://www.gesetze-im-internet.de/bverfgg/__19.html",
+      "details": "BVerfGG § 19: Ablehnung wegen Besorgnis der Befangenheit",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S097",
+      "title": "UK Parliament: First Past the Post",
+      "url": "https://www.parliament.uk/about/how/elections-and-voting/voting-systems/",
+      "details": "UK Parliament: First Past the Post",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S098",
+      "title": "Britische Regierung: Dokumente des UK–EU-Gipfels 2026",
+      "url": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents",
+      "details": "Britische Regierung: Dokumente des UK–EU-Gipfels 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S099",
+      "title": "EUR-Lex: EUV, insbesondere Art. 14",
+      "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=de",
+      "details": "EUR-Lex: EUV, insbesondere Art. 14",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S100",
+      "title": "EUR-Lex: Recht zur Gesetzesinitiative",
+      "url": "https://eur-lex.europa.eu/DE/legal-content/glossary/legislative-proposals.html",
+      "details": "EUR-Lex: Recht zur Gesetzesinitiative",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S101",
+      "title": "Europäischer Rat: Ernennung der Kommission 2024 nach Zustimmung des Parlaments",
+      "url": "https://www.consilium.europa.eu/de/press/press-releases/2024/11/28/the-european-council-appoints-the-european-commission/",
+      "details": "Europäischer Rat: Ernennung der Kommission 2024 nach Zustimmung des Parlaments",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S102",
+      "title": "EUR-Lex: EUV Art. 5, insbesondere Abs. 3",
+      "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_5/oj/deu/pdf",
+      "details": "EUR-Lex: EUV Art. 5, insbesondere Abs. 3",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S103",
+      "title": "Europäische Kommission: Einnahmen und Ausgaben des EU-Haushalts nach Land und Jahr",
+      "url": "https://commission.europa.eu/strategy-and-policy/eu-budget/long-term-eu-budget/2021-2027/spending-and-revenue_en",
+      "details": "Europäische Kommission: Einnahmen und Ausgaben des EU-Haushalts nach Land und Jahr",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S104",
+      "title": "Bundesregierung: Regierungspressekonferenz zu den Nord-Stream-Ermittlungen",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-24-august-2026-2450038",
+      "details": "Bundesregierung: Regierungspressekonferenz zu den Nord-Stream-Ermittlungen",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
+    },
+    {
+      "id": "S105",
+      "title": "Wahlrecht.de: institutsübergreifende datierte Sonntagsfragen im November 2026",
+      "url": "https://www.wahlrecht.de/umfragen/index.htm?level=1",
+      "details": "Wahlrecht.de: institutsübergreifende datierte Sonntagsfragen im November 2026",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage oder Ergebnisdarstellung geprüft."
     }
   ],
   "speakers": [
@@ -2083,7 +2347,7 @@
       "description": "Die AfD sei bei Vorschlägen für die Wahl der Verfassungsrichter ausgeschlossen.",
       "status": "Abgeschlossen",
       "verdict": "Irreführend / Kontext fehlt",
-      "reason": "§ 6 BVerfGG gibt das formelle Vorschlagsrecht dem Wahlausschuss, nicht einzelnen Parteien. Eine Nominierung braucht dort mindestens acht Stimmen. Davon zu trennen sind politische Absprachen der Fraktionen und die tatsächliche Möglichkeit, eigene Vorschläge durchzusetzen. Die Behauptung eines gesetzlichen parteispezifischen Ausschlusses wird durch das Gesetz nicht gestützt.",
+      "reason": "§ 6 BVerfGG gibt das formelle Vorschlagsrecht dem Wahlausschuss, nicht einzelnen Parteien. Eine Nominierung braucht dort mindestens acht Stimmen. Davon zu trennen sind politische Absprachen der Fraktionen und die tatsächliche Möglichkeit, eigene Vorschläge durchzusetzen. Die Behauptung eines gesetzlichen parteispezifischen Ausschlusses wird durch das Gesetz nicht gestützt. In der 21. Wahlperiode stellt die AfD drei der zwölf Mitglieder; CDU/CSU fünf, SPD zwei, Grüne und Linke je eines. Die Parteifraktion ist daher demonstrierbar nicht von der Ausschussmitwirkung ausgeschlossen; allein kann sie keinen Vorschlag tragen.",
       "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -3267,6 +3531,1165 @@
         "assessedOn": "2026-11-28"
       },
       "shortReason": "Europäische Regierungen haben sich nachweislich an diplomatischen Bemühungen beteiligt; strittige Einzelfragen sind davon zu trennen."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0041",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel hat in Bayreuth eine wirtschaftswissenschaftliche Promotion abgeschlossen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Universität Bayreuth weist die Dissertation über das chinesische Rentensystem bibliografisch nach. Der Befund bewertet nicht die ebenfalls erwähnten Examensnoten oder einzelne Arbeitgeber.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S073",
+          "note": "Universität Bayreuth: Dissertation Alice Weidel"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0041",
+          "startSeconds": 804,
+          "endSeconds": 819,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0042",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Als Termin für den ersten Versuch einer Ministerpräsidentenwahl in Sachsen-Anhalt war der 8. Dezember vorgesehen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Pressemitteilung des Landtags vom Veröffentlichungstag bestätigt die geplante Sondersitzung. Das Datum belegt keine vorhersehbare Wahlentscheidung.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S074",
+          "note": "Landtag Sachsen-Anhalt: Sondersitzung am 8. Dezember"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0042",
+          "startSeconds": 1492,
+          "endSeconds": 1509,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0043",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bei der Wahl zum Landtagspräsidium seien schon die drei für die Ministerpräsidentenwahl fehlenden Stimmen hinzugekommen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Tobias Rausch (AfD) erhielt bei der geheimen Wahl zum Landtagspräsidenten 48 Ja-Stimmen. Das sind mindestens neun mehr als die 39 AfD-Mandate, nicht genau drei. Die Parteizugehörigkeiten einzelner Stimmender oder eine Übertragbarkeit auf die Ministerpräsidentenwahl sind nicht feststellbar. Sollte die Formulierung lediglich mindestens drei zusätzliche Stimmen meinen, trifft dieser enge Kern zu.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S075",
+          "note": "Landtag: Konstituierende Sitzung und geheime Präsidentenwahl"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0043",
+          "startSeconds": 1509,
+          "endSeconds": 1517,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "48 Ja-Stimmen bei 39 AfD-Mandaten; die geheime Wahl erlaubt keine Zuordnung einzelner Stimmen."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0044",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel stellt das Beispiel syrischer Ärzte in Deutschland als erfundenen Einwand dar.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Bundesärztekammer zählt Ende 2025 7.330 berufstätige Ärzte mit syrischer Staatsangehörigkeit, davon 6.373 stationär und 578 ambulant. Damit ist berufstätige syrische Ärzteschaft dokumentiert. Die Statistik sagt aber nicht, wie viele als Flüchtlinge kamen oder in ländlichen Gemeinden arbeiten. Weidel schließt im späteren Gespräch auch nicht aus, dass ein einzelner Arzt bleiben kann.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S076",
+          "note": "Bundesärztekammer: Ärztestatistik 2025, S. 42"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0044",
+          "startSeconds": 2060,
+          "endSeconds": 2079,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Ärztestatistik belegt Tausende Berufstätige mit syrischer Staatsangehörigkeit, aber weder Fluchtstatus noch Praxisstandort."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0045",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das geltende Recht ergebe bereits die rechtliche Grundlage für mindestens eine Million Abschiebungen der zuvor genannten Gruppen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die zuvor genannten Zahlen beziehen sich teilweise auf Staatsangehörigkeiten, nicht auf vollziehbare Ausreisepflicht (siehe A0004, A0007 und A0010). § 58 AufenthG setzt grundsätzlich vollziehbare Ausreisepflicht und weitere Voraussetzungen voraus. Straftaten können im Einzelfall eine Ausweisung begründen; § 53 verlangt eine Abwägung. Die Millionenprognose für ein anderes Regelwerk ist von der Behauptung über geltendes Recht zu trennen.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S077",
+          "note": "§ 58 AufenthG: Voraussetzungen der Abschiebung"
+        },
+        {
+          "sourceId": "S078",
+          "note": "§ 53 AufenthG: Ausweisung und Interessenabwägung"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0045",
+          "startSeconds": 2631,
+          "endSeconds": 2654,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Staatsangehörigkeit ist keine vollziehbare Ausreisepflicht; das Gesetz gibt keine pauschale Millionenzahl her."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0046",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die AfD-Fraktion zu Beginn der 19. Wahlperiode umfasste mehr als 90 Abgeordnete.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die AfD erhielt 2017 94 Mandate. Bei der Konstituierung der Fraktion zählte der Bundestag 93 Mitglieder, nach einem weiteren Austritt 92; Mandatszahl und Fraktionsgröße sind nicht identisch. Beide stützen die genannte Größenordnung.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S079",
+          "note": "Bundeswahlleiterin: Endgültiges Ergebnis der Bundestagswahl 2017"
+        },
+        {
+          "sourceId": "S080",
+          "note": "Bundestag: Wahl der Fraktionsspitzen 2017"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0046",
+          "startSeconds": 2779,
+          "endSeconds": 2793,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0047",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "UNRWA fördere und finanziere islamistisches Schulmaterial, auch mit deutschem Steuergeld.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die unabhängige Colonna-Gruppe dokumentierte problematische Inhalte in Lehrbüchern von Gaststaaten, die in einigen UNRWA-Schulen verwendet wurden, und empfahl stärkere Kontrollen. Der US-Rechnungshof dokumentierte ebenfalls problematische Inhalte und Lücken in der Aufsicht. Deutschland hat UNRWA finanziell unterstützt; das allein weist weder eine Förderung islamistischer Inhalte als Politik der Organisation noch die Finanzierung eines konkreten Materials durch deutsche Mittel nach.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S081",
+          "note": "UN: unabhängige Colonna-Prüfung zu UNRWA"
+        },
+        {
+          "sourceId": "S082",
+          "note": "Auswärtiges Amt: deutsche Unterstützung für UNRWA"
+        },
+        {
+          "sourceId": "S083",
+          "note": "US-Rechnungshof: Prüfung der Lehrmaterialien und Aufsicht"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0047",
+          "startSeconds": 3131,
+          "endSeconds": 3144,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Problematische Schulbücher sind dokumentiert; eine konkrete deutsche Finanzierung solcher Inhalte ist nicht nachgewiesen."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0048",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die AfD beantragte schon vor dem Hamas-Angriff im Oktober 2023, die deutschen Zahlungen an UNRWA einzustellen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Antrag 19/30414 vom Juni 2021 existiert. Er verlangte einen Zahlungsstopp bis zur Aufklärung von Korruptionsvorwürfen sowie Reformen; er ist kein generelles gesetzliches Finanzierungsverbot.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S084",
+          "note": "Bundestag: AfD-Antrag 19/30414"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0048",
+          "startSeconds": 3145,
+          "endSeconds": 3158,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0049",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Alle anderen damaligen Bundestagsfraktionen votierten gegen den AfD-Antrag zum UNRWA-Zahlungsstopp.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Beschlussempfehlung 19/31017 nennt genau dieses Kräfteverhältnis im Auswärtigen Ausschuss. Der Befund gilt für die Ausschussabstimmung; ein eigener abschließender Plenarbeschluss ist damit nicht nachgewiesen.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S085",
+          "note": "Bundestag: Auswärtiger Ausschuss, Drucksache 19/31017, S. 2"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0049",
+          "startSeconds": 3159,
+          "endSeconds": 3171,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0050",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die AfD präsentierte den früheren Fußballweltmeister Thomas Berthold als Kandidaten für das Bundespräsidentenamt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Parteimitteilung bestätigt die Nominierung. Berthold gehörte zur deutschen Weltmeistermannschaft 1990. Eine Nominierung ist keine Wahl durch die Bundesversammlung.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S086",
+          "note": "AfD: Mitteilung zur Nominierung Thomas Bertholds"
+        },
+        {
+          "sourceId": "S087",
+          "note": "DFB: Länderspielstatistik Thomas Berthold"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0050",
+          "startSeconds": 3174,
+          "endSeconds": 3200,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0051",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Republikaner verloren bei den US-Zwischenwahlen 2026 die Mehrheit für die kommende Wahlperiode in beiden Kongresskammern.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Ergebnisse der Wahl vom 3. November, nachträglich von AP zusammengefasst, zeigen demokratische Mehrheiten in Repräsentantenhaus und Senat. Gemeint ist die Zusammensetzung des nächsten Kongresses, nicht die unmittelbare Ablösung des amtierenden Kongresses am Wahltag; der reguläre Beginn der neuen Mandate liegt am 3. Januar.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S088",
+          "note": "Associated Press: Ergebnis der Mehrheiten im Repräsentantenhaus und Senat"
+        },
+        {
+          "sourceId": "S089",
+          "note": "US-Kongress: 20. Verfassungszusatz, Beginn der Amtsperioden"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0051",
+          "startSeconds": 3409,
+          "endSeconds": 3416,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0052",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die US-Republikaner verloren bei den Zwischenwahlen auch wichtige Rennen in Texas.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die amtliche Zusammenfassung des Texas Council for Developmental Disabilities vom 10. November nennt einen demokratischen Sieg um das Gouverneursamt und den US-Senatssitz sowie den Mehrheitswechsel im texanischen Unterhaus. Der Senat des Bundesstaates blieb dagegen republikanisch.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S090",
+          "note": "Texas Council for Developmental Disabilities: Wahlüberblick, 10. November 2026"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0052",
+          "startSeconds": 3416,
+          "endSeconds": 3420,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0053",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Viktor Orbáns Partei verlor die Parlamentswahl in Ungarn 2026; Orbán verlor das Amt des Ministerpräsidenten.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Wahlbehörde weist der TISZA 141 und Fidesz–KDNP 52 von 199 Sitzen zu. Die ungarische Regierung meldet die Wahl Péter Magyars zum Ministerpräsidenten. Die Parlamentswahl war keine Direktwahl des Regierungschefs.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S091",
+          "note": "Ungarische Wahlbehörde: Mandatsverteilung, 12. April 2026"
+        },
+        {
+          "sourceId": "S092",
+          "note": "Ungarische Regierung: Péter Magyar ist Ministerpräsident"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0053",
+          "startSeconds": 3428,
+          "endSeconds": 3433,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0054",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Serbien habe bei der Parlamentswahl die Rechte verloren.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Belegt ist die Niederlage des bisherigen Regierungslagers um Aleksandar Vučić: Seine Liste erhielt 103 Sitze, die Studierendenliste 140 von 250. Das amtliche Resultat ordnet keine gesamte politische Rechte als einheitlichen Wahlblock ein; aus dem Regierungswechsel allein folgt kein allgemeiner Linksruck.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S093",
+          "note": "Serbische Regierung: Endergebnis der Wahlkommission"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0054",
+          "startSeconds": 3428,
+          "endSeconds": 3436,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das bisherige Regierungslager unterlag; das Wahlergebnis identifiziert keinen einheitlichen Block der gesamten Rechten."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0055",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Stephan Harbarths vorheriges Bundestagsmandat begründe einen Interessenkonflikt, wenn er über Gesetze aus dieser Zeit entscheidet.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Harbarth war laut Gericht von 2009 bis 2018 Bundestagsabgeordneter. § 18 BVerfGG schließt einen Richter bei bestimmten Vorbefassungen aus, nimmt die Mitwirkung im Gesetzgebungsverfahren aber ausdrücklich aus. Befangenheit kann nach § 19 im konkreten Verfahren geprüft werden; ein pauschaler Ausschluss folgt aus dem früheren Mandat nicht.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S094",
+          "note": "Bundesverfassungsgericht: Biografie Stephan Harbarth"
+        },
+        {
+          "sourceId": "S095",
+          "note": "BVerfGG § 18: Ausschluss und Ausnahmen"
+        },
+        {
+          "sourceId": "S096",
+          "note": "BVerfGG § 19: Ablehnung wegen Besorgnis der Befangenheit"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0055",
+          "startSeconds": 3752,
+          "endSeconds": 3776,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das frühere Mandat führt nicht automatisch zum Ausschluss; eine konkrete Befangenheitsprüfung bleibt möglich."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0056",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bei Unterhauswahlen gilt in Großbritannien das relative Mehrheitswahlrecht in Einzelwahlkreisen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Für das britische Unterhaus gewinnt laut Parlament in jedem Wahlkreis die Person mit den meisten Stimmen. Aussagen über eine künftige Zusammenarbeit zweier Parteien oder ihre Mandatschancen sind davon getrennte Prognosen.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S097",
+          "note": "UK Parliament: First Past the Post"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0056",
+          "startSeconds": 4134,
+          "endSeconds": 4155,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0057",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die britische Regierung hat eine engere Zusammenarbeit mit der EU vereinbart.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das gemeinsame Gipfelpaket vom 20. November 2026 konkretisiert die Kooperation nach dem ersten Gipfel 2025. Es ist kein Wiedereintritt in die EU und keine Ankündigung eines zweiten Brexit-Referendums.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S098",
+          "note": "Britische Regierung: Dokumente des UK–EU-Gipfels 2026"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0057",
+          "startSeconds": 4182,
+          "endSeconds": 4192,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0058",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Europäische Parlament habe überhaupt keine Rechte in der Gesetzgebung.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Art. 14 Abs. 1 EUV überträgt dem Parlament gemeinsam mit dem Rat Gesetzgebungs- und Haushaltsbefugnisse. Im ordentlichen Verfahren beschließen beide. Ein davon verschiedenes allgemeines eigenes Initiativrecht hat das Parlament nicht; es kann die Kommission nach Art. 225 AEUV zu einem Vorschlag auffordern.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S099",
+          "note": "EUR-Lex: EUV, insbesondere Art. 14"
+        },
+        {
+          "sourceId": "S100",
+          "note": "EUR-Lex: Recht zur Gesetzesinitiative"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0058",
+          "startSeconds": 4420,
+          "endSeconds": 4436,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Parlament und Rat sind gemeinsame Gesetzgeber. Ein allgemeines Initiativrecht ist etwas anderes."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0059",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die EU-Kommission sei nicht gewählt und vereine Gesetzgebung und Regierung in sich.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Mitglieder werden nicht unmittelbar von Bürgern gewählt. Nach Art. 17 Abs. 7 EUV wählt das direkt gewählte Parlament aber den Kommissionspräsidenten und stimmt der Kommission als Kollegium zu, bevor der Europäische Rat sie ernennt. Das Vorschlagsrecht der Kommission ist nicht gleichbedeutend mit eigenständigem Erlass von Gesetzen anstelle von Parlament und Rat.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S099",
+          "note": "EUR-Lex: EUV, insbesondere Art. 14, 16 und 17"
+        },
+        {
+          "sourceId": "S101",
+          "note": "Europäischer Rat: Ernennung der Kommission 2024 nach Zustimmung des Parlaments"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0059",
+          "startSeconds": 4436,
+          "endSeconds": 4464,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das Parlament wählt die Kommissionsspitze, stimmt über das Kollegium ab und ist selbst Gesetzgeber."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0060",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das EU-Subsidiaritätsprinzip lasse grundsätzlich immer die niedrigste Ebene beziehungsweise das Individuum entscheiden.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Art. 5 Abs. 3 EUV betrifft Bereiche, die nicht in die ausschließliche EU-Zuständigkeit fallen. Unionshandeln setzt dort voraus, dass die Ziele auf zentraler, regionaler oder lokaler Ebene der Mitgliedstaaten nicht ausreichend erreichbar sind und sich auf EU-Ebene besser verwirklichen lassen. Der Vertrag gibt dem Individuum dadurch keine generelle Letztzuständigkeit.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S102",
+          "note": "EUR-Lex: EUV Art. 5, insbesondere Abs. 3"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0060",
+          "startSeconds": 4475,
+          "endSeconds": 4494,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Vertrag regelt, unter welchen Voraussetzungen die EU handeln darf, keine allgemeine Letztentscheidung des Individuums."
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0061",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Deutschland finanziert den EU-Haushalt seit Jahren mit Milliardenbeiträgen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die EU-Kommission weist für Deutschland in ihrer Länderreihe Zahlungen in Milliardenhöhe aus. Bruttobeitrag, aus dem EU-Haushalt Deutschland zugeordnete Ausgaben und Nettosaldo sind unterschiedliche Größen. Daraus folgt nicht, Deutschland finanziere die EU allein.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S103",
+          "note": "Europäische Kommission: Einnahmen und Ausgaben des EU-Haushalts nach Land und Jahr"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0061",
+          "startSeconds": 4558,
+          "endSeconds": 4575,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0062",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die deutsche Politik habe die Sprengung der Nord-Stream-Pipelines geschehen lassen.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die Sprengung und Ermittlungen sind unstrittig. Eine Regierungspressekonferenz verweist auf die Zuständigkeit des Generalbundesanwalts und laufende Ermittlungen. Wissen im Vorfeld, eine konkrete Verhinderungsmöglichkeit oder eine bewusste Duldung gehen daraus nicht hervor. Der Satz bleibt offen, soweit er mehr als eine politische Redewendung meint.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S104",
+          "note": "Bundesregierung: Regierungspressekonferenz zu den Nord-Stream-Ermittlungen"
+        }
+      ],
+      "openQuestions": [
+        "Konkretisieren, ob der Satz einen bestimmten staatlichen Kenntnisstand oder eine vereitelte Schutzmaßnahme behauptet."
+      ],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0062",
+          "startSeconds": 5102,
+          "endSeconds": 5111,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle im Audio-Transkript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0063",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die AfD lag in bundesweiten Wahlumfragen Ende November ungefähr bei 30 Prozent.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die zum Gespräch verfügbaren bundesweiten November-Reihen zeigen überwiegend 26 bis 29 Prozent. Eine Oktober-Erhebung wies 30 aus. Der Ausdruck knapp 30 beschreibt eine Größenordnung; er ist keine exakte Einzelmessung und keine Angabe über die nächste Bundestagswahl.",
+      "assessmentBasis": "[Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Ersterfassung ohne Altpunkte.",
+        "assessmentChange": "[Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Zeitfenster und Gesprächskontext; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S105",
+          "note": "Wahlrecht.de: institutsübergreifende datierte Sonntagsfragen im November 2026"
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0063",
+          "startSeconds": 5140,
+          "endSeconds": 5181,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Moderationsrolle im Audio-Transkript; nicht auf eine Einzelstimme festgelegt.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener Beitrag im Gespräch, paraphrasiert.",
+          "note": "Keine wörtliche Wiedergabe.",
+          "timeBasis": "Offizielles Herausgebertranskript (Audiofassung).",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
     }
   ]
 }

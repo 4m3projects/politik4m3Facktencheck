@@ -20,6 +20,19 @@
 - **Ukraine:** Die Minsker Abkommen folgten auf den Machtwechsel in Kyjiw, nicht umgekehrt. Die Frage nach einer angeblichen Finanzierung des Machtwechsels bleibt offen.
 - **Gundremmingen:** Im Oktober 2025 wurden die Kühltürme der Rückbauanlage gesprengt, nicht ein noch betriebenes Kernkraftwerk.
 
+- **EU-Institutionen:** Das Europäische Parlament hat Gesetzgebungsrechte und beschließt gemeinsam mit dem Rat. Was ihm fehlt, ist ein allgemeines direktes Initiativrecht. Das Parlament wählt zudem die Kommissionspräsidentin bzw. den Kommissionspräsidenten und stimmt über das Kollegium ab.
+- **UNRWA:** Der AfD-Antrag von 2021 und das ablehnende Votum der übrigen Fraktionen im Auswärtigen Ausschuss sind dokumentiert. Problematische Lehrinhalte sind in Teilen belegt. Das ist kein Nachweis, dass deutsche Mittel konkrete islamistische Schulmaterialien finanzierten.
+- **Internationale Wahlen:** Für den nächsten US-Kongress gingen beide Mehrheiten an die Demokraten. In Ungarn verlor das Orbán-Lager; in Serbien verlor das bisherige Regierungslager, nicht nachweisbar ein einheitlicher Block der gesamten Rechten.
+
 ## Prüfgrenzen und nächste Schritte
 
-Teilbestand: 40 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung. Persönliche Erlebnisse, Wahlkampfwertungen und politische Wünsche werden nicht als falsche Tatsachen gezählt. Die offenen Punkte zu Kriminalstatistik, Parteiverbotsmehrheit und behaupteter externer Finanzierung benötigen eigene Abgleiche. Weitere Aussagen laufen in der Sichtung separat, darunter internationale Wahlzahlen, das Wahlverhalten im Landtag und die ursprünglichen Verhandlungsdokumente zu Istanbul.
+Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung. Persönliche Erlebnisse, Wertungen und nicht als eigene Behauptungen vertretene Fragen werden nicht als falsche Tatsachen gezählt.
+
+| Zeitfenster | Geprüfte Schwerpunkte und offene Arbeit |
+| --- | --- |
+| 00:00–24:50 | Der Vorspann wiederholt Aussagen aus dem späteren Gespräch. Der Hauptteil handelt überwiegend von persönlichen Erinnerungen. Die Promotion ist geprüft; einzelne öffentliche biografische Details und Moderatorenaussagen bleiben zu sichten. |
+| 24:51–44:59 | Sachsen-Anhalts Wahlregeln, Umgang mit Ausreisepflicht, Herkunftszahlen, Tatverdächtigenstatistik und syrische Ärzte geprüft. Herkunft des Remigrationsbegriffs, einzelne Fallbeispiele und syrische Regierungszitate noch nicht geklärt. |
+| 45:00–58:59 | Fraktionsgröße, Nahost-Anträge, UNRWA, Berthold und mehrere Wahlresultate geprüft. Aussagen zu Parteikonflikten und konkrete Zitate Dritter noch nicht vollständig abgeglichen. |
+| 59:00–76:32 | Nachrichtendienstreform, Richterwahl, britisches Wahlrecht, Euro und EU-Institutionen geprüft. Internationale Aussagen zu Le Pen und weitere Detailbehauptungen zu Geldpolitik sowie Grenzen sind noch nicht abschließend geprüft. |
+| 76:33–92:59 | Istanbul, Minsk, Gundremmingen, Nord Stream und Umfragegrößenordnung einzeln bearbeitet. Übrige Kriegs-, Wirtschafts- und Koalitionsaussagen sind noch nicht durchgehend eingeordnet. |
+| 93:00–100:23 | Schwerpunkt auf Koalitionsstrategie, politischen Zielvorstellungen und Abschlussfrage. Noch kein gesonderter Abgleich aller überprüfbaren Nebenbehauptungen; Forderungen und Prognosen sind keine Tatsachenbelege. |

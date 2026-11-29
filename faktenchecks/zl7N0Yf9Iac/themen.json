@@ -24,6 +24,11 @@
           "startSeconds": 1491,
           "endSeconds": 1578,
           "note": "Mandatszahlen und Regeln für die Ministerpräsidentenwahl."
+        },
+        {
+          "startSeconds": 3410,
+          "endSeconds": 3437,
+          "note": "US-Zwischenwahlen, Ungarn und Serbien."
         }
       ]
     },
@@ -48,6 +53,11 @@
           "startSeconds": 3540,
           "endSeconds": 3780,
           "note": "Verbotsverfahren, Eingriffsbefugnisse und Richterwahl."
+        },
+        {
+          "startSeconds": 4420,
+          "endSeconds": 4494,
+          "note": "Europäisches Parlament, Kommission und Subsidiarität."
         }
       ]
     },
@@ -92,6 +102,16 @@
       "relevance": "Schwerpunkt",
       "basis": "Russland, Ukraine und die Minsker Vereinbarungen.",
       "segments": [
+        {
+          "startSeconds": 3108,
+          "endSeconds": 3171,
+          "note": "Hamas, Hisbollah, UNRWA: Bundestagsakten und Neutralitätsprüfung."
+        },
+        {
+          "startSeconds": 4134,
+          "endSeconds": 4560,
+          "note": "Britisches Wahlrecht, UK–EU-Gipfel und EU-Institutionen."
+        },
         {
           "startSeconds": 4865,
           "endSeconds": 5046,
@@ -391,6 +411,158 @@
         "extremismus",
         "rechtsstaat"
       ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0041",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0042",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0043",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0044",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0045",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0046",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0047",
+      "topics": [
+        "internationale-politik",
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0048",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0049",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0050",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0051",
+      "topics": [
+        "internationale-politik",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0052",
+      "topics": [
+        "internationale-politik",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0053",
+      "topics": [
+        "internationale-politik",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0054",
+      "topics": [
+        "internationale-politik",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0055",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0056",
+      "topics": [
+        "internationale-politik",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0057",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0058",
+      "topics": [
+        "internationale-politik",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0059",
+      "topics": [
+        "internationale-politik",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0060",
+      "topics": [
+        "internationale-politik",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0061",
+      "topics": [
+        "internationale-politik",
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0062",
+      "topics": [
+        "energie",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0063",
+      "topics": [
+        "wahlen"
+      ]
     }
   ],
   "history": [
@@ -398,6 +570,11 @@
       "date": "2026-11-28",
       "agent": "Kai",
       "change": "Erstzuordnung aus dem Herausgebertranskript und einzeln recherchierten Aussagen."
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "Kai",
+      "change": "Zusätzliche Prüfungen zu Wahlrecht und Wahlresultaten, Migration, UNRWA, EU-Institutionen sowie Nord Stream."
     }
   ]
 }
