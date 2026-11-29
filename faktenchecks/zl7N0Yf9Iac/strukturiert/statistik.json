@@ -1,41 +1,41 @@
 {
   "schemaVersion": 2,
   "scope": "Teilbestand",
-  "coverageNote": "Teilbestand: 38 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.",
+  "coverageNote": "Teilbestand: 40 einzeln erfasste Prüfgegenstände aus mehreren Abschnitten einer rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.",
   "videoId": "zl7N0Yf9Iac",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
-  "statementRecords": 38,
-  "uniqueStatements": 38,
+  "statementRecords": 40,
+  "uniqueStatements": 40,
   "referenceOnlyStatements": 0,
   "unresolvedRoleOnlyStatements": 0,
-  "assertionOccurrences": 38,
+  "assertionOccurrences": 40,
   "additionalAssertionOccurrences": 0,
   "sameSpeakerRepeatedAssertionOccurrences": 0,
   "referenceOccurrences": 0,
   "unresolvedRoleOccurrences": 0,
   "statusCounts": {
-    "Offen": 5,
+    "Offen": 6,
     "In Bearbeitung": 0,
     "Nicht überprüfbar": 0,
-    "Abgeschlossen": 33
+    "Abgeschlossen": 34
   },
   "kindCounts": {
-    "Tatsachenbehauptung": 36,
+    "Tatsachenbehauptung": 38,
     "Meinung": 0,
     "Prognose": 2
   },
-  "completedFacts": 31,
-  "openFacts": 5,
+  "completedFacts": 32,
+  "openFacts": 6,
   "inProgressFacts": 0,
   "unverifiableFacts": 0,
-  "percentageDenominator": 31,
+  "percentageDenominator": 32,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
-      "completedCount": 10,
-      "completedFactPercent": 32.3
+      "completedCount": 11,
+      "completedFactPercent": 34.4
     },
     {
       "category": "Teilweise belegt",
@@ -45,12 +45,12 @@
     {
       "category": "Irreführend / Kontext fehlt",
       "completedCount": 14,
-      "completedFactPercent": 45.2
+      "completedFactPercent": 43.8
     },
     {
       "category": "Widerlegt",
       "completedCount": 7,
-      "completedFactPercent": 22.6
+      "completedFactPercent": 21.9
     },
     {
       "category": "Nicht ausreichend belegbar",
@@ -193,19 +193,19 @@
         ]
       }
     ],
-    "eligibleFacts": 36,
+    "eligibleFacts": 38,
     "reliablyAssignedFacts": 0,
-    "factsWithoutReliablePerson": 36,
-    "factsWithUncertainAttribution": 36,
-    "factsWithUncertainOwnRole": 36,
+    "factsWithoutReliablePerson": 38,
+    "factsWithUncertainAttribution": 38,
+    "factsWithUncertainOwnRole": 38,
     "occurrenceAttributionCounts": {
       "Bestätigt": 0,
-      "Plausibel": 36,
+      "Plausibel": 38,
       "Ungeklärt": 2
     },
     "occurrenceRoleStatusCounts": {
       "Bestätigt": 0,
-      "Plausibel": 38,
+      "Plausibel": 40,
       "Ungeklärt": 0
     }
   }
