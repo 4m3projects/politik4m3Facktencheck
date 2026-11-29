@@ -454,6 +454,54 @@
       "details": "Abstimmung des Bundesrates grundsätzlich mit mindestens der Mehrheit seiner Stimmen.",
       "accessedOn": "2026-11-29",
       "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S056",
+      "title": "Ukrainische Delegation: Sicherheitsgarantien als Verhandlungsbedingung",
+      "url": "https://www.president.gov.ua/en/news/na-peregovorah-iz-rosiyeyu-ukrayinska-delegaciya-oficijno-pr-73933",
+      "details": "Presseunterrichtung des ukrainischen Präsidialamts vom 29. März 2022.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S057",
+      "title": "Britische Regierung: Besuch von Boris Johnson in Kyjiw am 9. April 2022",
+      "url": "https://www.gov.uk/government/news/prime-minister-pledges-uks-unwavering-support-to-ukraine-on-visit-to-kyiv-9-april-2022",
+      "details": "Mitteilung des britischen Premierministeramts am Tag des Treffens.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S058",
+      "title": "Vertragsentwürfe aus den Verhandlungen 2022: dokumentierte Textstellen",
+      "url": "https://censor.net/en/resonance/3494884/peregovor_ukrayn_y_rf_v_2022",
+      "details": "Wiedergabe der Recherche der New York Times; Auszüge und Links zu Dokumenten, darunter der Entwurf vom 15. April 2022.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Wiedergegebene Entwurfspassagen gelesen; Herkunft der veröffentlichten Version beachtet."
+    },
+    {
+      "id": "S059",
+      "title": "Dawyd Arachamija: Interview vom 24. November 2023, Transkript",
+      "url": "https://censor.net/ua/videonews/3458085/na_zahodi_jyvut_za_stsenariyem_ne_daty_ukrayini_prograty_ale_i_ne_daty_rosiyi_rozvalytysya_intervyu",
+      "details": "Ukrainische Wiedergabe des zusammenhängenden Gesprächs; Ausgangsvideo mit einschlägiger Passage ab etwa Minute 27.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
+    },
+    {
+      "id": "S060",
+      "title": "Wolodymyr Selenskyj: Antwort auf die Frage nach Johnsons Rolle",
+      "url": "https://www.theguardian.com/world/video/2025/feb/12/zelenskyy-rejects-claim-boris-johnson-talked-him-out-of-peace-deal-with-russia-in-2022-video",
+      "details": "Interviewausschnitt und begleitende Wiedergabe vom Februar 2025.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Textliche Wiedergabe des aufgezeichneten Interviews gelesen."
+    },
+    {
+      "id": "S061",
+      "title": "Marc Felix Serrao: Bericht über Weidels Aussagen zu den Friedensverhandlungen",
+      "url": "https://www.aol.com/articles/afd-leader-blames-boris-johnson-190032000.html",
+      "details": "Am 27. November 2026 veröffentlichter englischsprachiger Bericht des Interviewmoderators.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Einschlägige Passage gelesen."
     }
   ],
   "speakers": [
@@ -2829,10 +2877,10 @@
       "chapter": 7,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Großbritannien oder andere westliche Staaten hätten 2022 einen bereits möglichen Friedensschluss zwischen der Ukraine und Russland verhindert.",
+      "description": "Großbritannien und andere westliche Staaten hätten 2022 verhindert, dass die Ukraine mit Russland Frieden schloss.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Die Istanbuler Verhandlungsrunden sind dokumentiert. Der Ablauf der Gespräche belegt allein weder einen unterschriftsreifen gemeinsamen Vertrag noch ein britisches Veto. Zu trennen sind Entwürfe, Äußerungen von Beteiligten, noch offene Sicherheitsgarantien und die behauptete Ursache des Scheiterns.",
+      "reason": "Die ukrainische Delegation machte am 29. März 2022 verbindliche Sicherheitsgarantien zur Bedingung für Neutralität. Boris Johnson besuchte Kyjiw am 9. April. Der von der New York Times veröffentlichte Vertragsentwurf vom 15. April entstand danach und enthält noch konkurrierende Bestimmungen. Russland schlug unter anderem vor, dass Hilfe bei einem erneuten Angriff die Zustimmung sämtlicher Garantiestaaten voraussetze, also auch Russlands. Das war keine vereinbarte Klausel. Verhandlungsführer Dawyd Arachamija erinnerte sich 2023 an Johnsons Rat, nichts zu unterzeichnen. In derselben Antwort widersprach er der Darstellung, der Besuch habe eine bereits mögliche Unterschrift gestoppt. Er nannte die Verfassung, Sicherheitsgarantien, fehlendes Vertrauen und die fehlende Unterschriftsbefugnis der Delegation. Wolodymyr Selenskyj bestritt 2025, dass Johnson seine Entscheidung bestimmt habe. Das sind Aussagen direkt Beteiligter. Die Dokumente belegen offene Kernfragen, nicht einen abgeschlossenen Vertrag. Sie entscheiden aber nicht, ob es ohne westliche Einflussnahme später zu Frieden gekommen wäre.",
       "assessmentBasis": "[Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.",
       "migration": {
         "changeType": "Neuerfassung",
@@ -2851,16 +2899,40 @@
         {
           "sourceId": "S040",
           "note": "Institutionelle Chronologie, kein unabhängiger Beleg für die behauptete Absicht oder Kausalität."
+        },
+        {
+          "sourceId": "S056",
+          "note": "Zeitgenössische ukrainische Position: Neutralität an wirksame Garantien geknüpft."
+        },
+        {
+          "sourceId": "S057",
+          "note": "Belegt Datum und öffentliche Inhalte, nicht den privaten Gesprächswortlaut."
+        },
+        {
+          "sourceId": "S058",
+          "note": "Nach Johnsons Besuch blieben unter anderem Sicherheitsgarantien strittig."
+        },
+        {
+          "sourceId": "S059",
+          "note": "Abraten laut Arachamija; zugleich Widerspruch zur Darstellung einer unmittelbar gestoppten Unterzeichnung."
+        },
+        {
+          "sourceId": "S060",
+          "note": "Selenskyjs eigene Darstellung; kein unabhängiger Beweis für den hypothetischen Verlauf."
+        },
+        {
+          "sourceId": "S061",
+          "note": "Sprecherzuordnung und Gesprächskontext, kein unabhängiger Beleg für das behauptete Geschehen 2022."
         }
       ],
       "openQuestions": [
-        "Datierte Entwürfe und Originaläußerungen beider Delegationen sowie der britischen Regierung abgleichen; keine nachträgliche Deutung als gesicherten Ablauf ausgeben."
+        "Welche zeitgenössischen Belege weisen westlichem Einfluss eine entscheidende Rolle zu, die sich von den dokumentierten offenen Vertrags- und Sicherheitsfragen abgrenzen lässt?"
       ],
       "occurrences": [
         {
           "id": "zl7N0Yf9Iac-O0036",
           "startSeconds": 4747,
-          "endSeconds": 4776,
+          "endSeconds": 4784,
           "precision": "Ungefähr",
           "speakerId": null,
           "candidateSpeakerId": "SP01",
@@ -2881,7 +2953,7 @@
         "person": "Alice Weidel",
         "presentation": "Gespräch",
         "creatorStance": "Nur wiedergegeben",
-        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel. Auch Interviewmoderator Marc Felix Serrao ordnete die Darstellung in seinem Folgebericht Weidel zu.",
         "assessedBy": "Kai",
         "assessedOn": "2026-11-28"
       }

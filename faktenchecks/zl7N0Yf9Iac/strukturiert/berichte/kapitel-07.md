@@ -260,13 +260,13 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Großbritannien oder andere westliche Staaten hätten 2022 einen bereits möglichen Friedensschluss zwischen der Ukraine und Russland verhindert.
+**Eigene Beschreibung:** Großbritannien und andere westliche Staaten hätten 2022 verhindert, dass die Ukraine mit Russland Frieden schloss.
 
 Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
-- [01:19:07–01:19:36](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=4747s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+- [01:19:07–01:19:44](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=4747s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
   Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
 
 Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
@@ -281,7 +281,7 @@ Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Pos
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die Istanbuler Verhandlungsrunden sind dokumentiert. Der Ablauf der Gespräche belegt allein weder einen unterschriftsreifen gemeinsamen Vertrag noch ein britisches Veto. Zu trennen sind Entwürfe, Äußerungen von Beteiligten, noch offene Sicherheitsgarantien und die behauptete Ursache des Scheiterns.
+Die ukrainische Delegation machte am 29. März 2022 verbindliche Sicherheitsgarantien zur Bedingung für Neutralität. Boris Johnson besuchte Kyjiw am 9. April. Der von der New York Times veröffentlichte Vertragsentwurf vom 15. April entstand danach und enthält noch konkurrierende Bestimmungen. Russland schlug unter anderem vor, dass Hilfe bei einem erneuten Angriff die Zustimmung sämtlicher Garantiestaaten voraussetze, also auch Russlands. Das war keine vereinbarte Klausel. Verhandlungsführer Dawyd Arachamija erinnerte sich 2023 an Johnsons Rat, nichts zu unterzeichnen. In derselben Antwort widersprach er der Darstellung, der Besuch habe eine bereits mögliche Unterschrift gestoppt. Er nannte die Verfassung, Sicherheitsgarantien, fehlendes Vertrauen und die fehlende Unterschriftsbefugnis der Delegation. Wolodymyr Selenskyj bestritt 2025, dass Johnson seine Entscheidung bestimmt habe. Das sind Aussagen direkt Beteiligter. Die Dokumente belegen offene Kernfragen, nicht einen abgeschlossenen Vertrag. Sie entscheiden aber nicht, ob es ohne westliche Einflussnahme später zu Frieden gekommen wäre.
 
 Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
 
@@ -300,9 +300,27 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 - [Wissenschaftlicher Dienst des britischen Parlaments: Friedensgespräche zur Ukraine](https://researchbriefings.files.parliament.uk/documents/CBP-10251/CBP-10251.pdf) · Parlamentsbriefing zu den Verhandlungsrunden 2022 und später. Sekundäre institutionelle Chronologie.
   Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Institutionelle Chronologie, kein unabhängiger Beleg für die behauptete Absicht oder Kausalität.
 
+- [Ukrainische Delegation: Sicherheitsgarantien als Verhandlungsbedingung](https://www.president.gov.ua/en/news/na-peregovorah-iz-rosiyeyu-ukrayinska-delegaciya-oficijno-pr-73933) · Presseunterrichtung des ukrainischen Präsidialamts vom 29. März 2022.
+  Quellenzugriff am 2026-11-29. Einschlägige Passage gelesen. Zeitgenössische ukrainische Position: Neutralität an wirksame Garantien geknüpft.
+
+- [Britische Regierung: Besuch von Boris Johnson in Kyjiw am 9. April 2022](https://www.gov.uk/government/news/prime-minister-pledges-uks-unwavering-support-to-ukraine-on-visit-to-kyiv-9-april-2022) · Mitteilung des britischen Premierministeramts am Tag des Treffens.
+  Quellenzugriff am 2026-11-29. Einschlägige Passage gelesen. Belegt Datum und öffentliche Inhalte, nicht den privaten Gesprächswortlaut.
+
+- [Vertragsentwürfe aus den Verhandlungen 2022: dokumentierte Textstellen](https://censor.net/en/resonance/3494884/peregovor_ukrayn_y_rf_v_2022) · Wiedergabe der Recherche der New York Times; Auszüge und Links zu Dokumenten, darunter der Entwurf vom 15. April 2022.
+  Quellenzugriff am 2026-11-29. Wiedergegebene Entwurfspassagen gelesen; Herkunft der veröffentlichten Version beachtet. Nach Johnsons Besuch blieben unter anderem Sicherheitsgarantien strittig.
+
+- [Dawyd Arachamija: Interview vom 24. November 2023, Transkript](https://censor.net/ua/videonews/3458085/na_zahodi_jyvut_za_stsenariyem_ne_daty_ukrayini_prograty_ale_i_ne_daty_rosiyi_rozvalytysya_intervyu) · Ukrainische Wiedergabe des zusammenhängenden Gesprächs; Ausgangsvideo mit einschlägiger Passage ab etwa Minute 27.
+  Quellenzugriff am 2026-11-29. Einschlägige Passage gelesen. Abraten laut Arachamija; zugleich Widerspruch zur Darstellung einer unmittelbar gestoppten Unterzeichnung.
+
+- [Wolodymyr Selenskyj: Antwort auf die Frage nach Johnsons Rolle](https://www.theguardian.com/world/video/2025/feb/12/zelenskyy-rejects-claim-boris-johnson-talked-him-out-of-peace-deal-with-russia-in-2022-video) · Interviewausschnitt und begleitende Wiedergabe vom Februar 2025.
+  Quellenzugriff am 2026-11-29. Textliche Wiedergabe des aufgezeichneten Interviews gelesen. Selenskyjs eigene Darstellung; kein unabhängiger Beweis für den hypothetischen Verlauf.
+
+- [Marc Felix Serrao: Bericht über Weidels Aussagen zu den Friedensverhandlungen](https://www.aol.com/articles/afd-leader-blames-boris-johnson-190032000.html) · Am 27. November 2026 veröffentlichter englischsprachiger Bericht des Interviewmoderators.
+  Quellenzugriff am 2026-11-29. Einschlägige Passage gelesen. Sprecherzuordnung und Gesprächskontext, kein unabhängiger Beleg für das behauptete Geschehen 2022.
+
 ### Offene Fragen und Unsicherheiten
 
-- Datierte Entwürfe und Originaläußerungen beider Delegationen sowie der britischen Regierung abgleichen; keine nachträgliche Deutung als gesicherten Ablauf ausgeben.
+- Welche zeitgenössischen Belege weisen westlichem Einfluss eine entscheidende Rolle zu, die sich von den dokumentierten offenen Vertrags- und Sicherheitsfragen abgrenzen lässt?
 
 ## zl7N0Yf9Iac-A0037
 
