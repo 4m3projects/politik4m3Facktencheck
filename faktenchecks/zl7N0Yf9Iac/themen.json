@@ -67,6 +67,11 @@
       "basis": "Politische Selbstzuschreibung und jüdisches Leben.",
       "segments": [
         {
+          "startSeconds": 2854,
+          "endSeconds": 3148,
+          "note": "Parteikonflikte, Fraktionsausschluss und Nahost-Themen."
+        },
+        {
           "startSeconds": 3010,
           "endSeconds": 3126,
           "note": "Politische Selbstzuschreibung und jüdisches Leben."
@@ -140,6 +145,11 @@
           "startSeconds": 5076,
           "endSeconds": 5140,
           "note": "Energieversorgung als wirtschaftlicher Standortfaktor."
+        },
+        {
+          "startSeconds": 5830,
+          "endSeconds": 5894,
+          "note": "Unternehmensinsolvenzen und behaupteter Energiekosteneffekt."
         }
       ]
     }
@@ -563,6 +573,79 @@
       "topics": [
         "wahlen"
       ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0064",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0065",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0066",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0067",
+      "topics": [
+        "internationale-politik",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0068",
+      "topics": [
+        "wirtschaft",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0069",
+      "topics": [
+        "extremismus",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0070",
+      "topics": [
+        "internationale-politik",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0071",
+      "topics": [
+        "wirtschaft",
+        "energie"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0072",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0073",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0074",
+      "topics": [
+        "wahlen",
+        "rechtsstaat"
+      ]
     }
   ],
   "history": [
@@ -575,6 +658,11 @@
       "date": "2026-11-29",
       "agent": "Kai",
       "change": "Zusätzliche Prüfungen zu Wahlrecht und Wahlresultaten, Migration, UNRWA, EU-Institutionen sowie Nord Stream."
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "Kai",
+      "change": "Weitere Checks zu Remigration, Parteien, US-Wahlmotiven, EU-Recht und Insolvenzen bis zum Schlussabschnitt."
     }
   ]
 }

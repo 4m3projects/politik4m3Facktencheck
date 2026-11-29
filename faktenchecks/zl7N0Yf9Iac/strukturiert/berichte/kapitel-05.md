@@ -1,6 +1,6 @@
 # Kapitel 05: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 63 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Teilbestand: 74 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung.
 
 [Kai] YouTube-Originalmetadaten und vollständiges Podigee-Herausgebertranskript dieser Folge erschlossen. Aussagen und Zeitfenster aus ausgewählten zusammenhängenden Passagen. Keine Rohdaten im Projekt. Kein vollständiger Bild-/Tonabgleich. Ein fehlender Quellenbeleg ist keine Widerlegung.
 
@@ -650,6 +650,99 @@ Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
 
 - [BVerfGG § 19: Ablehnung wegen Besorgnis der Befangenheit](https://www.gesetze-im-internet.de/bverfgg/__19.html) · BVerfGG § 19: Ablehnung wegen Besorgnis der Befangenheit
   Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. BVerfGG § 19: Ablehnung wegen Besorgnis der Befangenheit
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0067
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Weidel führt die republikanische Niederlage im Wesentlichen auf den Iran-Krieg zurück.
+
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:57:23–00:57:56](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3443s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Iran-Krieg war für einen Teil der Befragten wichtig. Der am Wahltag veröffentlichte AP Voter Poll, hier in der AP-Meldung bei ITV, verzeichnet Lebenshaltungskosten und Korruption häufiger als ausschlaggebend. Eine unabhängige YouGov-Vorwahlbefragung für das Institute for Global Affairs kam ebenfalls zum Ergebnis, dass Preise öfter als Krieg priorisiert wurden. Das sind Motivangaben, keine kausale Zerlegung des Wahlresultats; sie geben keine Grundlage für eine Ein-Thema-Erklärung.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [AP: AP-Voter-Poll am 3. November, veröffentlicht bei ITV](https://www.itv.com/news/2026-11-03/midterm-election-voters-pass-judgment-on-trump) · AP: AP-Voter-Poll am 3. November, veröffentlicht bei ITV
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. AP: AP-Voter-Poll am 3. November, veröffentlicht bei ITV
+
+- [Institute for Global Affairs / YouGov: Vorwahlbefragung und Methode](https://instituteforglobalaffairs.org/wp-content/uploads/2026/11/IGA-War-President-Midterm-Poll-Nov-2026.pdf) · Institute for Global Affairs / YouGov: Vorwahlbefragung und Methode
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Institute for Global Affairs / YouGov: Vorwahlbefragung und Methode
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## zl7N0Yf9Iac-A0068
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Die US-Lebenshaltungskosten waren im Herbst 2026 gegenüber dem Vorjahr gestiegen.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:57:34–00:57:54](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3454s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle im Audio-Transkript.
+
+Grundlage des Aussagebezugs: Eigener Beitrag im Gespräch, paraphrasiert.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Keine wörtliche Wiedergabe.
+
+Zeitgrundlage: Offizielles Herausgebertranskript (Audiofassung).
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Die offizielle BLS-Mitteilung vom 10. November weist für Oktober einen positiven Verbraucherpreisanstieg sowohl gegenüber dem Vormonat als auch gegenüber dem Vorjahr aus. Die tatsächliche Preisentwicklung ist von der getrennten Frage zu unterscheiden, zu welchem Anteil der Krieg sie verursachte oder Wahlentscheidungen beeinflusste.
+
+Grundlage der Bewertung: [Kai] Herausgebertranskript der offiziellen Audiofassung und einschlägige Sachquellen; kein gesonderter Bild-/Tonabgleich.
+
+Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
+
+Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Zeitfenster und Gesprächskontext; kein Sachbeleg.
+
+- [Bureau of Labor Statistics: Verbraucherpreisindex Oktober 2026](https://www.bls.gov/news.release/archives/cpi_11102026.htm) · Bureau of Labor Statistics: Verbraucherpreisindex Oktober 2026
+  Quellenzugriff am 2026-11-29. Einschlägige Passage oder Ergebnisdarstellung geprüft. Bureau of Labor Statistics: Verbraucherpreisindex Oktober 2026
 
 ### Offene Fragen und Unsicherheiten
 
