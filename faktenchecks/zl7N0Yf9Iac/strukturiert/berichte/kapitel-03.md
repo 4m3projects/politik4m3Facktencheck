@@ -236,13 +236,13 @@ Zeitgrundlage: Herausgebertranskript der offiziellen Audiofassung; gerundete Pos
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Im Gespräch fehlen Erhebungsjahr und eine eindeutige Bezugsgruppe. Eine Tatverdächtigenzahl ist weder eine Verurteilungsquote noch direkt eine bevölkerungsbereinigte Rate. Für eine Prüfung braucht es die passende Schlüsselgruppe, Grundgesamtheit und einheitliche Alters- und Geschlechtsbezüge.
+Zwei amtliche Auswertungen stützen eine enge Lesart nach absoluten Tatverdächtigenzahlen. Im BKA-Lagebild für 2024 lag Afghanistan mit 7.622 hinter Syrien (16.601) und vor der Ukraine (7.029) auf Rang zwei unter den nach bestimmten Aufenthaltsanlässen erfassten Zuwanderern; 2023 ebenfalls Rang zwei. Die breitere Bundes-PKS 2025 (T62) weist für Afghanistan 14.422 aus, Rang sechs unter den nichtdeutschen Staatsangehörigkeiten. Beide Auswertungen nutzen dieselbe Deliktgruppe (Schlüssel 200000), aber nicht dieselbe Personengruppe. Es sind registrierte Tatverdächtige, nicht Verurteilte oder Quoten. Für die engere Statusgruppe fehlt laut BKA ein verlässlicher Bevölkerungsnenner. Die Formulierung im Gespräch legt weder Gruppe noch Maßstab oder Jahr fest; eine Rangfolge pro Kopf bzw. ein allgemeiner Schluss über afghanische Menschen ist dadurch nicht belegt.
 
 Grundlage der Bewertung: [Kai] Offizielles Herausgebertranskript für die Fundstelle und Primärquellen für den Sachkern geprüft; keine bestätigte Einzelstimme oder visuelle Kontrolle.
 
 Uebernahme: Eigenständige Ersterfassung ohne Altpunkte.
 
-Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
+Bewertungsuebergang: [Kai] 29.11.2026: Zwei BKA-Auswertungen für den absoluten Rang abgeglichen; pauschale Lesart bleibt offen.
 
 ### Zugeordnete Quellen
 
@@ -252,9 +252,15 @@ Bewertungsuebergang: [Kai] Nach Quellenlage eingeordnet.
 - [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
   Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Gesprächszusammenhang und Zeitfenster; kein Sachbeleg.
 
+- [Bundeskriminalamt: Bundeslagebild Kriminalität im Kontext von Zuwanderung 2024](https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/KriminalitaetImKontextVonZuwanderung/KriminalitaetImKontextVonZuwanderung_2024.pdf?__blob=publicationFile) · S. 4–6: Aufenthaltsanlässe und keine verlässliche Grundgesamtheit für diese PKS-Statusgruppe; S. 54, Tabelle 11: PKS-Schlüssel 200000, absolute Tatverdächtigenzahlen 2023 und 2024.
+  Quellenzugriff am 2026-11-29. Offizielles BKA-PDF gelesen; Methodik und Tabelle direkt abgeglichen. S. 4–6 und Tabelle 11: Rang zwei nach absoluten Zahlen in der eingegrenzten Statusgruppe, keine belastbare Pro-Kopf-Quote.
+
+- [Bundeskriminalamt: PKS 2025, Bund, Tabelle T62 zu Staatsangehörigkeiten](https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2025/Bund/Tatverdaechtige/BU-TV-22-T62-TV-Staatsangehoerigkeiten_xls.xlsx?__blob=publicationFile&v=2) · Blatt T62 BKA, Zeile 106, Schlüssel 200000, Afghanistan in Spalte EL: 14.422. Sechsthöchste Zahl unter den ausgewiesenen nichtdeutschen Staatsangehörigkeiten; Personen mit deutscher und weiterer Staatsangehörigkeit zählen als deutsch.
+  Quellenzugriff am 2026-11-29. Offizielle Arbeitsmappe heruntergeladen und einzelne Staatsangehörigkeiten nach absoluten Tatverdächtigenzahlen sortiert. T62, Schlüssel 200000: Rang sechs nach absoluten Zahlen unter allen ausgewiesenen nichtdeutschen Staatsangehörigkeiten.
+
 ### Offene Fragen und Unsicherheiten
 
-- PKS-Tabelle und Bezugsgröße aus der gemeinten Ausgabe identifizieren; absolute Tatverdächtigenzahlen von vergleichbaren Raten trennen.
+- Welche PKS-Auswertung, Statusgruppe und welcher Maßstab waren gemeint? Eine Pro-Kopf-Rangfolge für die engere Statusgruppe ist mit dem verfügbaren Nenner nicht ableitbar.
 
 ## zl7N0Yf9Iac-A0009
 
