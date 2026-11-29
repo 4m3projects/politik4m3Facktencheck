@@ -1,8 +1,8 @@
 # Kapitel 02: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Achter Teilbestand: Erbschaft und Vermögensaufbau eingeordnet; die verbundene Stelle zu Wetterextremen, Schäden und Binnenvertreibungen in drei Aussagen getrennt. Keine durchgehende Erfassung, Gesamtfehlerzahl oder vollständige audiovisuelle Prüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Achter Teilbestand mit vertiefter Quellenprüfung zu Einblendungen und Erbschaft. Keine durchgehende Erfassung, Gesamtfehlerzahl oder vollständige audiovisuelle Prüfung.
 
-Kai: Das deutsche Transkript im YouTube-Originalplayer geprüft. Belegte Einzelstellen bis zum Schlussteil, keine gesonderte Bild-/Tonprüfung. Bewertungsstichtag 18.05.2019 (Aufnahmedatum nicht gesichert); spätere Erkenntnisse werden separat behandelt.
+Kai: Deutsches Transkript im YouTube-Originalplayer und einzelne archivierte Videostandbilder geprüft. Kein vollständiger Bild- oder Tonabgleich. Bewertungsstichtag 18.05.2019 (Aufnahmedatum nicht gesichert); spätere Sachentwicklungen sind davon getrennt.
 
 ## 4Y1lZQsyuSQ-A0002
 
@@ -100,7 +100,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Die Quellenliste bildet die Kürzel der Einblendungen ab.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -119,22 +119,28 @@ Zeitgrundlage: Zeitmarken aus deutschem Originalplayer-Transkript.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die verlinkte Originalfassung ist derzeit nicht zugänglich; eine zeitgenössische Spiegelung ist gefunden, aber Einblendungen noch nicht einzeln abgeglichen.
+Die audiovisuelle Untersuchung der Universität Kassel dokumentiert, dass Rezos verlinkte Liste Videokürzel auflöst. Die Stichprobe passt: Das sichtbare W2 bei 02:33 führt zum isw-Beitrag, W5 bei 02:54 zur Erbschaftsstudie. Das verlinkte Originaldokument ist heute nicht abrufbar. Geprüft ist das Zuordnungsprinzip, nicht jedes Kürzel oder die sachliche Tragfähigkeit aller verlinkten Quellen.
 
-Grundlage der Bewertung: Kai; damaliger Wissensstand bis 18.05.2019. Originalplayer-Transkript, keine separate Bild-/Tonkontrolle.
+Grundlage der Bewertung: Kai; damaliger Stand 18.05.2019. Originalplayer-Transkript und archivierte nachfolgende Video-Standbilder; kein gesonderter Tonabgleich des Ansagefensters.
 
 Uebernahme: Direkte Neuerfassung.
 
-Bewertungsuebergang: Ersterfassung durch Kai am 2026-11-26
+Bewertungsuebergang: 29.11.2026, Kai: Zuordnungsprinzip anhand archivierter Videoeinblendungen und der Kasseler Analyse belegt.
 
 ### Zugeordnete Quellen
 
 - [YouTube – Rezos Originalvideo](https://www.youtube.com/watch?v=4Y1lZQsyuSQ) · Direkt geöffnetes deutsches Player-Transkript; Originalwortlaut bei einzelnen mehrdeutigen Stellen noch im Ton zu kontrollieren.
   Quellenzugriff am 2026-11-26. Relevante Stelle aus Originaldokument bzw. deutschem YouTube-Player geprüft. Fundstelle in den deutschen Originalplayer-Untertiteln.
 
+- [Climate Thinking (Universität Kassel) – Rezos Einblendungen](https://www.climate-thinking.de/index.php?title=Die_Zerst%C3%B6rung_der_CDU_%E2%80%93_Einblendungen) · Nachträgliche audiovisuelle Untersuchung des Videos von 2019. Dokumentiert das Nachschlagesystem anhand des verlinkten Dokuments mit 252 Einträgen und eines W5-Standbilds bei 02:45.
+  Quellenzugriff am 2026-11-29. Methodikabschnitt zu Quellenangaben und archiviertes Standbild geprüft. Audiovisuelle Analyse des Verweissystems.
+
+- [Sozi-Stunde bei Herrn Griesar – Rezo redet über Armut in Deutschland (29.10.2019)](https://sozialkunde.jimdofree.com/2019/10/29/sozistunde-11153-rezo-redet-%C3%BCber-armut-in-deutschland/) · Zeitgenössische Wiedergabe des Auszugs W1–W11; archivierte Videostandbilder mit eingeblendeten Kürzeln W2 bei 02:33 und W5 bei 02:54.
+  Quellenzugriff am 2026-11-29. Kürzel in den Standbildern und Zieladressen der Quellenliste gegengeprüft. Zeitgenössischer Auszug; Videokürzel W2 und W5 im Bild und als Quellenverweise abgeglichen.
+
 ### Offene Fragen und Unsicherheiten
 
-- Die verlinkte Originalfassung ist derzeit nicht zugänglich; eine zeitgenössische Spiegelung ist gefunden, aber Einblendungen noch nicht einzeln abgeglichen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ## 4Y1lZQsyuSQ-A0005
 
@@ -364,7 +370,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Die meisten reichen Menschen seien in erster Linie durch Erben oder Schenkungen statt eigener Arbeit reich geworden.
 
-Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Irreführend / Kontext fehlt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -377,19 +383,19 @@ Grundlage des Aussagebezugs: Eigene Darstellung des Moderators; erkennbare Fremd
 
 Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
 
-Fundstellenhinweis: Suchfenster; noch kein unabhängiger Bild- und Tonabgleich.
+Fundstellenhinweis: Suchfenster aus Untertiteln; W5 und die Deutschland-Kurve sind in einem archivierten Bild bei 02:54 sichtbar. Kein Tonabgleich.
 
 Zeitgrundlage: Zeitmarken aus deutschem Originalplayer-Transkript.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Eine 2016 veröffentlichte DIW-Sondererhebung bei Haushalten mit mindestens einer Million Euro Geldvermögen zeigt: Gut drei Viertel der Befragten hatten schon eine Erbschaft oder Schenkung erhalten. Rund zwei Drittel bezeichneten die Übertragung als mindestens mit maßgeblich für den Vermögensaufbau. Damit stützt die Studie die Bedeutung von Übertragungen in ihrer Stichprobe. Da die Erhebung nicht repräsentativ ist und auch ein Mitgrund zählt, belegt sie nicht, dass die Mehrheit aller Reichen hauptsächlich oder statt eigener Arbeit dadurch reich wurde. Der Anteil von Erbschaften an einem Vermögenswert wäre wiederum eine andere Kennzahl.
+Eine 2016 veröffentlichte DIW-Sondererhebung bei Haushalten mit mindestens einer Million Euro Geldvermögen zeigt: Gut drei Viertel der Befragten hatten schon eine Erbschaft oder Schenkung erhalten. Rund zwei Drittel bezeichneten die Übertragung als mindestens mit maßgeblich für den Vermögensaufbau. Damit stützt die Studie die Bedeutung von Übertragungen in ihrer Stichprobe. Da die Erhebung nicht repräsentativ ist und auch ein Mitgrund zählt, belegt sie nicht, dass die Mehrheit aller Reichen hauptsächlich oder statt eigener Arbeit dadurch reich wurde. Der Anteil von Erbschaften an einem Vermögenswert wäre wiederum eine andere Kennzahl. Der Abgleich mit Rezos eingeblendetem W5-Diagramm (02:54) bestätigt den Unterschied: Es zeigt den Deutschland-Ausschnitt aus Abb. 7 von Brülhart et al. Gemessen wird der Anteil historischer Erbschaften am gesamten Privatvermögen, nicht, wie viele reiche Menschen vor allem durch Erben oder Schenkungen reich wurden. Die Grafik trägt diesen Schluss nicht; daraus folgt aber nicht, dass die gegenteilige Behauptung erwiesen wäre.
 
-Grundlage der Bewertung: Kai; damaliger Wissensstand bis 18.05.2019. Originalplayer-Transkript, keine separate Bild-/Tonkontrolle.
+Grundlage der Bewertung: Kai; damaliger Wissensstand bis 18.05.2019. Originalplayer-Transkript und archiviertes Videostandbild bei 02:54; kein separater Tonabgleich.
 
 Uebernahme: Direkte Neuerfassung.
 
-Bewertungsuebergang: 26.11.2026, Kai: zeitgenössische Quellen und Bezugsgrößen geprüft.
+Bewertungsuebergang: 29.11.2026, Kai: W5 direkt abgeglichen, Bezugsgrößenfehler als Irreführend / Kontext fehlt eingeordnet.
 
 ### Zugeordnete Quellen
 
@@ -398,6 +404,12 @@ Bewertungsuebergang: 26.11.2026, Kai: zeitgenössische Quellen und Bezugsgröße
 
 - [Schröder et al. – Hochvermögende in Deutschland, DIW Wochenbericht 42/2016](https://www.diw.de/de/diw_01.c.545200.de/publikationen/wochenberichte/2016_42_1/hochvermoegende_in_deutschland_unterscheiden_sich_nicht_nur_anhand_ihres_vermoegens_von_anderen_bevoelkerungsgruppen.html) · Nicht repräsentative Sondererhebung zu hochvermögenden Haushalten ab 1 Mio. Euro Geldvermögen; gut drei Viertel mit Erbschaft oder Schenkung. Bei rund zwei Dritteln der Befragten war die Übertragung nach eigener Angabe mit oder ganz maßgeblich.
   Quellenzugriff am 2026-11-26. Originalstudie, Originalbericht oder veröffentlichte Originaldaten mit Bezugsgrößen geprüft. Nicht repräsentative Stichprobe und subjektive Einschätzung „(mit) maßgeblich“.
+
+- [Sozi-Stunde bei Herrn Griesar – Rezo redet über Armut in Deutschland (29.10.2019)](https://sozialkunde.jimdofree.com/2019/10/29/sozistunde-11153-rezo-redet-%C3%BCber-armut-in-deutschland/) · Zeitgenössische Wiedergabe des Auszugs W1–W11; archivierte Videostandbilder mit eingeblendeten Kürzeln W2 bei 02:33 und W5 bei 02:54.
+  Quellenzugriff am 2026-11-29. Kürzel in den Standbildern und Zieladressen der Quellenliste gegengeprüft. Archiviertes W5-Standbild bei 02:54 zeigt die Deutschland-Kurve.
+
+- [Brülhart, Dupertuis und Moreau (2018) – Inheritance flows in Switzerland, 1911–2011, Abb. 7](https://link.springer.com/article/10.1186/s41937-017-0012-9#Fig7) · Die Deutschland-Kurve zeigt modelliertes kumuliert ererbtes Vermögen als Anteil am gesamten Privatvermögen, nicht den Anteil der Menschen mit überwiegend ererbtem Reichtum.
+  Quellenzugriff am 2026-11-29. Originalartikel, Achse und Deutschland-Kurve mit dem Video-Standbild abgeglichen. Abb. 7: Ererbtes Vermögen relativ zum gesamten Privatvermögen, keine Personenzählung.
 
 ### Offene Fragen und Unsicherheiten
 

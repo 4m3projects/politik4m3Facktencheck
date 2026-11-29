@@ -184,6 +184,11 @@ function shallowCommits() {
   try { return new Set(fs.readFileSync(path.resolve(ROOT, git(['rev-parse', '--git-path', 'shallow']).trim()), 'utf8').split('\n').filter(Boolean)); } catch (e) { return new Set(); }
 }
 
+function sortVideos(videos) {
+  // Git liefert lokale Offsets und UTC: die Textreihenfolge entspricht dann nicht der Zeitreihenfolge.
+  return videos.slice().sort((a, b) => Date.parse(b.events[0].date) - Date.parse(a.events[0].date));
+}
+
 /* Alle Videos mit ihren Ereignissen, neuestes zuerst. ref: Stand, dessen erste Elternlinie gelesen wird. */
 function buildHistory(ref = 'HEAD') {
   const shallow = shallowCommits();
@@ -198,15 +203,14 @@ function buildHistory(ref = 'HEAD') {
       const [sha, date, parents] = line.split('\t');
       const cur = snapshotAt(sha, id);
       const root = !parents || shallow.has(sha);
-      if (root && (!start || date < start.date)) start = { commit: sha, date };
+      if (root && (!start || Date.parse(date) < Date.parse(start.date))) start = { commit: sha, date };
       const items = sortItems(diffSnapshots(prev, cur, { root }));
       if (cur && items.length) events.push({ date, commit: sha, items, factIndex: { before: indexOf(prev), after: indexOf(cur) } });
       prev = cur;
     }
     if (events.length) videos.push({ id, events: events.reverse() });
   }
-  videos.sort((a, b) => (b.events[0].date > a.events[0].date ? 1 : b.events[0].date < a.events[0].date ? -1 : 0));
-  return { schemaVersion: 1, start, videos };
+  return { schemaVersion: 1, start, videos: sortVideos(videos) };
 }
 
 if (require.main === module) {
@@ -228,4 +232,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { KINDS, diffSnapshots, sortItems, buildHistory, canon, indexOf };
+module.exports = { KINDS, diffSnapshots, sortItems, sortVideos, buildHistory, canon, indexOf };

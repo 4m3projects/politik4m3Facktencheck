@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Erneute vollständige Lektüre des im Originalplayer angezeigten deutschen Textes von 00:01 bis zum letzten Eintrag 48:28; Textsichtung über alle Themenabschnitte, siehe ERFASSUNG_2026-11-24.md. Teilbestand: noch offene Sachrecherche, unsichere Rollen und Zeitmarken, keine bestätigten Sprecherstimmen. Playerlaufzeit 48:39 gegenüber übernommenen 48:43 ungeklärt; letzter Texteintrag enthält Abspann, genauer Schluss nicht kontrolliert. Eine zweite unabhängige Vollinventur und vollständiger Bild-/Tonabgleich fehlen. Erfasste Fakten, Fundstellen und abgeschlossene Prüfungen sind getrennte Zählungen; keine Gesamtvideostatistik.
 
-Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle.
+Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 24 Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.
 
 ## 2YKo9Y53UnI-A0005
 
@@ -42,13 +42,13 @@ Bewertungsuebergang: Erstbewertung oder offen gelassener Prüfpunkt durch ChatGP
 ### Zugeordnete Quellen
 
 - [Heise: Volkswagen und Industriespionage](https://www.heise.de/news/Industriespionage-VW-jahrelang-Ziel-mutmasslich-chinesischer-Angreifer-9692407.html) · Heise, 20.04.2024.
-  Quellenzugriff am 2026-11-24. Bericht über Zeitraum 2010–2015, rund 19.000 Dateien und mutmaßliche China-Verbindung gelesen. Sachquelle für die in reason genau abgegrenzte Bewertung; Originalwortlaut nicht durch diese Quelle belegt.
+  Quellenzugriff am 2026-11-29. Bericht über Zeitraum 2010–2015, rund 19.000 Dateien und mutmaßliche China-Verbindung gelesen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Sachquelle für die in reason genau abgegrenzte Bewertung; Originalwortlaut nicht durch diese Quelle belegt.
 
 - [Deutschlandfunk: VW-Datendiebstahl](https://www.deutschlandfunk.de/recherchen-von-zdf-und-spiegel-volkswagen-gruppe-war-offenbar-jahrelang-erfolgreiches-ziel-von-hacke-100.html) · Deutschlandfunk, 20.04.2024.
   Quellenzugriff am 2026-11-24. Überblick zu rund 19.000 Dokumenten und fehlendem direkten Beweis für die China-Zuschreibung gelesen. Sachquelle für die in reason genau abgegrenzte Bewertung; Originalwortlaut nicht durch diese Quelle belegt.
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -98,7 +98,7 @@ Bewertungsuebergang: Erstbewertung oder offen gelassener Prüfpunkt durch ChatGP
   Quellenzugriff am 2026-11-24. Zahlen gelesen: 67 Prozent sicher betroffen, 29 Prozent vermutet, Schäden hochgerechnet als Korridor. Sachquelle für die in reason genau abgegrenzte Bewertung; Originalwortlaut nicht durch diese Quelle belegt.
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -150,7 +150,7 @@ Bewertungsuebergang: Erstbewertung oder offen gelassener Prüfpunkt durch ChatGP
   Quellenzugriff am 2026-11-24. Die öffentlich indexierten Auszüge mit Sprecherlabels und ungefähren Zeitmarken von 00:07 bis 00:28 gelesen; kein Originalton und kein Originalbild geprüft. Dient allein als Kontext- und Suchhilfe. Ungefährer Wortsinngrenzen- und Zeitbezug aus maschinellem Fremdtranskript; keine unabhängige Sachquelle.
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -194,13 +194,13 @@ Bewertungsuebergang: Erstbewertung oder offen gelassener Prüfpunkt durch ChatGP
 ### Zugeordnete Quellen
 
 - [Bundestag: Reform des Nachrichtendienstrechts beschlossen](https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530) · Deutscher Bundestag, 13.11.2026.
-  Quellenzugriff am 2026-11-24. Parlamentsbericht zu verabschiedeter Reform und Beispiel für zulässige aktive Maßnahmen gelesen; die juristischen Detailvoraussetzungen nicht vollständig anhand der Endgesetzfassung abgeglichen. Sachquelle für die in reason genau abgegrenzte Bewertung; Originalwortlaut nicht durch diese Quelle belegt.
+  Quellenzugriff am 2026-11-29. Parlamentsbericht zu verabschiedeter Reform und Beispiel für zulässige aktive Maßnahmen gelesen; die juristischen Detailvoraussetzungen nicht vollständig anhand der Endgesetzfassung abgeglichen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Sachquelle für die in reason genau abgegrenzte Bewertung; Originalwortlaut nicht durch diese Quelle belegt.
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Vollständig gelesener Originalplayertext als Herkunft und Kontext, keine unabhängige Sachquelle; Ton und Sprecher nicht bestätigt.
 
 - [Amtliches Protokoll der 109. Sitzung des Deutschen Bundestages](https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf) · Deutscher Bundestag, 13.11.2026, Tagesordnungspunkt 26, Seite 1.
-  Quellenzugriff am 2026-11-24. Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens. Amtliches Sitzungsprotokoll selbst gelesen; Beschluss und Stimmenzahl.
+  Quellenzugriff am 2026-11-29. Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Amtliches Sitzungsprotokoll selbst gelesen; Beschluss und Stimmenzahl.
 
 - [Bundesregierung: FAQ Reform des Nachrichtendienstrechts](https://www.bundesregierung.de/breg-de/aktuelles/bnd-nachrichtendienste-reform-2449400) · Bundesregierung, 13.11.2026.
   Quellenzugriff am 2026-11-24. Amtliche öffentliche Erläuterung zu Unabhängigem Kontrollrat, Vorabkontrolle, Überwachungsgrenzen und Schutz von Heilberufen im BND-Gesetz gelesen. Keine vollständige Prüfung jeder Endnorm. Gesonderter zeitlicher Kontext: geplanter Beginn erst am 31.12.2026.
@@ -245,7 +245,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -289,7 +289,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -333,7 +333,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -377,7 +377,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -421,7 +421,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -463,7 +463,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -507,7 +507,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -551,7 +551,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -565,7 +565,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Der VW-Datendiebstahl betraf auch Entwicklungsdaten zu Antriebstechnologien.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -584,24 +584,31 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Geladene Berichterstattung zum VW-Fall auf konkret benannte Dateibereiche prüfen.
+Die Berichterstattung über die internen VW-Unterlagen nennt Motoren, Getriebe, Elektromobilität und Brennstoffzellen als betroffene Entwicklungsbereiche. VW bestätigte den damaligen Angriff gegenüber den recherchierenden Medien. Eigene Einsicht in die vertraulichen Dateien liegt nicht vor; die mutmaßliche chinesische Täterschaft ist davon getrennt.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0062; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Geladene Berichterstattung zum VW-Fall auf konkret benannte Dateibereiche prüfen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg.
+
+- [Heise: Volkswagen und Industriespionage](https://www.heise.de/news/Industriespionage-VW-jahrelang-Ziel-mutmasslich-chinesischer-Angreifer-9692407.html) · Heise, 20.04.2024.
+  Quellenzugriff am 2026-11-29. Bericht über Zeitraum 2010–2015, rund 19.000 Dateien und mutmaßliche China-Verbindung gelesen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Artikel vom 20.04.2024, Entwicklungsbereiche und VW-Stellungnahme erneut gelesen.
 
 ### Offene Fragen und Unsicherheiten
 
-- Geladene Berichterstattung zum VW-Fall auf konkret benannte Dateibereiche prüfen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen. Gepruefte Quellen: S024, S006. Ergebnis: Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen.
 
 ## 2YKo9Y53UnI-A0063
 
@@ -639,7 +646,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -653,7 +660,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** China erreichte zeitweise nahezu die Hälfte von Volkswagens Fahrzeugabsatz.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Teilweise belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -672,24 +679,34 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Konzernabsatzreihen und Marken-/Konzernbezug im Höchstjahr prüfen.
+Eine hohe Abhängigkeit vom chinesischen Absatzmarkt ist dokumentiert: 2020 stehen 3,849 Millionen China-Auslieferungen 9,305 Millionen weltweiten Konzernauslieferungen gegenüber, also rund 41,4 Prozent. Das ist deutlich mehr als ein Drittel, aber unter der Hälfte. Konzern und einzelne Marke sowie Auslieferungen, Umsatz und Gewinn sind verschiedene Bezugsgrößen. Ein historischer Höchstwert nahe 50 Prozent für den gesamten Konzern ist damit nicht nachgewiesen.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0064; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Teilweise belegt. Frühere Begründung: Noch nicht geprüft – Konzernabsatzreihen und Marken-/Konzernbezug im Höchstjahr prüfen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg.
+
+- [Volkswagen Konzern: Auslieferungen 2020](https://annualreport2020.volkswagenag.com/group-management-report/business-development/deliveries.html) · Volkswagen AG, Geschäftsbericht 2020, veröffentlicht 2021; weltweite Konzernauslieferungen einschließlich chinesischer Gemeinschaftsunternehmen.
+  Quellenzugriff am 2026-11-29. Gesamtzahl 9.305.372 und Abgrenzung der Auslieferungen gelesen; Unternehmensselbstauskunft. Weltweite Konzernauslieferungen als Nenner.
+
+- [Volkswagen Group China: Geschäftsjahr 2020](https://annualreport2020.volkswagenag.com/divisions/volkswagen-group-china.html) · Volkswagen AG, Geschäftsbericht 2020; China einschließlich Importen, Tabelle mit Vorjahresvergleich.
+  Quellenzugriff am 2026-11-29. Auslieferungen 3.849.000 sowie Kennzahlenabgrenzung gelesen; Unternehmensselbstauskunft. China-Auslieferungen als Zähler; eigene Quotientenrechnung.
 
 ### Offene Fragen und Unsicherheiten
 
-- Konzernabsatzreihen und Marken-/Konzernbezug im Höchstjahr prüfen.
+- Bei behauptetem Höchstwert Jahr und Konzern- oder Markenbezug anhand der vollständigen Absatzreihe bestimmen.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Mittel.
+
+- Durchgang 1 am 2026-11-29 (Codex): Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen. Gepruefte Quellen: S024, S053, S054. Ergebnis: Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen.
 
 ## 2YKo9Y53UnI-A0065
 
@@ -727,7 +744,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -771,7 +788,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -785,7 +802,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Megaspeed wird als Unternehmen mit Sitz in Singapur bezeichnet.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -804,24 +821,34 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Handelsregister oder überprüfbare Unternehmensunterlagen lesen.
+Die US-Ministerien ordnen Megaspeed Singapur zu. Dazu passt der auf der eigenen Kontaktseite genannte Hauptstandort in Singapur. Das stützt die knappe Standortangabe. Eine darüber hinausgehende Prüfung von Konzernstruktur, Eigentümern und allen Betriebsstätten ist damit nicht geleistet.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0067; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Handelsregister oder überprüfbare Unternehmensunterlagen lesen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg.
+
+- [US-Handels- und Justizministerium: Megaspeed-Ermittlung](https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation) · 17.11.2026, aktualisiert 18.11.2026; Ermittlungsbeginn 2024 und Vor-Ort-Kontrolle Juni 2025.
+  Quellenzugriff am 2026-11-29. Gesamte amtliche Mitteilung gelesen. Belegt den behördlich mitgeteilten Ermittlungsstand, keinen rechtskräftigen Schuldnachweis. Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage.
+
+- [Megaspeed: Kontakt und Hauptstandort](https://megaspeed.ai/contacts.html) · Kontaktseite, ohne sichtbares Veröffentlichungsdatum; Singapur als Hauptstandort.
+  Quellenzugriff am 2026-11-29. Kontaktangaben auf der Unternehmensseite gelesen. Selbstauskunft; kein vollständiger Handelsregisterauszug. Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage.
 
 ### Offene Fragen und Unsicherheiten
 
-- Handelsregister oder überprüfbare Unternehmensunterlagen lesen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Amtliche geografische Einordnung gegen die ausdrücklich als Selbstauskunft behandelte Unternehmensadresse geprüft. Gepruefte Quellen: S024, S069, S070. Ergebnis: Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation.
 
 ## 2YKo9Y53UnI-A0068
 
@@ -859,7 +886,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -903,7 +930,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -947,7 +974,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -991,7 +1018,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1033,7 +1060,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1077,7 +1104,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1121,7 +1148,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1165,7 +1192,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1209,7 +1236,7 @@ Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgege
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
 
 ### Offene Fragen und Unsicherheiten
 
@@ -1223,7 +1250,7 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Der BND dürfe keine Industriespionage zum Nutzen deutscher Unternehmen betreiben.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -1255,23 +1282,33 @@ Zeitgrundlage: Zeitmarken im YouTube-Originalplayertext, erneute chronologische 
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – Gesetzlichen Aufgabenrahmen und Unterscheidung zwischen Wirtschaftsaufklärung und Wettbewerbshilfe lesen.
+Das Bundesverwaltungsgericht zählt Wirtschaftsspionage zugunsten wirtschaftlicher Konkurrenten nicht zum gesetzlichen Aufgabenbereich des BND. § 1 Absatz 2 BNDG bindet die Auslandsaufklärung an außen- und sicherheitspolitische Bedeutung. Wirtschaftlich relevante Sicherheitsaufklärung ist deshalb möglich; die Aussage betrifft die kommerzielle Wettbewerbshilfe, nicht jedes wirtschaftliche Thema.
 
-Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.
+Grundlage der Bewertung: Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.
 
 Uebernahme: Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0077; keine Migration eines Altprüfpunkts.
 
-Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen.
+Bewertungsuebergang: Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Gesetzlichen Aufgabenrahmen und Unterscheidung zwischen Wirtschaftsaufklärung und Wettbewerbshilfe lesen.
 
 ### Zugeordnete Quellen
 
 - [Originaltranskript im YouTube-Player: Lanz + Precht 272](https://www.youtube.com/watch?v=2YKo9Y53UnI) · ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.
-  Quellenzugriff am 2026-11-24. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg.
+  Quellenzugriff am 2026-11-29. Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex. Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg.
+
+- [BVerwG: Urteil 6 A 4.20](https://www.bverwg.de/240221U6A4.20.0) · Bundesverwaltungsgericht, 24.02.2021, insbesondere Randnummer 16.
+  Quellenzugriff am 2026-11-29. Amtlich veröffentlichte Gründe zum gesetzlichen Aufgabenrahmen des BND gelesen. Gerichtliche Einordnung in Randnummer 16.
+
+- [Organisation und Aufgaben des BND, § 1 BNDG](https://www.gesetze-im-internet.de/bndg/__1.html) · Bundesministerium der Justiz / Bundesamt für Justiz, beim Abruf geltender Text; Aufgabenbestimmung mit früherem Gerichtsmaßstab verglichen.
+  Quellenzugriff am 2026-11-29. Absätze 1 und 2 gelesen. Keine vollständige Endnormprüfung der für 2027 vorgesehenen Reform. Gesetzlicher Zweck der Auslandsaufklärung.
 
 ### Offene Fragen und Unsicherheiten
 
-- Gesetzlichen Aufgabenrahmen und Unterscheidung zwischen Wirtschaftsaufklärung und Wettbewerbshilfe lesen.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
-- Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren.
+### Recherchedokumentation
+
+Einordnung: kein offener Fall. Sicherheit der Einordnung: Hoch.
+
+- Durchgang 1 am 2026-11-29 (Codex): Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen. Gepruefte Quellen: S024, S055, S056. Ergebnis: Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

@@ -2,19 +2,19 @@
 
 Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
-**Abdeckung: Teilbestand.** Achter Teilbestand: Erbschaft und Vermögensaufbau eingeordnet; die verbundene Stelle zu Wetterextremen, Schäden und Binnenvertreibungen in drei Aussagen getrennt. Keine durchgehende Erfassung, Gesamtfehlerzahl oder vollständige audiovisuelle Prüfung.
+**Abdeckung: Teilbestand.** Achter Teilbestand mit vertiefter Quellenprüfung zu Einblendungen und Erbschaft. Keine durchgehende Erfassung, Gesamtfehlerzahl oder vollständige audiovisuelle Prüfung.
 
-Stand: 2026-11-26 · Video: 4Y1lZQsyuSQ
+Stand: 2026-11-29 · Video: 4Y1lZQsyuSQ
 
-Kai: Das deutsche Transkript im YouTube-Originalplayer geprüft. Belegte Einzelstellen bis zum Schlussteil, keine gesonderte Bild-/Tonprüfung. Bewertungsstichtag 18.05.2019 (Aufnahmedatum nicht gesichert); spätere Erkenntnisse werden separat behandelt.
+Kai: Deutsches Transkript im YouTube-Originalplayer und einzelne archivierte Videostandbilder geprüft. Kein vollständiger Bild- oder Tonabgleich. Bewertungsstichtag 18.05.2019 (Aufnahmedatum nicht gesichert); spätere Sachentwicklungen sind davon getrennt.
 
 ## Umfang und Bearbeitungsstand
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
 - Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 57
-- Abgeschlossen: 56
-- Offen (noch nicht geprueft): 1
+- Abgeschlossen: 57
+- Offen (noch nicht geprueft): 0
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
 - Erfasste Behauptungsvorkommen: 58
@@ -30,16 +30,16 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 53 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 54 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 22 | 41.5 % |
-| Teilweise belegt | 22 | 41.5 % |
-| Irreführend / Kontext fehlt | 6 | 11.3 % |
-| Widerlegt | 3 | 5.7 % |
+| Belegt | 23 | 42.6 % |
+| Teilweise belegt | 21 | 38.9 % |
+| Irreführend / Kontext fehlt | 7 | 13.0 % |
+| Widerlegt | 3 | 5.6 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 3 | nicht anwendbar |
 

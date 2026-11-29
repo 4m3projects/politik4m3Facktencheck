@@ -1,8 +1,8 @@
 # Kapitel 03: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Achter Teilbestand: Erbschaft und Vermögensaufbau eingeordnet; die verbundene Stelle zu Wetterextremen, Schäden und Binnenvertreibungen in drei Aussagen getrennt. Keine durchgehende Erfassung, Gesamtfehlerzahl oder vollständige audiovisuelle Prüfung.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Achter Teilbestand mit vertiefter Quellenprüfung zu Einblendungen und Erbschaft. Keine durchgehende Erfassung, Gesamtfehlerzahl oder vollständige audiovisuelle Prüfung.
 
-Kai: Das deutsche Transkript im YouTube-Originalplayer geprüft. Belegte Einzelstellen bis zum Schlussteil, keine gesonderte Bild-/Tonprüfung. Bewertungsstichtag 18.05.2019 (Aufnahmedatum nicht gesichert); spätere Erkenntnisse werden separat behandelt.
+Kai: Deutsches Transkript im YouTube-Originalplayer und einzelne archivierte Videostandbilder geprüft. Kein vollständiger Bild- oder Tonabgleich. Bewertungsstichtag 18.05.2019 (Aufnahmedatum nicht gesichert); spätere Sachentwicklungen sind davon getrennt.
 
 ## 4Y1lZQsyuSQ-A0017
 
