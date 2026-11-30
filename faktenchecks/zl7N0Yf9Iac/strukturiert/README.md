@@ -12,12 +12,12 @@ Stand: 2026-11-29 · Video: zl7N0Yf9Iac
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 80
-- Abgeschlossen: 73
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 81
+- Abgeschlossen: 74
 - Offen (noch nicht geprueft): 7
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 80
+- Erfasste Behauptungsvorkommen: 81
 - Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 0
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 0
@@ -30,17 +30,17 @@ Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 71 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 72 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 33 | 46.5 % |
+| Belegt | 33 | 45.8 % |
 | Teilweise belegt | 0 | 0.0 % |
-| Irreführend / Kontext fehlt | 30 | 42.3 % |
-| Widerlegt | 8 | 11.3 % |
-| Nicht ausreichend belegbar | 0 | 0.0 % |
+| Irreführend / Kontext fehlt | 30 | 41.7 % |
+| Widerlegt | 8 | 11.1 % |
+| Nicht ausreichend belegbar | 1 | 1.4 % |
 | Meinung / Prognose | 2 | nicht anwendbar |
 
 Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei Nenner null sind Tatsachenprozente nicht anwendbar. Rundungsdifferenzen sind moeglich. Keine Gesamtnote und keine Hochrechnung auf das Video.
@@ -53,12 +53,12 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 78. Ohne verlaessliche Personenzuordnung: 78.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 79. Ohne verlaessliche Personenzuordnung: 79.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 78; mit unsicherem eigenem Aussagebezug: 78. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 79; mit unsicherem eigenem Aussagebezug: 79. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 65, Aussagebezug 80 Vorkommen.
+- Plausibel: Sprecherzuordnung 66, Aussagebezug 81 Vorkommen.
 - Ungeklärt: Sprecherzuordnung 15, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |

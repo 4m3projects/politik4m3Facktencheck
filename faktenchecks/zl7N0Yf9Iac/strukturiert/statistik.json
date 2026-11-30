@@ -5,11 +5,11 @@
   "videoId": "zl7N0Yf9Iac",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
-  "statementRecords": 80,
-  "uniqueStatements": 80,
+  "statementRecords": 81,
+  "uniqueStatements": 81,
   "referenceOnlyStatements": 0,
   "unresolvedRoleOnlyStatements": 0,
-  "assertionOccurrences": 80,
+  "assertionOccurrences": 81,
   "additionalAssertionOccurrences": 0,
   "sameSpeakerRepeatedAssertionOccurrences": 0,
   "referenceOccurrences": 0,
@@ -18,24 +18,24 @@
     "Offen": 7,
     "In Bearbeitung": 0,
     "Nicht überprüfbar": 0,
-    "Abgeschlossen": 73
+    "Abgeschlossen": 74
   },
   "kindCounts": {
-    "Tatsachenbehauptung": 78,
+    "Tatsachenbehauptung": 79,
     "Meinung": 0,
     "Prognose": 2
   },
-  "completedFacts": 71,
+  "completedFacts": 72,
   "openFacts": 7,
   "inProgressFacts": 0,
   "unverifiableFacts": 0,
-  "percentageDenominator": 71,
+  "percentageDenominator": 72,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
       "completedCount": 33,
-      "completedFactPercent": 46.5
+      "completedFactPercent": 45.8
     },
     {
       "category": "Teilweise belegt",
@@ -45,17 +45,17 @@
     {
       "category": "Irreführend / Kontext fehlt",
       "completedCount": 30,
-      "completedFactPercent": 42.3
+      "completedFactPercent": 41.7
     },
     {
       "category": "Widerlegt",
       "completedCount": 8,
-      "completedFactPercent": 11.3
+      "completedFactPercent": 11.1
     },
     {
       "category": "Nicht ausreichend belegbar",
-      "completedCount": 0,
-      "completedFactPercent": 0.0
+      "completedCount": 1,
+      "completedFactPercent": 1.4
     },
     {
       "category": "Meinung / Prognose",
@@ -193,19 +193,19 @@
         ]
       }
     ],
-    "eligibleFacts": 78,
+    "eligibleFacts": 79,
     "reliablyAssignedFacts": 0,
-    "factsWithoutReliablePerson": 78,
-    "factsWithUncertainAttribution": 78,
-    "factsWithUncertainOwnRole": 78,
+    "factsWithoutReliablePerson": 79,
+    "factsWithUncertainAttribution": 79,
+    "factsWithUncertainOwnRole": 79,
     "occurrenceAttributionCounts": {
       "Bestätigt": 0,
-      "Plausibel": 65,
+      "Plausibel": 66,
       "Ungeklärt": 15
     },
     "occurrenceRoleStatusCounts": {
       "Bestätigt": 0,
-      "Plausibel": 80,
+      "Plausibel": 81,
       "Ungeklärt": 0
     }
   }

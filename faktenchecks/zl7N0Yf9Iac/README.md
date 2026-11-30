@@ -28,9 +28,13 @@
 
 - **Syrische Diaspora:** Der Außenminister beschrieb sie als strategischen Wert und verwies in Berlin auf wirtschaftliche Zusammenarbeit. Daraus folgt kein Beleg für die im Interview unterstellte politische Einflussnahme.
 
+## Rückabgleich mit dem WELT-Nachgespräch
+
+Das [WELT-Nachgespräch](https://www.youtube.com/watch?v=BcNmM1FpkUI) spielt Passagen zur AfD und zu jüdischem Leben, zum Parteiverbot, zur Reform und zum Privatleben ein. Es ergänzt den Kontext, ersetzt aber nicht das Original. Neu getrennt erfasst: der Vorwurf, tatsächlich würden für ein Verbotsverfahren Daten verfälscht (A0081). Er ist nicht ausreichend belegt; A0020 behandelt dagegen die Frage nach rechtlichen Befugnissen. Die bisherigen Einzelurteile bleiben unverändert.
+
 ## Prüfgrenzen und nächste Schritte
 
-Teilbestand: 80 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung. Persönliche Erlebnisse, Wertungen und nicht als eigene Behauptungen vertretene Fragen werden nicht als falsche Tatsachen gezählt.
+Teilbestand: 81 einzeln erfasste Prüfgegenstände aus der rund 100-minütigen Folge. Zeitmarken stammen aus der fast gleich langen offiziellen Audiofassung; einzelne Stellen und Stimmen sind nicht am YouTube-Original bestätigt. Keine vollständige Aussage- oder Darstellungsprüfung. Persönliche Erlebnisse, Wertungen und nicht als eigene Behauptungen vertretene Fragen werden nicht als falsche Tatsachen gezählt.
 
 | Zeitfenster | Geprüfte Schwerpunkte und offene Arbeit |
 | --- | --- |
