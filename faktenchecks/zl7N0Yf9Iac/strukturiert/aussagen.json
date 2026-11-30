@@ -5798,6 +5798,64 @@
         }
       ],
       "relations": []
+    },
+    {
+      "id": "zl7N0Yf9Iac-A0081",
+      "videoId": "zl7N0Yf9Iac",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für ein AfD-Verbotsverfahren würden gezielt falsche Daten eingesetzt oder Daten verfälscht.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Weidel verbindet dies mit der Nachrichtendienstreform, benennt aber keine konkrete gefälschte Datei, Quelle oder nachgewiesene Maßnahme. Der Gesetzesbeschluss erklärt nicht, dass für ein Parteiverbot Beweise erzeugt werden dürfen; er schließt eine Maßnahme zur Diskreditierung durch Falschinformation ausdrücklich aus. Das ist kein Beweis, dass ein illegaler Vorgang generell unmöglich wäre. Für den konkreten Vorwurf fand sich kein überprüfbarer Beleg.",
+      "assessmentBasis": "Kai: Originalpassage in der offiziellen Audio-Transkriptfassung bei 1:00:54–1:01:12, Gegenüberstellung mit dem verabschiedeten Gesetzestext und dem im WELT-Nachgespräch gezeigten Einspieler.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Behauptung einer geplanten oder tatsächlichen Datenfälschung, getrennt von den Rechtsbefugnissen in A0020.",
+        "assessmentChange": "Erstprüfung im Rückabgleich am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S002",
+          "note": "Offizielle Langfassung: Vorwurf in seinem Zusammenhang."
+        },
+        {
+          "sourceId": "S021",
+          "note": "Beschlossene Fassung, insbesondere §§ 59 und 60; belegt keinen tatsächlichen Vorgang."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "zl7N0Yf9Iac-O0081",
+          "startSeconds": 3654,
+          "endSeconds": 3672,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.",
+          "note": "Suchfenster aus dem offiziellen WELT/Podigee-Transkript; derselbe Vorwurf im WELT-Einspieler.",
+          "timeBasis": "Offizielle Podigee-Transkriptzeit, ungefähr bezogen auf das knapp gleich lange YouTube-Original.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Gast",
+        "person": "Alice Weidel",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Antwort des Gasts; im erfassten Ausschnitt keine ausdrückliche Übernahme oder sachliche Widerlegung durch die Moderation erkennbar. Gäste zählen nach der Projektregel.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-28"
+      },
+      "shortReason": "Weidel benennt keinen überprüfbaren Fälschungsvorgang; der Gesetzesbeschluss belegt keinen."
     }
   ]
 }

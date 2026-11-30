@@ -748,4 +748,49 @@ Bewertungsuebergang: [Kai] 29.11.2026: Vertiefte Sichtung und Quellenabgleich.
 
 Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
+## zl7N0Yf9Iac-A0081
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Für ein AfD-Verbotsverfahren würden gezielt falsche Daten eingesetzt oder Daten verfälscht.
+
+Status: **Abgeschlossen** · Bewertung: **Nicht ausreichend belegbar** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [01:00:54–01:01:12](https://www.youtube.com/watch?v=zl7N0Yf9Iac&t=3654s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Gastrolle und Frage-Antwort-Zusammenhang im Herausgebertranskript.
+
+Grundlage des Aussagebezugs: Wortlaut im Kontext des Herausgebertranskripts, eigenständiger Beitrag im Gespräch.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Suchfenster aus dem offiziellen WELT/Podigee-Transkript; derselbe Vorwurf im WELT-Einspieler.
+
+Zeitgrundlage: Offizielle Podigee-Transkriptzeit, ungefähr bezogen auf das knapp gleich lange YouTube-Original.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Weidel verbindet dies mit der Nachrichtendienstreform, benennt aber keine konkrete gefälschte Datei, Quelle oder nachgewiesene Maßnahme. Der Gesetzesbeschluss erklärt nicht, dass für ein Parteiverbot Beweise erzeugt werden dürfen; er schließt eine Maßnahme zur Diskreditierung durch Falschinformation ausdrücklich aus. Das ist kein Beweis, dass ein illegaler Vorgang generell unmöglich wäre. Für den konkreten Vorwurf fand sich kein überprüfbarer Beleg.
+
+Grundlage der Bewertung: Kai: Originalpassage in der offiziellen Audio-Transkriptfassung bei 1:00:54–1:01:12, Gegenüberstellung mit dem verabschiedeten Gesetzestext und dem im WELT-Nachgespräch gezeigten Einspieler.
+
+Uebernahme: Eigenständige Behauptung einer geplanten oder tatsächlichen Datenfälschung, getrennt von den Rechtsbefugnissen in A0020.
+
+Bewertungsuebergang: Erstprüfung im Rückabgleich am 2026-11-29
+
+### Zugeordnete Quellen
+
+- [WELT/Podigee: offizielle Parallelfassung](https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin) · Das Herausgebertranskript ist über den RSS-Feed verknüpft; Audiofassung etwa 1:40:22.
+  Quellenzugriff am 2026-11-28. Herausgebertranskript mit Zeitmarken, Folgenmetadaten und Gesprächszusammenhang geprüft; keine Rohdaten veröffentlicht. Offizielle Langfassung: Vorwurf in seinem Zusammenhang.
+
+- [Bundesrat: Gesetzesbeschluss des Bundestags zur Nachrichtendienstreform](https://dserver.bundestag.de/brd/2026/0694-26.pdf) · BR-Drs. 694/26: Maßgaben, insbesondere zu §§ 59 und 60 BVerfSchG-E; keine Ausfertigung.
+  Quellenzugriff am 2026-11-28. Relevante Quellenstelle gelesen und auf den Gesprächskontext bezogen. Beschlossene Fassung, insbesondere §§ 59 und 60; belegt keinen tatsächlichen Vorgang.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

@@ -687,6 +687,13 @@
         "wahlen",
         "internationale-politik"
       ]
+    },
+    {
+      "claimId": "zl7N0Yf9Iac-A0081",
+      "topics": [
+        "rechtsstaat",
+        "geheimdienste"
+      ]
     }
   ],
   "history": [
@@ -709,6 +716,11 @@
       "date": "2026-11-29",
       "agent": "Kai",
       "change": "Regierungszitate, Polizeibericht, Fachbegriff Remigration, Datenschutzmeldung und französische Wahlumfrage ergänzt."
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "Kai",
+      "change": "A0081 ergänzt: behauptete Datenverfälschung als eigener Prüfpunkt im Rückabgleich mit dem WELT-Nachgespräch."
     }
   ]
 }
