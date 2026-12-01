@@ -1,8 +1,8 @@
 # Kapitel 03: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Das Originalplayer-Transkript wurde über die Laufzeit von 15:53 gesichtet. Der erfasste Teilbestand deckt Unternehmensführung, politische Einflussnahme, Konjunktur, KI- und Robotikstandort sowie den WDR-Faktencheck ab. Einzelne Sachfragen und der eigenständige Bild-/Tonabgleich bleiben offen. Der neu erfasste Prüfpunkt zu geistigem Eigentum bleibt bis zum Abgleich der Originalstelle offen.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Das Originalplayer-Transkript wurde über die Laufzeit von 15:53 gesichtet. Der erfasste Teilbestand deckt Unternehmensführung, politische Einflussnahme, Konjunktur, KI- und Robotikstandort sowie den WDR-Faktencheck ab. Einzelne Sachfragen und der eigenständige Bild-/Tonabgleich bleiben offen. Die Aussage zum geistigen Eigentum ist in den offiziellen WDR-Untertiteln im Kontext der Chipherstellung belegt. Der separate Bild-/Tonabgleich und die sekundengenaue Übertragung auf die YouTube-Fassung stehen aus.
 
-Kai: Nachprüfung am 27.11.2026 anhand des sichtbaren Originalplayer-Transkripts, des namentlich aufgeschlüsselten WDR-Ausschnitts und fallbezogener Primärquellen. Der Quellenabgleich ist keine vollständige Sichtung aller Epstein-Akten. Kein separater Bild-/Tonabgleich des gesamten Clips. Codex ergänzte am 27.11.2026 den Marktwertvergleich und Quellen zu KI-Lizenzierung, Rechenzentrumsstandorten, Chip-Patenten und Stiftungskontakten.
+Kai: Nachprüfung am 27.11.2026 anhand des sichtbaren Originalplayer-Transkripts, des namentlich aufgeschlüsselten WDR-Ausschnitts und fallbezogener Primärquellen. Der Quellenabgleich ist keine vollständige Sichtung aller Epstein-Akten. Kein separater Bild-/Tonabgleich des gesamten Clips. Codex ergänzte am 27.11.2026 den Marktwertvergleich und Quellen zu KI-Lizenzierung, Rechenzentrumsstandorten, Chip-Patenten und Stiftungskontakten. Andy prüfte A0022 am 01.12.2026 anhand der Untertitel der WDR-Mediathekfassung, der europäischen Patentschrift und des EU-Projektblatts.
 
 ## CZEa85NHWog-A0006
 
@@ -539,34 +539,34 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Deutschland verfüge im angesprochenen Teil der Chip-Lieferkette über kein eigenes geistiges Eigentum.
+**Eigene Beschreibung:** Deutschland verfüge in der Chiptechnologie über keinerlei eigenes geistiges Eigentum.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Widerlegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
 - [00:08:05–00:08:20](https://www.youtube.com/watch?v=CZEa85NHWog&t=485s) · nicht bestaetigt; Kandidat: Frank Thelen · Behauptung · Ungefähr
   Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
 
-Grundlage der Sprecherzuordnung: Gesprächsverlauf im Begleittranskript. Kein eigener Tonabgleich.
+Grundlage der Sprecherzuordnung: Die WDR-Untertitel kennzeichnen Thelen zu Beginn seiner Antwort namentlich; der folgende Text ist gleich markiert. Kein eigener Stimmabgleich.
 
-Grundlage des Aussagebezugs: Vorläufig aus Begleittranskript abgeleitet.
+Grundlage des Aussagebezugs: Die Einordnung als eigene Behauptung folgt aus der Antwort auf die Frage nach dem deutschen Technologiestand in den offiziellen WDR-Untertiteln.
 
 Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
 
-Fundstellenhinweis: Keine sekundengenaue Kontrolle.
+Fundstellenhinweis: Offizielle WDR-Fassung: ca. 08:16–08:23 (Untertitel). Der YouTube-Zeitlink bleibt ein Suchfenster: Die Zeitachsen wurden nicht sekundengenau abgeglichen.
 
 Zeitgrundlage: Ungefähres Suchfenster der erfassten Fundstelle zur Chip-Lieferkette.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Im fehleranfälligen Begleittranskript von Thelens veröffentlichtem Sendungsausschnitt gibt es einen Hinweis auf diese Behauptung. Für eine breite Lesart ist das 2025 erteilte EUV-Optikpatent von Carl Zeiss SMT ein konkretes Gegenbeispiel. ASML dokumentiert die industrielle Rolle des Zulieferers. Eine Aussage über den Entwurf führender KI-Beschleuniger würde eigene Belege erfordern.
+In der WDR-Fassung fragt die Moderatorin nach Deutschlands Rolle bei neuen Technologien. Thelen verneint in seiner Antwort eigenes geistiges Eigentum im Zusammenhang mit der Chipherstellung, ohne die Behauptung an dieser Stelle auf Hochleistungsbeschleuniger für Rechenzentren zu begrenzen. Gegen die pauschale Aussage sprechen zwei konkrete Schutzrechte: das EUV-Optikpatent von Carl Zeiss SMT und das europäische Patent EP 4 062 464 B1 zu einem kapazitiven synaptischen Bauelement der Dresdner SEMRON GmbH. CORDIS führt SEMRON als Koordinatorin eines Projekts für einen KI-Inferenzchip für Endgeräte. Ein Patent und ein Entwicklungsprojekt belegen weder Serienfertigung noch Leistungsparität mit führenden Rechenzentrumschips.
 
-Grundlage der Bewertung: Codex, 27.11.2026. Begleittranskript des von Thelen veröffentlichten Ausschnitts. Originalton nicht kontrolliert.
+Grundlage der Bewertung: Andy, 01.12.2026. Offizielle WDR-Untertitel, europäische Patentschrift und EU-Projektblatt. Das Urteil betrifft die pauschale Aussage zum geistigen Eigentum, nicht Marktanteile oder Serienfertigung.
 
 Uebernahme: Eigenständiger Prüfkandidat ohne Altpunkt. A0006 behandelt Fertigung und A0018 den Anlagenbau.
 
-Bewertungsuebergang: Ersterfassung durch Codex am 27.11.2026. Geltungsbereich bleibt offen.
+Bewertungsuebergang: Ersterfassung durch Codex am 27.11.2026 (Offen). Andy prüfte die pauschale Aussage am 01.12.2026: Widerlegt anhand offizieller Untertitel und konkreter Schutzrechte.
 
 ### Zugeordnete Quellen
 
@@ -579,8 +579,17 @@ Bewertungsuebergang: Ersterfassung durch Codex am 27.11.2026. Geltungsbereich bl
 - [ASML · Geschäftsbericht 2025](https://ourbrand.asml.com/m/71076aaad607de4d/original/asml-2025-annual-report-us-gaap.pdf) · Abschnitt zu Abhängigkeiten von Zulieferern gelesen. Unternehmensangabe.
   Quellenzugriff am 2026-11-27. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Industrielle Rolle des Zulieferers.
 
+- [WDR · Offizielle Mediathekfassung mit deutschen Untertiteln](https://www.ardmediathek.de/video/maischberger/deutschland-im-ki-rueckstand-mache-mir-grosse-sorgen-frank-thelen-im-gespraech/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYmQyMjgzY2QtYmU3MS00ZGI2LTg2NzItNTAzYTJhZGI0Mjlm) · Sendung vom 25.11.2026, Kontext ca. 08:04–08:27; Kernaussage ca. 08:16–08:23 in der Mediathekfassung.
+  Quellenzugriff am 2026-12-01. Andy hat die offiziellen deutschen Untertitel der genannten Stelle und ihren Gesprächskontext gelesen. Kein eigener Ton-/Bildabgleich. Gesprächskontext und Bezug auf Deutschland und Chipherstellung, Untertitel der offiziellen WDR-Fassung.
+
+- [Europäisches Patentamt · EP 4 062 464 B1](https://data.epo.org/publication-server/rest/v1.2/publication-dates/2024-03-27/patents/EP4062464NWB1/document.pdf) · Erteilung am 27.03.2024 bekannt gemacht; Patentinhaberin auf dem Deckblatt: SEMRON GmbH, Dresden.
+  Quellenzugriff am 2026-12-01. Andy hat das Deckblatt der amtlichen Patentschrift gelesen. Erteiltes Schutzrecht zu einem kapazitiven synaptischen Bauelement; Inhaberin SEMRON GmbH.
+
+- [Europäische Kommission · CORDIS-Projektblatt Aloe AI](https://cordis.europa.eu/project/id/101218503) · Fördernummer 101218503; Projektbeschreibung und Koordinatorin SEMRON GmbH, Dresden.
+  Quellenzugriff am 2026-12-01. Andy hat den Eintrag zu Projektziel und Koordinatorin gelesen. Belegt Entwicklungsziel für KI-Inferenz auf Endgeräten, nicht Serienproduktion.
+
 ### Offene Fragen und Unsicherheiten
 
-- Im Originalton klären, welcher Teil der Lieferkette gemeint ist und ob Thelen Deutschland oder Europa meint.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 [Uebersicht und Statistik](../README.md) · [Migrationsvergleich](../migration.md)

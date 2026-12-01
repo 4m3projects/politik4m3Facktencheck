@@ -4,7 +4,7 @@
 - Veröffentlichung: 2026-11-26
 - Sendung: [25.11.2026 beim WDR](https://www1.wdr.de/daserste/maischberger/sendungen/maischberger-2626.html); der genaue Aufnahmezeitpunkt ist nicht gesondert belegt.
 - Länge: 15:53
-- Prüfung: Kai und Codex · 2026-11-27 · Teilbestand geprüft
+- Prüfung: Kai, Codex und Andy · 2026-12-01 · Teilbestand geprüft
 
 - Kurzüberblick: Wie weit ist Deutschland bei KI und Chips? Im Gespräch geht es um eigene KI-Modelle, Chipfertigung und einen Vergleich mit dem Wirtschaftswachstum in den USA.
 - Moderation: Sandra Maischberger
@@ -30,10 +30,14 @@
 ## Ergänzende Quellenprüfung vom 27.11.2026
 
 - **[3:34](https://www.youtube.com/watch?v=CZEa85NHWog&t=214s) · Nvidia und DAX:** Der Börsenwertzuwachs entspricht näherungsweise **41,3 %** der vollen Marktkapitalisierung der DAX-Unternehmen im Faktenblatt zum 30. Oktober. Die Größenordnung von rund 42 % ist plausibel. Der genaue tagesgleiche Anteil bleibt offen. [ARD-Marktbericht](https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-102.html) · [STOXX](https://stoxx.com/index/daxnr/factsheet/2026-11/)
-- **[8:05](https://www.youtube.com/watch?v=CZEa85NHWog&t=485s) · Chiptechnologie:** Ein erteiltes EUV-Patent von Carl Zeiss SMT dokumentiert geistiges Eigentum in der Lieferkette. Beim neu erfassten Prüfpunkt bleibt der genaue Bezug von Thelens Aussage offen. [Patent](https://patents.google.com/patent/US12468228B2/en) · [ASML-Geschäftsbericht](https://ourbrand.asml.com/m/71076aaad607de4d/original/asml-2025-annual-report-us-gaap.pdf)
+
 - **[8:22](https://www.youtube.com/watch?v=CZEa85NHWog&t=502s) · Rechenzentren:** Neben Strompreisen spielen Netzanschlüsse, Genehmigungen und Flächen eine Rolle. Wie stark Strompreise den deutschen Rückstand erklären, bleibt offen. [Digitalministerium](https://bmds.bund.de/themen/digitale-wirtschaft/recheninfrastruktur/konsultationsprozess) · [IEA](https://www.iea.org/reports/energy-and-ai/executive-summary)
 - **[12:20](https://www.youtube.com/watch?v=CZEa85NHWog&t=740s) · KI-Umsätze:** Zwei Hochschulen dokumentieren bezahlte DeepL-Lizenzen. Die Reichweite von Thelens Aussage im Gespräch über eine mögliche KI-Steuer bleibt offen. [Ruhr-Universität Bochum](https://www.it-services.ruhr-uni-bochum.de/news/news00655.html.de) · [TU Darmstadt](https://www.hrz.tu-darmstadt.de/hrz_aktuelles/news_details_176896.en.jsp)
 - **[13:54](https://www.youtube.com/watch?v=CZEa85NHWog&t=834s) · Kontakte zu Epstein:** Die von der Gates Foundation beauftragte Untersuchung dokumentiert rund 30 Treffen mit insgesamt zehn Stiftungsangehörigen, darunter Gates. Der WDR fand für den konkreten Inselvorwurf keine belastbaren Belege. [WilmerHale](https://docs.gatesfoundation.org/documents/review-gates-foundation.pdf) · [WDR](https://www1.wdr.de/daserste/maischberger/faktenchecks/maischberger-2630.html)
+
+## Nachprüfung vom 01.12.2026: Geistiges Eigentum in der Chiptechnologie
+
+- **A0022 · [WDR-Mediathek, ca. 8:16–8:23](https://www.ardmediathek.de/video/maischberger/deutschland-im-ki-rueckstand-mache-mir-grosse-sorgen-frank-thelen-im-gespraech/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYmQyMjgzY2QtYmU3MS00ZGI2LTg2NzItNTAzYTJhZGI0Mjlm):** Thelen spricht laut offiziellen Untertiteln Deutschland im Zusammenhang mit der Chipherstellung eigenes geistiges Eigentum ab. Das ist so pauschal widerlegt: Neben dem [EUV-Optikpatent von Carl Zeiss SMT](https://patents.google.com/patent/US12468228B2/en) gibt es ein [europäisches Patent der Dresdner SEMRON GmbH](https://data.epo.org/publication-server/rest/v1.2/publication-dates/2024-03-27/patents/EP4062464NWB1/document.pdf) für ein kapazitives synaptisches Bauelement. Die [EU-Projektdatenbank](https://cordis.europa.eu/project/id/101218503) dokumentiert SEMRONs Entwicklungsprojekt für einen KI-Inferenzchip für Endgeräte. Das ist kein Nachweis für Serienfertigung oder für Konkurrenz zu führenden Rechenzentrumschips. Die Fundstelle wurde anhand der Untertitel geprüft, nicht separat anhand des Bilds oder Tons.
 
 ## Ergänzung: Telekom-KI-Fabrik in München
 
