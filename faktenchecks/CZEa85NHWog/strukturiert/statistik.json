@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "scope": "Teilbestand",
-  "coverageNote": "Das Originalplayer-Transkript wurde über die Laufzeit von 15:53 gesichtet. Der erfasste Teilbestand deckt Unternehmensführung, politische Einflussnahme, Konjunktur, KI- und Robotikstandort sowie den WDR-Faktencheck ab. Einzelne Sachfragen und der eigenständige Bild-/Tonabgleich bleiben offen. Der neu erfasste Prüfpunkt zu geistigem Eigentum bleibt bis zum Abgleich der Originalstelle offen.",
+  "coverageNote": "Das Originalplayer-Transkript wurde über die Laufzeit von 15:53 gesichtet. Der erfasste Teilbestand deckt Unternehmensführung, politische Einflussnahme, Konjunktur, KI- und Robotikstandort sowie den WDR-Faktencheck ab. Einzelne Sachfragen und der eigenständige Bild-/Tonabgleich bleiben offen. Die Aussage zum geistigen Eigentum ist in den offiziellen WDR-Untertiteln im Kontext der Chipherstellung belegt. Der separate Bild-/Tonabgleich und die sekundengenaue Übertragung auf die YouTube-Fassung stehen aus.",
   "videoId": "CZEa85NHWog",
   "selectedLegacyPoints": 0,
   "totalLegacyPoints": 0,
@@ -15,47 +15,47 @@
   "referenceOccurrences": 0,
   "unresolvedRoleOccurrences": 0,
   "statusCounts": {
-    "Offen": 3,
+    "Offen": 2,
     "In Bearbeitung": 0,
     "Nicht überprüfbar": 0,
-    "Abgeschlossen": 19
+    "Abgeschlossen": 20
   },
   "kindCounts": {
     "Tatsachenbehauptung": 21,
     "Meinung": 0,
     "Prognose": 1
   },
-  "completedFacts": 18,
-  "openFacts": 3,
+  "completedFacts": 19,
+  "openFacts": 2,
   "inProgressFacts": 0,
   "unverifiableFacts": 0,
-  "percentageDenominator": 18,
+  "percentageDenominator": 19,
   "percentageDenominatorDefinition": "Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.",
   "categories": [
     {
       "category": "Belegt",
       "completedCount": 7,
-      "completedFactPercent": 38.9
+      "completedFactPercent": 36.8
     },
     {
       "category": "Teilweise belegt",
       "completedCount": 1,
-      "completedFactPercent": 5.6
+      "completedFactPercent": 5.3
     },
     {
       "category": "Irreführend / Kontext fehlt",
       "completedCount": 4,
-      "completedFactPercent": 22.2
+      "completedFactPercent": 21.1
     },
     {
       "category": "Widerlegt",
-      "completedCount": 5,
-      "completedFactPercent": 27.8
+      "completedCount": 6,
+      "completedFactPercent": 31.6
     },
     {
       "category": "Nicht ausreichend belegbar",
       "completedCount": 1,
-      "completedFactPercent": 5.6
+      "completedFactPercent": 5.3
     },
     {
       "category": "Meinung / Prognose",

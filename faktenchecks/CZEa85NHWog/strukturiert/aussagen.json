@@ -5,13 +5,13 @@
     "videoId": "CZEa85NHWog",
     "videoUrl": "https://www.youtube.com/watch?v=CZEa85NHWog",
     "durationSeconds": 953,
-    "asOf": "2026-11-27",
+    "asOf": "2026-12-01",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "Kai: Nachprüfung am 27.11.2026 anhand des sichtbaren Originalplayer-Transkripts, des namentlich aufgeschlüsselten WDR-Ausschnitts und fallbezogener Primärquellen. Der Quellenabgleich ist keine vollständige Sichtung aller Epstein-Akten. Kein separater Bild-/Tonabgleich des gesamten Clips. Codex ergänzte am 27.11.2026 den Marktwertvergleich und Quellen zu KI-Lizenzierung, Rechenzentrumsstandorten, Chip-Patenten und Stiftungskontakten.",
-    "coverageNote": "Das Originalplayer-Transkript wurde über die Laufzeit von 15:53 gesichtet. Der erfasste Teilbestand deckt Unternehmensführung, politische Einflussnahme, Konjunktur, KI- und Robotikstandort sowie den WDR-Faktencheck ab. Einzelne Sachfragen und der eigenständige Bild-/Tonabgleich bleiben offen. Der neu erfasste Prüfpunkt zu geistigem Eigentum bleibt bis zum Abgleich der Originalstelle offen."
+    "researchNote": "Kai: Nachprüfung am 27.11.2026 anhand des sichtbaren Originalplayer-Transkripts, des namentlich aufgeschlüsselten WDR-Ausschnitts und fallbezogener Primärquellen. Der Quellenabgleich ist keine vollständige Sichtung aller Epstein-Akten. Kein separater Bild-/Tonabgleich des gesamten Clips. Codex ergänzte am 27.11.2026 den Marktwertvergleich und Quellen zu KI-Lizenzierung, Rechenzentrumsstandorten, Chip-Patenten und Stiftungskontakten. Andy prüfte A0022 am 01.12.2026 anhand der Untertitel der WDR-Mediathekfassung, der europäischen Patentschrift und des EU-Projektblatts.",
+    "coverageNote": "Das Originalplayer-Transkript wurde über die Laufzeit von 15:53 gesichtet. Der erfasste Teilbestand deckt Unternehmensführung, politische Einflussnahme, Konjunktur, KI- und Robotikstandort sowie den WDR-Faktencheck ab. Einzelne Sachfragen und der eigenständige Bild-/Tonabgleich bleiben offen. Die Aussage zum geistigen Eigentum ist in den offiziellen WDR-Untertiteln im Kontext der Chipherstellung belegt. Der separate Bild-/Tonabgleich und die sekundengenaue Übertragung auf die YouTube-Fassung stehen aus."
   },
   "speakers": [
     {
@@ -355,6 +355,30 @@
       "details": "07.07.2026. Umsatzprognose für den deutschen Markt ohne Herkunftsaufschlüsselung gelesen.",
       "accessedOn": "2026-11-27",
       "accessBasis": "Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen."
+    },
+    {
+      "id": "S042",
+      "title": "WDR · Offizielle Mediathekfassung mit deutschen Untertiteln",
+      "url": "https://www.ardmediathek.de/video/maischberger/deutschland-im-ki-rueckstand-mache-mir-grosse-sorgen-frank-thelen-im-gespraech/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYmQyMjgzY2QtYmU3MS00ZGI2LTg2NzItNTAzYTJhZGI0Mjlm",
+      "details": "Sendung vom 25.11.2026, Kontext ca. 08:04–08:27; Kernaussage ca. 08:16–08:23 in der Mediathekfassung.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Andy hat die offiziellen deutschen Untertitel der genannten Stelle und ihren Gesprächskontext gelesen. Kein eigener Ton-/Bildabgleich."
+    },
+    {
+      "id": "S043",
+      "title": "Europäisches Patentamt · EP 4 062 464 B1",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/2024-03-27/patents/EP4062464NWB1/document.pdf",
+      "details": "Erteilung am 27.03.2024 bekannt gemacht; Patentinhaberin auf dem Deckblatt: SEMRON GmbH, Dresden.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Andy hat das Deckblatt der amtlichen Patentschrift gelesen."
+    },
+    {
+      "id": "S044",
+      "title": "Europäische Kommission · CORDIS-Projektblatt Aloe AI",
+      "url": "https://cordis.europa.eu/project/id/101218503",
+      "details": "Fördernummer 101218503; Projektbeschreibung und Koordinatorin SEMRON GmbH, Dresden.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Andy hat den Eintrag zu Projektziel und Koordinatorin gelesen."
     }
   ],
   "legacyPoints": [],
@@ -1719,15 +1743,15 @@
       "chapter": 3,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Deutschland verfüge im angesprochenen Teil der Chip-Lieferkette über kein eigenes geistiges Eigentum.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Im fehleranfälligen Begleittranskript von Thelens veröffentlichtem Sendungsausschnitt gibt es einen Hinweis auf diese Behauptung. Für eine breite Lesart ist das 2025 erteilte EUV-Optikpatent von Carl Zeiss SMT ein konkretes Gegenbeispiel. ASML dokumentiert die industrielle Rolle des Zulieferers. Eine Aussage über den Entwurf führender KI-Beschleuniger würde eigene Belege erfordern.",
-      "assessmentBasis": "Codex, 27.11.2026. Begleittranskript des von Thelen veröffentlichten Ausschnitts. Originalton nicht kontrolliert.",
+      "description": "Deutschland verfüge in der Chiptechnologie über keinerlei eigenes geistiges Eigentum.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "In der WDR-Fassung fragt die Moderatorin nach Deutschlands Rolle bei neuen Technologien. Thelen verneint in seiner Antwort eigenes geistiges Eigentum im Zusammenhang mit der Chipherstellung, ohne die Behauptung an dieser Stelle auf Hochleistungsbeschleuniger für Rechenzentren zu begrenzen. Gegen die pauschale Aussage sprechen zwei konkrete Schutzrechte: das EUV-Optikpatent von Carl Zeiss SMT und das europäische Patent EP 4 062 464 B1 zu einem kapazitiven synaptischen Bauelement der Dresdner SEMRON GmbH. CORDIS führt SEMRON als Koordinatorin eines Projekts für einen KI-Inferenzchip für Endgeräte. Ein Patent und ein Entwicklungsprojekt belegen weder Serienfertigung noch Leistungsparität mit führenden Rechenzentrumschips.",
+      "assessmentBasis": "Andy, 01.12.2026. Offizielle WDR-Untertitel, europäische Patentschrift und EU-Projektblatt. Das Urteil betrifft die pauschale Aussage zum geistigen Eigentum, nicht Marktanteile oder Serienfertigung.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Eigenständiger Prüfkandidat ohne Altpunkt. A0006 behandelt Fertigung und A0018 den Anlagenbau.",
-        "assessmentChange": "Ersterfassung durch Codex am 27.11.2026. Geltungsbereich bleibt offen."
+        "assessmentChange": "Ersterfassung durch Codex am 27.11.2026 (Offen). Andy prüfte die pauschale Aussage am 01.12.2026: Widerlegt anhand offizieller Untertitel und konkreter Schutzrechte."
       },
       "sourceRefs": [
         {
@@ -1741,11 +1765,21 @@
         {
           "sourceId": "S039",
           "note": "Industrielle Rolle des Zulieferers."
+        },
+        {
+          "sourceId": "S042",
+          "note": "Gesprächskontext und Bezug auf Deutschland und Chipherstellung, Untertitel der offiziellen WDR-Fassung."
+        },
+        {
+          "sourceId": "S043",
+          "note": "Erteiltes Schutzrecht zu einem kapazitiven synaptischen Bauelement; Inhaberin SEMRON GmbH."
+        },
+        {
+          "sourceId": "S044",
+          "note": "Belegt Entwicklungsziel für KI-Inferenz auf Endgeräten, nicht Serienproduktion."
         }
       ],
-      "openQuestions": [
-        "Im Originalton klären, welcher Teil der Lieferkette gemeint ist und ob Thelen Deutschland oder Europa meint."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "CZEa85NHWog-O0022",
@@ -1755,12 +1789,12 @@
           "speakerId": null,
           "candidateSpeakerId": "SP01",
           "attributionStatus": "Plausibel",
-          "attributionBasis": "Gesprächsverlauf im Begleittranskript. Kein eigener Tonabgleich.",
+          "attributionBasis": "Die WDR-Untertitel kennzeichnen Thelen zu Beginn seiner Antwort namentlich; der folgende Text ist gleich markiert. Kein eigener Stimmabgleich.",
           "legacySpeaker": null,
           "role": "Behauptung",
           "roleStatus": "Plausibel",
-          "roleBasis": "Vorläufig aus Begleittranskript abgeleitet.",
-          "note": "Keine sekundengenaue Kontrolle.",
+          "roleBasis": "Die Einordnung als eigene Behauptung folgt aus der Antwort auf die Frage nach dem deutschen Technologiestand in den offiziellen WDR-Untertiteln.",
+          "note": "Offizielle WDR-Fassung: ca. 08:16–08:23 (Untertitel). Der YouTube-Zeitlink bleibt ein Suchfenster: Die Zeitachsen wurden nicht sekundengenau abgeglichen.",
           "timeBasis": "Ungefähres Suchfenster der erfassten Fundstelle zur Chip-Lieferkette.",
           "timeHistory": []
         }
@@ -1771,10 +1805,11 @@
         "statementBy": "Gast",
         "presentation": "Gespräch",
         "creatorStance": "Nur wiedergegeben",
-        "basis": "Vorläufige Zuordnung aus dem Begleittranskript. Abgleich am Original offen.",
-        "assessedBy": "Codex",
-        "assessedOn": "2026-11-27"
-      }
+        "basis": "Die offiziellen WDR-Untertitel markieren Thelen zu Beginn der Antwort namentlich. Kein separater Stimmabgleich.",
+        "assessedBy": "Andy",
+        "assessedOn": "2026-12-01"
+      },
+      "shortReason": "Carl Zeiss SMT und die Dresdner SEMRON GmbH haben erteilte Patente für Chiptechnologien, von EUV-Optik bis zu einem kapazitiven Rechenbauelement."
     }
   ]
 }
