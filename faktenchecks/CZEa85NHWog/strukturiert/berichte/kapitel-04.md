@@ -2,7 +2,7 @@
 
 Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Das Originalplayer-Transkript wurde über die Laufzeit von 15:53 gesichtet. Der erfasste Teilbestand deckt Unternehmensführung, politische Einflussnahme, Konjunktur, KI- und Robotikstandort sowie den WDR-Faktencheck ab. Einzelne Sachfragen und der eigenständige Bild-/Tonabgleich bleiben offen. Die Aussage zum geistigen Eigentum ist in den offiziellen WDR-Untertiteln im Kontext der Chipherstellung belegt. Der separate Bild-/Tonabgleich und die sekundengenaue Übertragung auf die YouTube-Fassung stehen aus.
 
-Kai: Nachprüfung am 27.11.2026 anhand des sichtbaren Originalplayer-Transkripts, des namentlich aufgeschlüsselten WDR-Ausschnitts und fallbezogener Primärquellen. Der Quellenabgleich ist keine vollständige Sichtung aller Epstein-Akten. Kein separater Bild-/Tonabgleich des gesamten Clips. Codex ergänzte am 27.11.2026 den Marktwertvergleich und Quellen zu KI-Lizenzierung, Rechenzentrumsstandorten, Chip-Patenten und Stiftungskontakten. Andy prüfte A0022 am 01.12.2026 anhand der Untertitel der WDR-Mediathekfassung, der europäischen Patentschrift und des EU-Projektblatts.
+Kai: Nachprüfung am 27.11.2026 anhand des sichtbaren Originalplayer-Transkripts, des namentlich aufgeschlüsselten WDR-Ausschnitts und fallbezogener Primärquellen. Der Quellenabgleich ist keine vollständige Sichtung aller Epstein-Akten. Kein separater Bild-/Tonabgleich des gesamten Clips. Codex ergänzte am 27.11.2026 den Marktwertvergleich und Quellen zu KI-Lizenzierung, Rechenzentrumsstandorten, Chip-Patenten und Stiftungskontakten. Andy prüfte A0022 am 01.12.2026 anhand der Untertitel der WDR-Mediathekfassung, der europäischen Patentschrift und des EU-Projektblatts. Andy prüfte zusätzlich A0013 anhand der offiziellen WDR-Untertitel sowie der Hochschulmeldungen und des Anbieterimpressums.
 
 ## CZEa85NHWog-A0013
 
@@ -10,32 +10,32 @@ Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
 **Eigene Beschreibung:** Deutschland erziele im KI-Bereich überhaupt keine Umsätze.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Widerlegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
 - [00:12:20–00:12:31](https://www.youtube.com/watch?v=CZEa85NHWog&t=740s) · nicht bestaetigt; Kandidat: Frank Thelen · Behauptung · Ungefähr
   Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
 
-Grundlage der Sprecherzuordnung: Gesprächsrollen aus Fragen und Antworten abgeleitet; Originalton nicht separat abgeglichen.
+Grundlage der Sprecherzuordnung: Die WDR-Untertitel kennzeichnen Thelen zu Beginn seiner Antwort namentlich; der folgende Text ist gleich markiert. Kein eigener Stimmabgleich.
 
 Grundlage des Aussagebezugs: Im Transkript als eigene inhaltliche Aussage der jeweiligen sprechenden Person erkennbar.
 
 Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
 
-Fundstellenhinweis: Zeitnahes Suchfenster, keine sekundengenaue Kontrolle.
+Fundstellenhinweis: WDR-Mediathek: ca. 12:31–12:37 anhand offizieller Untertitel. Der bisherige YouTube-Zeitlink bleibt ein Suchfenster; die Zeitachsen wurden nicht sekundengenau abgeglichen.
 
 Zeitgrundlage: Sichtbares Transkript im YouTube-Originalplayer.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die Ruhr-Universität Bochum dokumentiert einen vergünstigten DeepL-Vertrag und ausgelieferte Lizenzbestellungen im Oktober 2026. Die TU Darmstadt meldete 2025 ein abgeschlossenes DeepL-Jahresabonnement mit Mengenrabatt. DeepL SE sitzt in Köln. Das belegt bezahlte KI-Software eines deutschen Anbieters. Bitkom prognostizierte 2026 rund 3,1 Milliarden Euro Plattformumsatz sowie 28,7 Milliarden Euro KI-Ausgaben einschließlich Hardware und Dienstleistungen im deutschen Markt. Diese Prognosen schlüsseln die Anbieterherkunft nicht auf. Wildbergers Interview belegt einen Vorschlag zur Besteuerung von KI-Umsätzen. An der Sendungsstelle bleibt zu klären, ob Thelen jede Form von KI-Umsatz ausschloss oder geringe Umsätze beziehungsweise einen engeren Markt meinte.
+In der WDR-Mediathek antwortet Thelen auf eine Frage zum Steuervorschlag. Er spricht deutschen Anbietern laut Untertiteln pauschal KI-Umsätze ab und ordnet diese den USA und China zu. Eine Einschränkung auf Basismodelle oder KI-Plattformen steht an dieser Stelle nicht in den Untertiteln. Die Ruhr-Universität Bochum dokumentiert im Oktober 2026 einen vergünstigten DeepL-Vertrag und ausgelieferte Lizenzbestellungen. Die TU Darmstadt nennt ein 2025 abgeschlossenes Jahresabonnement von DeepL Pro Advanced und DeepL Write Pro mit Mengenrabatt. DeepL SE hat ihren Sitz in Köln. Damit ist das entgeltliche Angebot eines deutschen KI-Anbieters an deutsche Hochschulen dokumentiert. Die Quellen beziffern weder den Anbieterumsatz noch deutsche Marktanteile. Bitkoms Prognosen für den deutschen Markt trennen nicht nach Anbieterherkunft. Das Urteil betrifft die Null-Umsatz-Behauptung, nicht die Sinnhaftigkeit oder mögliche Bemessungsgrundlage einer KI-Steuer.
 
-Grundlage der Bewertung: Kai; Gesprächsverlauf und Fundstelle nach sichtbarem YouTube-Transkript; kein separater Bild- oder Tonabgleich. Maßstab: Wissensstand zur Sendung am 25.11.2026. Quellen-Nachprüfung durch Codex am 27.11.2026 ohne erneuten vollständigen Bild- und Tonabgleich.
+Grundlage der Bewertung: Andy, 01.12.2026. Offizielle WDR-Untertitel, Hochschulangaben zu entgeltlichen Lizenzen und Anbieterimpressum. Keine separate Ton- oder Sichtprüfung; Maßstab ist der Wissensstand zur Sendung am 25.11.2026.
 
 Uebernahme: Eigenständiger Prüfgegenstand ohne Altpunkt.
 
-Bewertungsuebergang: Nachprüfung durch Kai am 2026-11-27; Änderungen und Grenzen siehe Übersichtsbericht. Codex, 27.11.2026: Entgeltliche Lizenzierung belegt. Genaue Reichweite der Aussage im Clip offen.
+Bewertungsuebergang: Nachprüfung durch Kai am 2026-11-27; Änderungen und Grenzen siehe Übersichtsbericht. Codex, 27.11.2026: Entgeltliche Lizenzierung belegt. Genaue Reichweite der Aussage im Clip offen. Andy ordnete die pauschale Aussage nach Abgleich der WDR-Untertitel und der erneuten Quellenprüfung am 01.12.2026 als widerlegt ein.
 
 ### Zugeordnete Quellen
 
@@ -46,13 +46,13 @@ Bewertungsuebergang: Nachprüfung durch Kai am 2026-11-27; Änderungen und Grenz
   Quellenzugriff am 2026-11-27. Unternehmenspräsentation gelesen; keine isolierten KI-Umsätze pro Land. Sachbeleg oder ausdrücklich abgegrenzter Kontext.
 
 - [Ruhr-Universität Bochum · DeepL-Lizenzen](https://www.it-services.ruhr-uni-bochum.de/news/news00655.html.de) · 05.10.2026. Käuferangaben zu Vertrag und ausgelieferten Bestellungen gelesen.
-  Quellenzugriff am 2026-11-27. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Vertrag und Auslieferung aus Käufersicht.
+  Quellenzugriff am 2026-12-01. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Andy hat den relevanten Inhalt am 01.12.2026 erneut geprüft. Vertrag und Auslieferung aus Käufersicht.
 
 - [TU Darmstadt · DeepL-Lizenzvertrag](https://www.hrz.tu-darmstadt.de/hrz_aktuelles/news_details_176896.en.jsp) · 28.01.2025. Käuferangaben zum Jahresabonnement und Mengenrabatt gelesen.
-  Quellenzugriff am 2026-11-27. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Abgeschlossenes Abo aus Käufersicht.
+  Quellenzugriff am 2026-12-01. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Andy hat den relevanten Inhalt am 01.12.2026 erneut geprüft. Abgeschlossenes Abo aus Käufersicht.
 
 - [DeepL · Impressum](https://www.deepl.com/de/publisher) · Anbieteridentität und Sitz DeepL SE in Köln geprüft.
-  Quellenzugriff am 2026-11-27. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Sitz des KI-Anbieters.
+  Quellenzugriff am 2026-12-01. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Andy hat den relevanten Inhalt am 01.12.2026 erneut geprüft. Sitz des KI-Anbieters.
 
 - [Bitkom · Ausgaben für KI im deutschen Markt](https://www.bitkom.org/Presse/Presseinformation/Deutscher-KI-Markt-waechst-um-48-Prozent) · 22.09.2026. Ausgabenprognose auf Basis von IDC-Daten gelesen.
   Quellenzugriff am 2026-11-27. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Breite Ausgabenprognose für den deutschen Markt.
@@ -63,9 +63,12 @@ Bewertungsuebergang: Nachprüfung durch Kai am 2026-11-27; Änderungen und Grenz
 - [Bitkom · Markt für KI-Plattformen](https://www.bitkom.org/Presse/Presseinformation/Digitalbranche-weiterhin-stabil) · 07.07.2026. Umsatzprognose für den deutschen Markt ohne Herkunftsaufschlüsselung gelesen.
   Quellenzugriff am 2026-11-27. Codex hat die oben bezeichnete Quelle für diese Nachprüfung gelesen. Prognose zum Plattformumsatz im deutschen Markt.
 
+- [WDR · Offizielle Mediathekfassung mit deutschen Untertiteln](https://www.ardmediathek.de/video/maischberger/deutschland-im-ki-rueckstand-mache-mir-grosse-sorgen-frank-thelen-im-gespraech/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYmQyMjgzY2QtYmU3MS00ZGI2LTg2NzItNTAzYTJhZGI0Mjlm) · Sendung vom 25.11.2026, Kontext ca. 08:04–08:27; Kernaussage ca. 08:16–08:23 in der Mediathekfassung. Zweite Fundstelle zu KI-Umsätzen ca. 12:31–12:37 (Kontext ca. 12:15–12:43).
+  Quellenzugriff am 2026-12-01. Andy hat die offiziellen deutschen Untertitel der genannten Stelle und ihren Gesprächskontext gelesen. Kein eigener Ton-/Bildabgleich. Die offiziellen Untertitel zeigen die pauschale Aussage im Kontext des Steuervorschlags, ca. 12:31–12:37 der WDR-Fassung.
+
 ### Offene Fragen und Unsicherheiten
 
-- In der Originalstelle prüfen, welche Anbieter, welche Umsatzart und welche Größenordnung Thelen im Gespräch über eine mögliche KI-Steuer meint.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ## CZEa85NHWog-A0014
 
