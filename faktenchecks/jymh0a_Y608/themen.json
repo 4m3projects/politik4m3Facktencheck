@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "videoId": "jymh0a_Y608",
+  "basis": "Inhaltliche Zuordnung anhand der Satire- und Rundfunkdebatte im Originaltranskript.",
+  "topics": [
+    {
+      "topic": "rundfunk",
+      "relevance": "Schwerpunkt",
+      "basis": "Programmplanung, Satire und Umgang mit Gästen im öffentlich-rechtlichen Rundfunk.",
+      "segments": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 245,
+          "note": "Ankündigung und politische Einordnung"
+        },
+        {
+          "startSeconds": 245,
+          "endSeconds": 605,
+          "note": "Vorbilder und öffentliches Konzeptpapier"
+        },
+        {
+          "startSeconds": 605,
+          "endSeconds": 1062,
+          "note": "Milieus, Debatten und falsche Ausgewogenheit"
+        },
+        {
+          "startSeconds": 1062,
+          "endSeconds": 1320,
+          "note": "Öffentlicher Druck und Verhältnis zu Böhmermann"
+        },
+        {
+          "startSeconds": 1320,
+          "endSeconds": 1819,
+          "note": "Auftaktfolge und Pressekritik"
+        },
+        {
+          "startSeconds": 1819,
+          "endSeconds": 2290,
+          "note": "Poschardt, Zitatstreit und Studiopublikum"
+        },
+        {
+          "startSeconds": 2290,
+          "endSeconds": 2659,
+          "note": "Vergleich der Interviews und Zukunft des Formats"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "jymh0a_Y608-A0001",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0002",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0003",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0004",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0005",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0006",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0007",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0008",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0009",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0010",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0011",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0012",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0013",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0014",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0015",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0016",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0017",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0018",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0019",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0020",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0021",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0022",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0023",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0024",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0025",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0026",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0027",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0028",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0029",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0030",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "jymh0a_Y608-A0031",
+      "topics": [
+        "rundfunk"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-02",
+      "agent": "Kai",
+      "change": "Erstzuordnung aus dem sichtbaren Originaltranskript."
+    }
+  ]
+}
