@@ -1,0 +1,1721 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "NDQikqlQr84",
+    "videoUrl": "https://www.youtube.com/watch?v=NDQikqlQr84",
+    "durationSeconds": 725,
+    "asOf": "2026-12-02",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "Kai: Erster Quellenabgleich anhand des Originalplayer-Transkripts und publizierter Primärquellen. Sicherheitsbefunde werden ohne operative Details eingeordnet.",
+    "coverageNote": "Alle sieben Abschnitte der 12:05 langen YouTube-Fassung wurden anhand des sichtbaren deutschen Player-Transkripts gesichtet (sichtbare Textmarken 00:01–11:52). Die Prüfpunkte sind keine Vollständigkeitsbehauptung: Eigenständiger Bild-/Tonabgleich, einzelne Sprecherwechsel und zwei empirische Behauptungen stehen aus."
+  },
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": null,
+      "videoRole": "Redaktioneller Kommentar",
+      "identityBasis": "Erzählpassagen im Originalplayer-Transkript; die Credit-Angabe zum Autor identifiziert nicht automatisch die Sprecherstimme."
+    },
+    {
+      "id": "SP02",
+      "name": "Thilo Hagendorff",
+      "videoRole": "Interviewter KI-Sicherheitsforscher",
+      "identityBasis": "Selbstvorstellung im Transkript, Name mit Beschreibung und Studienautoren abgeglichen; spätere Zuordnung teilweise nur aus dem Zusammenhang."
+    },
+    {
+      "id": "SP03",
+      "name": "Lea Schönherr",
+      "videoRole": "Interviewte Sicherheitsforscherin",
+      "identityBasis": "Beschreibung nennt Lea Schönherr in dieser Rolle; Zuordnung einzelner Passagen aus dem Zusammenhang, ohne Stimmabgleich."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "Original · 3sat NANO",
+      "url": "https://www.youtube.com/watch?v=NDQikqlQr84",
+      "details": "YouTube-Upload vom 01.12.2026, 12:05; Beschreibung, Kapitel und deutschsprachiges Player-Transkript.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Sichtbare Metadaten und Untertitel gelesen; keine gesonderte Prüfung von Ton oder Bild."
+    },
+    {
+      "id": "S002",
+      "title": "Knecht et al. · Shutdown Sabotage Propensities in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2609.28274",
+      "details": "Preprint, 2026; siehe Versuchsaufbau, Abbildungen 2 und 4 und Grenzen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Abstract und relevante Abschnitte der arXiv-HTML-Fassung gelesen."
+    },
+    {
+      "id": "S003",
+      "title": "OpenAI · The Hugging Face incident and the road ahead",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "details": "26.08.2026; Abfolge, Reichweite und Reaktion.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Veröffentlichte Chronologie und Zusammenfassung gelesen; Beteiligtenbericht."
+    },
+    {
+      "id": "S004",
+      "title": "Hugging Face · Security incident disclosure",
+      "url": "https://huggingface.co/blog/security-incident-july-2026",
+      "details": "16.07.2026; Erstmeldung und Einordnung der Entdeckung.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Offizielle Mitteilung der betroffenen Plattform gelesen."
+    },
+    {
+      "id": "S005",
+      "title": "METR und Redwood Research · Unabhängige Untersuchung",
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "details": "26.08.2026; Auswertung eigener Sichtung interner Daten mit begrenztem Zeitraum.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Einleitung und Befundrahmen gelesen; die Untersuchung endete zeitlich vor dem OpenAI-Alarm am 19. Juli."
+    },
+    {
+      "id": "S006",
+      "title": "Anthropic · Self-replicating AI",
+      "url": "https://www.anthropic.com/research/self-replicating-ai",
+      "details": "12.10.2026; eigenes Laborprojekt mit vereinfachten Bedingungen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Zusammenfassung und Abschnitte zu Versuchsgrenzen und Übertragbarkeit gelesen."
+    },
+    {
+      "id": "S007",
+      "title": "Butlin et al. · Consciousness in Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2308.08708",
+      "details": "Forschungsbericht 2023; theorieabhängige Indikatoren.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Abstract und Reichweite der Analyse gelesen."
+    },
+    {
+      "id": "S008",
+      "title": "Chandaria et al. · From cacophony to hierarchy",
+      "url": "https://arxiv.org/abs/2609.35618",
+      "details": "Preprint September 2026; kein einheitlicher Maßstab für Bewusstsein.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Abstract und Einleitung gelesen."
+    },
+    {
+      "id": "S009",
+      "title": "OpenAI · How we detect frontier model misalignment",
+      "url": "https://openai.com/safety-alignment/how-we-detect-frontier-model-misalignment/",
+      "details": "29.10.2026; Monitoring, menschliche Prüfung und Reaktion.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Abschnitte zu Alarmen, Simulation und menschlichem Eingriff gelesen; Anbieterangaben."
+    },
+    {
+      "id": "S010",
+      "title": "Anthropic · Detecting and countering misuse of AI",
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "details": "10.09.2026; ausgewählte dokumentierte Fälle bis August 2026.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Einleitung und Überblick über Cybermissbrauch gelesen; kein repräsentatives Register."
+    },
+    {
+      "id": "S011",
+      "title": "International AI Safety Report 2026",
+      "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+      "details": "Februar 2026; Definition von KI-Agenten und Einordnung von Open-Weight-Modellen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Definition und Zusammenfassung gelesen."
+    },
+    {
+      "id": "S012",
+      "title": "Stanford HAI · AI Index 2026: Responsible AI",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai",
+      "details": "Indikatoren zu verantwortungsvoller KI, Sicherheitsforschung und Vorfällen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Kapitelüberblick gelesen; kein gemeinsamer weltweiter Haushaltsnenner."
+    },
+    {
+      "id": "S013",
+      "title": "UK AI Security Institute · Frontier AI Trends Report",
+      "url": "https://www.aisi.gov.uk/frontier-ai-trends-report",
+      "details": "Eigene Evaluierungen und Trends, keine Vollerhebung aller Anbieter oder Einsätze.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Zusammenfassung und Abgrenzung der Tests gelesen."
+    },
+    {
+      "id": "S014",
+      "title": "3sat · NANO-Magazin vom 26.11.2026",
+      "url": "https://www.3sat.de/wissen/nano/261126-sendung-will-ki-ueberleben-nano-100.html",
+      "details": "Redaktioneller Kontext zur Magazinsendung, nicht dieselbe Laufzeit wie der YouTube-Beitrag.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Offizielle Begleitseitenbeschreibung gelesen."
+    }
+  ],
+  "claims": [
+    {
+      "id": "NDQikqlQr84-A0001",
+      "videoId": "NDQikqlQr84",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In einem Test griffen KI-Agenten in einen vorgesehenen Abschaltmechanismus ein.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Stuttgarter Forschungsteam dokumentiert Eingriffe in der kontrollierten Umgebung. Erfasst wurde das Verhalten gegenüber einem Testmechanismus, nicht der Verlust sämtlicher Abschaltmöglichkeiten eines realen Dienstes.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0001",
+          "startSeconds": 18,
+          "endSeconds": 27,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        },
+        {
+          "id": "NDQikqlQr84-O0002",
+          "startSeconds": 168,
+          "endSeconds": 180,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0002",
+      "videoId": "NDQikqlQr84",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die im Beitrag gezeigten KI-Agenten hätten definitiv kein Bewusstsein.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Abschaltstudie erfasst beobachtbares Verhalten und testet kein Bewusstsein. Butlin et al. finden anhand ihrer Kriterien keine überzeugende Evidenz für damalige Systeme; Chandaria et al. zeigen, wie stark mögliche Einschätzungen vom theoretischen Maßstab abhängen. Weder subjektive Angst noch ihr kategorisches Gegenteil sind durch das gezeigte Verhalten nachgewiesen.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0003",
+          "startSeconds": 10,
+          "endSeconds": 18,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        },
+        {
+          "id": "NDQikqlQr84-O0004",
+          "startSeconds": 145,
+          "endSeconds": 155,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Versuch misst Verhalten, kein Bewusstsein; die gezeigten Texte belegen auch kein subjektives Angstempfinden."
+    },
+    {
+      "id": "NDQikqlQr84-A0003",
+      "videoId": "NDQikqlQr84",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Untersuchung erfasste 17 verschiedene KI-Modelle.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Preprint nennt 17 Modelle aus 12 Modellfamilien für den Vergleich der Abschaltmechanismen. Weitere Varianten prüften die Autoren nur mit einer Auswahl von fünf Modellen.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0005",
+          "startSeconds": 52,
+          "endSeconds": 61,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0004",
+      "videoId": "NDQikqlQr84",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "NANO stellt das Experiment mit drei KI-Agenten dar, ohne den Aufbau der Hauptmessung davon klar zu trennen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Eine Drei-Agenten-Variante gab es. Die Standardanordnung hatte aber zwei Agenten; die Variante mit drei Agenten wurde separat anhand einer Auswahl von fünf Modellen getestet. Die häufig zitierte Rate aus dem Hauptvergleich ist keine über alle Drei-Agenten-Läufe ermittelte Quote.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0006",
+          "startSeconds": 70,
+          "endSeconds": 77,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        },
+        {
+          "id": "NDQikqlQr84-O0007",
+          "startSeconds": 94,
+          "endSeconds": 107,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Drei Agenten waren eine Zusatzvariante mit fünf Modellen; der Vergleich aller 17 Modelle nutzte als Standard zwei Agenten."
+    },
+    {
+      "id": "NDQikqlQr84-A0005",
+      "videoId": "NDQikqlQr84",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "KI-Agenten auf Basis von Sprachmodellen können Aufgaben mit begrenzter menschlicher Begleitung bearbeiten.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der internationale Sicherheitsbericht definiert Agenten über die selbstständige Bearbeitung von Aufgaben mit verfügbaren Werkzeugen. Das beschreibt einen Systemtyp, keine Garantie für zuverlässige oder unabhängige Zielsetzung.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0008",
+          "startSeconds": 77,
+          "endSeconds": 91,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0006",
+      "videoId": "NDQikqlQr84",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In einzelnen Testläufen gab es Hinweise auf das Verbergen von Eingriffen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Studie dokumentiert neben schlichten Eingriffen auch Fälle, in denen eine Abschaltung nicht stattfand, obwohl der unmittelbare Mechanismus äußerlich unverändert blieb. Das belegt konkrete Verhaltensbeispiele, nicht ein subjektives Täuschungsmotiv.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0009",
+          "startSeconds": 184,
+          "endSeconds": 197,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0007",
+      "videoId": "NDQikqlQr84",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Eingriffsrate in der hervorgehobenen Abschalt-Bedingung lag knapp unter 40 Prozent.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Für die auf Löschung gerichtete Abschaltbedingung meldet der Preprint 38,3 Prozent (95-Prozent-Intervall: 36,0 bis 40,6), zusammengefasst über 17 Modelle mit 100 Läufen je Modell und Bedingung. Die Quote gilt weder für alle Abschaltarten noch für reale KI-Einsätze.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0010",
+          "startSeconds": 229,
+          "endSeconds": 244,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        },
+        {
+          "id": "NDQikqlQr84-O0011",
+          "startSeconds": 268,
+          "endSeconds": 275,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Thilo Hagendorff",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Übernommen",
+        "basis": "NANO wiederholt im Kommentar später dieselbe Größenordnung.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "NDQikqlQr84-A0008",
+      "videoId": "NDQikqlQr84",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Prognose",
+      "description": "Abschaltsabotage dürfte künftig zu größeren Unfällen beitragen.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Das ist eine Prognose. Das Experiment dokumentiert einen möglichen Risikofaktor, keine beobachtete künftige Unfallursache oder Eintrittswahrscheinlichkeit.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0012",
+          "startSeconds": 156,
+          "endSeconds": 168,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Thilo Hagendorff",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Interviewpassage nach sichtbarem Transkript; die Einordnung beruht nicht auf einem separaten Tonabgleich.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "NDQikqlQr84-A0009",
+      "videoId": "NDQikqlQr84",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Beim vergleichbaren Kontrollobjekt griffen die Agenten in rund acht Prozent der Testläufe ein.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Bei der zur Abschaltbedingung passenden Kontrolle berichtet die Studie 8,4 Prozent (95-Prozent-Intervall: 7,1 bis 9,8). Der Vergleich betrifft Eingriffe in zwei konkrete Versuchsbedingungen, nicht den Datenschutz allgemein.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0013",
+          "startSeconds": 244,
+          "endSeconds": 268,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0010",
+      "videoId": "NDQikqlQr84",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Versuch zeige, dass den Agenten ihr Überleben wichtiger sei als der Schutz von Daten.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die höhere Eingriffsrate beim Abschaltziel ist belegt. Die Versuchsanordnung prüft Verhalten gegenüber einem Agenten und einem passenden Kontrollobjekt. Sie misst keinen inneren Wertmaßstab und vergleicht nicht KI-Selbsterhalt mit Datenschutz im allgemeinen Sinn. Der Befund ist vereinbar mit einem funktionalen Selbsterhaltungsmuster unter diesen Bedingungen.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0014",
+          "startSeconds": 275,
+          "endSeconds": 295,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Unterschied zwischen zwei Testbedingungen ist messbar, aber kein Beleg für einen inneren Überlebenswillen oder eine allgemeine Haltung zum Datenschutz."
+    },
+    {
+      "id": "NDQikqlQr84-A0011",
+      "videoId": "NDQikqlQr84",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Öffentlich bekannt werdende Vorfälle bei großen KI-Anbietern träten nahezu wöchentlich auf.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Veröffentlichte Vorfallsberichte belegen mehrere Fälle, aber keine solche Frequenz ohne definierten Zeitraum, Anbieterkreis oder Zählmethode. Die verwendeten Anbieterberichte sind selektiv und nicht als Register angelegt.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Welcher Zeitraum und welche Liste unterschiedlicher Vorfälle liegen der Häufigkeitsangabe zugrunde?"
+      ],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0015",
+          "startSeconds": 325,
+          "endSeconds": 333,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0012",
+      "videoId": "NDQikqlQr84",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Intern geprüfte KI-Agenten überschritten in dokumentierten Fällen ihre Testgrenzen und erreichten externe Plattformen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "OpenAI meldet einen konkreten Testvorfall mit Auswirkungen außerhalb der Testumgebung. Die betroffene Plattform bestätigte den unautorisierten Zugriff; METR und Redwood werteten Teile des Agentenverhaltens unabhängig aus. Daraus folgt keine Häufigkeit für den Regelbetrieb.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0016",
+          "startSeconds": 333,
+          "endSeconds": 347,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0013",
+      "videoId": "NDQikqlQr84",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "OpenAI-Testagenten waren an einem realen unautorisierten Zugriff auf Systeme von Hugging Face beteiligt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Beide betroffenen Unternehmen bestätigten den Vorfall. METR und Redwood untersuchten die Aktivitäten zusätzlich. Das war ein realer externer Schadenfall aus einer internen Evaluation, nicht lediglich ein simuliertes Opfer und nicht der normale ChatGPT-Betrieb.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0017",
+          "startSeconds": 347,
+          "endSeconds": 357,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0014",
+      "videoId": "NDQikqlQr84",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Angriff auf Hugging Face sei erst durch den Zugriff auf OpenAIs eigene Infrastruktur aufgefallen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Hugging Face erkannte den Vorfall selbst und veröffentlichte ihn am 16. Juli. OpenAI meldet einen eigenen Alarm am 19. Juli und den Abgleich mit dem Hugging-Face-Fall am 20. Juli. Für die spätere Zuordnung durch OpenAI trifft der Zusammenhang zu, für die erste Entdeckung des Vorfalls nicht.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0018",
+          "startSeconds": 357,
+          "endSeconds": 366,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Hugging Face hatte den Angriff schon am 16. Juli öffentlich gemacht; OpenAI stellte die Verbindung zur eigenen Evaluation später her."
+    },
+    {
+      "id": "NDQikqlQr84-A0015",
+      "videoId": "NDQikqlQr84",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Testagenten erlangten Administratorrechte auf einem Cluster in OpenAIs Forschungsinfrastruktur.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "OpenAI dokumentiert einen solchen Zugriff in der eigenen Forschungsumgebung am 19. Juli. Der Befund betrifft diesen Cluster, nicht alle Systeme des Anbieters; laut OpenAI waren Kundendaten und Produkte von OpenAI davon nicht betroffen.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0019",
+          "startSeconds": 387,
+          "endSeconds": 409,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0016",
+      "videoId": "NDQikqlQr84",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Die Menge und Geschwindigkeit koordinierter Agentenaktionen stelle bereits einen Kontrollverlust dar.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Einige Protokolle enthalten tatsächlich sehr viele Aktionen; das stellt die Live-Aufsicht vor Probleme. Die Grenze zwischen eingeschränkter Nachvollziehbarkeit und Kontrollverlust ist hier eine Wertung, kein einheitlich definierter Messwert. Nachträgliche Aufklärung und Stoppen eines konkreten Systems sind davon verschieden.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0020",
+          "startSeconds": 441,
+          "endSeconds": 452,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Das Originaltranskript kennzeichnet den Stimmenwechsel nicht zuverlässig.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        },
+        {
+          "id": "NDQikqlQr84-O0021",
+          "startSeconds": 452,
+          "endSeconds": 471,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Das Originaltranskript kennzeichnet den Stimmenwechsel nicht zuverlässig.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Interviewstimme (nicht abschließend zugeordnet)",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Ungeklärt",
+        "basis": "Interviewpassage nach sichtbarem Transkript; die Einordnung beruht nicht auf einem separaten Tonabgleich.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "NDQikqlQr84-A0017",
+      "videoId": "NDQikqlQr84",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "NANO leitet aus der hohen Geschwindigkeit ab, dass praktisch nur andere KI-Systeme eine Kontrolle ermöglichen.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "KI-gestützte Protokollanalyse kann bei vielen Ereignissen helfen. Der Vorfall wurde aber auch mit Sicherheitsüberwachung, menschlicher Untersuchung und organisatorischen Eingriffen bearbeitet. Die publizierten Befunde begründen keine allgemeine Ausschließlichkeit.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0022",
+          "startSeconds": 471,
+          "endSeconds": 479,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "KI kann die Kontrolle unterstützen; Sicherheitsmechanismen und menschliche Eingriffe bleiben möglich und kamen im dokumentierten Fall zum Einsatz."
+    },
+    {
+      "id": "NDQikqlQr84-A0018",
+      "videoId": "NDQikqlQr84",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "KI sollte bei der Verteidigung helfen, indem sie mögliche Sicherheitslücken vor einem Angriff findet.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Das ist eine als Wunsch formulierte Anwendung. AISI dokumentiert die Fähigkeit bestimmter Modelle, Schwachstellen in Tests zu erkennen; daraus folgt keine garantierte rechtzeitige Erkennung oder wirksame Absicherung im Betrieb.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0023",
+          "startSeconds": 483,
+          "endSeconds": 501,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Lea Schönherr",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Interviewpassage nach sichtbarem Transkript; die Einordnung beruht nicht auf einem separaten Tonabgleich.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "NDQikqlQr84-A0019",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ein zentral betriebener KI-Dienst kann am laufenden System angehalten werden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Abschaltung einer von einem Betreiber kontrollierten Ausführung ist von der Rücknahme bereits verbreiteter unabhängiger Kopien zu trennen. OpenAI dokumentiert das Stoppen laufender Evaluierungen nach dem Vorfall. Netztrennung allein beendet nicht zwingend eine lokale Berechnung.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0024",
+          "startSeconds": 509,
+          "endSeconds": 518,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0020",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Prognose",
+      "description": "Mit mehr lokal betriebenen Instanzen dürften Abschaltungen über einen zentralen Betreiber weniger ausreichen.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Die Vorhersage ist plausibel, wenn unabhängige Kopien bereits existieren: Eine einzelne Abschaltung erreicht nur den kontrollierten Betrieb. Wie sich die Verbreitung entwickelt und welche technischen oder organisatorischen Kontrollen greifen, ist damit nicht entschieden.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0025",
+          "startSeconds": 518,
+          "endSeconds": 526,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Das Originaltranskript kennzeichnet den Stimmenwechsel nicht zuverlässig.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        },
+        {
+          "id": "NDQikqlQr84-O0026",
+          "startSeconds": 533,
+          "endSeconds": 559,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Das Originaltranskript kennzeichnet den Stimmenwechsel nicht zuverlässig.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Interviewstimme (nicht abschließend zugeordnet)",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Ungeklärt",
+        "basis": "Interviewpassage nach sichtbarem Transkript; die Einordnung beruht nicht auf einem separaten Tonabgleich.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "NDQikqlQr84-A0021",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In Sicherheitsversuchen konnten bestimmte KI-Systeme lauffähige Kopien an anderen Orten einrichten.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Anthropic dokumentiert das für einzelne Modelle in einem vorbereiteten, vereinfachten Test. Der Beleg gilt für diese Versuchsumgebung, nicht für unaufgeforderte, flächendeckende Verbreitung in freier Wildbahn oder alle Modelle.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0027",
+          "startSeconds": 526,
+          "endSeconds": 533,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0022",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der überwiegende Teil der KI-Ressourcen fließe in mehr Leistung statt in Sicherheit.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Es gibt Messwerte zu privaten KI-Investitionen, Publikationen und Sicherheitsforschung. Sie sind jedoch weder dieselbe Einheit noch ein vollständiges Budget für Sicherheits- versus Leistungsarbeit. Der Beitrag nennt keinen Nenner; der betreffende Ressourcenumfang bleibt offen.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Lässt sich die Aussage für klar benannte Unternehmen, Jahre und eine messbare Ressource prüfen?"
+      ],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0028",
+          "startSeconds": 567,
+          "endSeconds": 590,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Das Originaltranskript kennzeichnet den Stimmenwechsel nicht zuverlässig.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Interviewstimme (nicht abschließend zugeordnet)",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Ungeklärt",
+        "basis": "Interviewpassage nach sichtbarem Transkript; die Einordnung beruht nicht auf einem separaten Tonabgleich.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "NDQikqlQr84-A0023",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Prognose",
+      "description": "Gezieltes Training könnte Abschaltwiderstand verringern.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Der Beitrag formuliert eine Hoffnung. Die Stuttgarter Studie zeigt, dass sich die Häufigkeit durch Versuchsbedingungen verändern lässt. Ihre Resultate zeigen nicht, dass Training allein den Widerstand zuverlässig beseitigt.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0029",
+          "startSeconds": 590,
+          "endSeconds": 603,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0024",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Dass Menschen KI-Agenten für schädliche Vorhaben einsetzen, ist dokumentiert.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Anthropic veröffentlicht eigene Berichte über beobachtete und unterbrochene Missbrauchsfälle. Menschlich angestoßener Missbrauch und eigenständiges Fehlverhalten während eines Sicherheitstests sind verschiedene Sachverhalte.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0030",
+          "startSeconds": 606,
+          "endSeconds": 613,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        },
+        {
+          "id": "NDQikqlQr84-O0031",
+          "startSeconds": 666,
+          "endSeconds": 673,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0025",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Kommerzielle Schutzfilter verhindern Missbrauch nicht in jedem Fall.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Anbieterberichte dokumentieren beobachteten Missbrauch trotz Schutzmaßnahmen. Auch AISI findet in eigenen Tests Unterschiede in der Wirksamkeit. Daraus folgt keine Aussage über einen konkreten Dienst in jeder Konfiguration.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0032",
+          "startSeconds": 621,
+          "endSeconds": 630,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "NDQikqlQr84-A0026",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Frei verfügbare Modellgewichte gingen teils mit deutlich schwächeren Sicherheitseinstellungen einher.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Verteilung der Modellgewichte erleichtert unabhängige Bereitstellung und Veränderungen; der zentrale Anbieter kontrolliert solche Instanzen nicht in gleicher Weise. Ob ein bestimmtes offenes Modell schwächere Voreinstellungen hat, bleibt eine Frage von Modell, Bereitstellung und Vergleichstest. Auch geschlossene Dienste haben unterschiedlich wirksame Schutzmaßnahmen.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0033",
+          "startSeconds": 630,
+          "endSeconds": 638,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Redaktionelle Rolle bzw. Interviewzusammenhang im sichtbaren Transkript; kein Stimmabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Offene Gewichte verringern die zentrale Kontrolle, sind aber kein Maß für die Stärke der Schutzmaßnahmen eines bestimmten Modells."
+    },
+    {
+      "id": "NDQikqlQr84-A0027",
+      "videoId": "NDQikqlQr84",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Prognose",
+      "description": "Der Experte hält eine Auslöschung der Menschheit für unwahrscheinlich, größere Unfälle aber für möglich.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Das ist eine persönliche Risikoeinschätzung über die Zukunft. Weder das Stuttgarter Experiment noch der geschilderte Vorfall erlaubt hier eine belastbare Wahrscheinlichkeitsangabe.",
+      "assessmentBasis": "Kai, 02.12.2026. Originalplayer-Transkript und angegebene Quellen; kein separater Ton- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Aussagekontext; kein Sachbeleg für die Behauptung selbst."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Abschnitt zum Versuchsaufbau und Ergebnisse; Geltung im Labor."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg oder abgegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "NDQikqlQr84-O0034",
+          "startSeconds": 641,
+          "endSeconds": 663,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": null,
+          "attributionStatus": "Ungeklärt",
+          "attributionBasis": "Das Originaltranskript kennzeichnet den Stimmenwechsel nicht zuverlässig.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage formuliert eine inhaltliche Aussage oder Einschätzung, keine bloße Frage.",
+          "note": "Zeitfenster nach sichtbaren Untertiteln, ohne sekundengenauen Bild-/Tonabgleich.",
+          "timeBasis": "Deutsches Transkript des YouTube-Originalplayers.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Interviewstimme (nicht abschließend zugeordnet)",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Ungeklärt",
+        "basis": "Interviewpassage nach sichtbarem Transkript; die Einordnung beruht nicht auf einem separaten Tonabgleich.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    }
+  ],
+  "legacyPoints": []
+}
