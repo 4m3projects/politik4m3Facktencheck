@@ -204,7 +204,7 @@ Bewertungsuebergang: Ersterfassung und Quellenabgleich durch Kai.
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Dietmar Bartsch war ebenfalls in einer der Pilotfolgen zu Gast.
+**Eigene Beschreibung:** Dietmar Bartsch war ebenfalls in einer der ersten vier Folgen zu Gast.
 
 Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
