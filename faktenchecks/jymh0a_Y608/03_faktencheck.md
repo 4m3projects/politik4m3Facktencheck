@@ -6,6 +6,8 @@ Die Themen über die gesamte 44:19 lange Episode wurden anhand des sichtbaren de
 
 Der Sender kündigte zunächst vier Ausgaben an. Presseberichte dokumentieren die Deutung als politisches Gegenprogramm; die öffentliche Pressemappe und Schroeders frühere Aussagen beschreiben ein breiteres Format. Keine dieser Quellen belegt, wer intern an der Weitergabe beteiligt war oder wie die Redaktion hinter den Kulissen entschied. Auch eine dauerhafte Übernahme des Böhmermann-Sendeplatzes folgt nicht aus der 2026 angekündigten Einstellung der bisherigen Sendungsform.
 
+**Quellennachtrag vom 2. Dezember 2026 (A0007–A0009):** In der [frei lesbaren Fassung seines SZ-Artikels vom 5. Oktober](https://stefan-niggemeier.de/blog/22857/ein-contrapunkt-fuer-leute-die-ard-und-zdf-sonst-meiden/) datiert Stefan Niggemeier die ihm vorliegende Präsentation auf Februar 2026 und gibt die damalige ZDF-Auskunft wieder, das Konzept sei im Laufe der Zeit weiterentwickelt worden. Dass das Papier im Oktober offenbar noch als Planungsgrundlage diente, ist Niggemeiers Einschätzung. Der Artikel belegt weder, welche Fassung redaktionell verbindlich war, noch, wer das Papier weitergegeben hat. Die Bewertungen bleiben unverändert.
+
 ## Zwei getrennte Fragen zum Poschardt-Auftritt
 
 1. **Was wurde gesagt?** Den öffentlich zugänglichen WELT-Kommentar gibt es. Ob der im Podcast umstrittene Wortlaut im konkreten Ausgangsgespräch später so wiederholt wurde, bleibt offen. Ein Artikel und zwei gesprochene Passagen sind keine austauschbaren Quellen.
