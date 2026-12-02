@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "videoId": "NDQikqlQr84",
+  "role": "original",
+  "reactionType": null,
+  "channel": "3sat NANO",
+  "title": "Keine Kontrolle über KI-Agenten? I NANO",
+  "videoUrl": "https://www.youtube.com/watch?v=NDQikqlQr84",
+  "publishedAt": "2026-12-01",
+  "durationSeconds": 725,
+  "workStatus": "Teilbestand geprüft",
+  "identification": {
+    "basis": "Kanal, Titel, Laufzeit und Veröffentlichungsdatum in ausgeklappter Beschreibung bzw. Originalplayer.",
+    "certainty": "Belegt",
+    "checkedOn": "2026-12-02"
+  }
+}

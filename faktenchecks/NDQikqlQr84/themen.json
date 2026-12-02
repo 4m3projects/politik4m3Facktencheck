@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "videoId": "NDQikqlQr84",
+  "basis": "Inhalt der sieben Kapitel: Sicherheit autonomer KI-Agenten.",
+  "topics": [
+    {
+      "topic": "ki",
+      "relevance": "Schwerpunkt",
+      "basis": "Abschaltbarkeit, KI-Sicherheitsvorfälle und Schutzmaßnahmen.",
+      "segments": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 53,
+          "note": "Frage nach der Abschaltbarkeit"
+        },
+        {
+          "startSeconds": 53,
+          "endSeconds": 93,
+          "note": "Modelle, Rollen und Testanordnung"
+        },
+        {
+          "startSeconds": 93,
+          "endSeconds": 248,
+          "note": "Beobachtete Eingriffe im Labor"
+        },
+        {
+          "startSeconds": 248,
+          "endSeconds": 324,
+          "note": "Ergebnis des Vergleichsversuchs"
+        },
+        {
+          "startSeconds": 324,
+          "endSeconds": 441,
+          "note": "Der Sicherheitsvorfall im Juli"
+        },
+        {
+          "startSeconds": 441,
+          "endSeconds": 509,
+          "note": "Überwachung bei großem Umfang"
+        },
+        {
+          "startSeconds": 509,
+          "endSeconds": 725,
+          "note": "Lokaler Betrieb, Kopien und Schutzmaßnahmen"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "NDQikqlQr84-A0001",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0002",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0003",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0004",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0005",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0006",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0007",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0008",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0009",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0010",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0011",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0012",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0013",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0014",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0015",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0016",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0017",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0018",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0019",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0020",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0021",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0022",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0023",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0024",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0025",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0026",
+      "topics": [
+        "ki"
+      ]
+    },
+    {
+      "claimId": "NDQikqlQr84-A0027",
+      "topics": [
+        "ki"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-02",
+      "agent": "Kai",
+      "change": "Erstzuordnung nach den sieben Abschnitten des YouTube-Originaltranskripts."
+    }
+  ]
+}
