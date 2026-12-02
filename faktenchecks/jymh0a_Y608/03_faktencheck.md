@@ -15,6 +15,10 @@ Der Sender kündigte zunächst vier Ausgaben an. Presseberichte dokumentieren di
 
 [Schroeders eigener Ausschnitt](https://www.youtube.com/watch?v=naKHfx4sI-k) zeigt im sichtbaren Transkript ab etwa sechs Sekunden: Er konfrontiert Poschardt mit dem Titelbegriff aus dessen [WELT-Kommentar](https://www.welt.de/debatte/article6abe3820ca5c42fe8f931bef/muslimische-migration-der-grosse-austausch-des-wahlvolks.html) und ordnet ihn anschließend als Anspielung auf eine Verschwörungserzählung ein. Poschardt unterscheidet ab etwa 01:14 ausdrücklich zwischen einer Änderung der Wählerschaft und einem Bevölkerungsaustausch. **Der Begriff im Artikeltitel ist belegt; die politische Einordnung ist Schroeders Bewertung.** Das 01:49 lange Video enthält nicht den im Ronzheimer-Gespräch genannten Vergleich mit dem angeblich zehn Minuten späteren Wortlaut. Es entscheidet den Falschzitatvorwurf daher nicht.
 
+## Gegenprüfung: Schroeders Gespräch für sein Buch
+
+Schroeder bestätigt [im Tagesspiegel-Interview](https://www.tagesspiegel.de/kultur/florian-schroeder-uber-seine-neue-show-sie-werden-von-mir-nie-einen-witz-ubers-gendern-horen-16190419.html), dass er bereits mit Martin Sellner gesprochen hat. Die [Buchbeschreibung zu *Unter Wahnsinnigen*](https://books.apple.com/de/book/unter-wahnsinnigen/id6447638640) nennt ausdrücklich ein Sellner-Porträt. Damit sind das Gespräch und das Porträt dokumentiert, nicht die genaue Zahl oder der Wortlaut der Begegnungen. Bis die Stelle im Ronzheimer-Interview im Originalton abgeglichen ist, bleibt dies ein ergänzender Quellenbefund ohne neue Zählung.
+
 ## Was offen bleibt
 
 Nicht jede Nebenbemerkung des Gesprächs ist erfasst. Zur Nachprüfung gehören die genaue Ausgangsstelle für den Zitatstreit, der Ton- und Bildabgleich der beiden ZDF-Interviews, die konkret gemeinte ZEIT-Rezension und eine belastbare öffentliche Aussage zu internen Entscheidungen. Meinungen über Humor und den Ton der Interviews sind keine wahren oder falschen Sachangaben.
