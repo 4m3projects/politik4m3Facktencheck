@@ -11,6 +11,10 @@ Der Sender kündigte zunächst vier Ausgaben an. Presseberichte dokumentieren di
 1. **Was wurde gesagt?** Den öffentlich zugänglichen WELT-Kommentar gibt es. Ob der im Podcast umstrittene Wortlaut im konkreten Ausgangsgespräch später so wiederholt wurde, bleibt offen. Ein Artikel und zwei gesprochene Passagen sind keine austauschbaren Quellen.
 2. **Wer saß im Publikum und wie reagierte es?** Die offizielle Ticketseite belegt öffentlich angebotene Karten. Die Besetzung jedes einzelnen Platzes, etwaige Einweisungen und der genaue Verlauf der hörbaren Reaktionen folgen daraus nicht. Eine zugespitzte Vermutung in einer Kritik ist kein Nachweis einer Absprache.
 
+### Was der kurze Ausschnitt zusätzlich klärt
+
+[Schroeders eigener Ausschnitt](https://www.youtube.com/watch?v=naKHfx4sI-k) zeigt im sichtbaren Transkript ab etwa sechs Sekunden: Er konfrontiert Poschardt mit dem Titelbegriff aus dessen [WELT-Kommentar](https://www.welt.de/debatte/article6abe3820ca5c42fe8f931bef/muslimische-migration-der-grosse-austausch-des-wahlvolks.html) und ordnet ihn anschließend als Anspielung auf eine Verschwörungserzählung ein. Poschardt unterscheidet ab etwa 01:14 ausdrücklich zwischen einer Änderung der Wählerschaft und einem Bevölkerungsaustausch. **Der Begriff im Artikeltitel ist belegt; die politische Einordnung ist Schroeders Bewertung.** Das 01:49 lange Video enthält nicht den im Ronzheimer-Gespräch genannten Vergleich mit dem angeblich zehn Minuten späteren Wortlaut. Es entscheidet den Falschzitatvorwurf daher nicht.
+
 ## Was offen bleibt
 
 Nicht jede Nebenbemerkung des Gesprächs ist erfasst. Zur Nachprüfung gehören die genaue Ausgangsstelle für den Zitatstreit, der Ton- und Bildabgleich der beiden ZDF-Interviews, die konkret gemeinte ZEIT-Rezension und eine belastbare öffentliche Aussage zu internen Entscheidungen. Meinungen über Humor und den Ton der Interviews sind keine wahren oder falschen Sachangaben.
