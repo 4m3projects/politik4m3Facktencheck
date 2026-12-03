@@ -111,7 +111,9 @@ function vcRhetFlags(list) {
 }
 
 async function pageVideoSync(id, opts = {}) {
+  const hash = location.hash;
   const v = await loadVideo(id);
+  if (hash !== location.hash) return;
   const d = v.data;
   const ytId = d ? FactSync.youtubeId(d.scope.videoUrl) : null;
   if (!d || !ytId || (d.scope.videoId && d.scope.videoId !== ytId)) { location.replace(`#/video/${id}`); return; }
@@ -125,6 +127,7 @@ async function pageVideoSync(id, opts = {}) {
     /* Belegte Gegenaussagen aus anderen geprüften Videos (nur bei kritischen Aussagen). */
     counterOf: await counterContext(v)
   };
+  if (hash !== location.hash) return;
   const rhetFlags = id => vcRhetFlags(ctx.rhet.get(id) || []);
   const timeline = FactSync.buildTimeline(d.claims, { durationSeconds: d.scope.durationSeconds });
   const occOf = e => (byClaim[e.claimId].occurrences || [])[e.index - 1];
@@ -158,7 +161,7 @@ async function pageVideoSync(id, opts = {}) {
           <div class="vc-frame" id="vc-frame">
             <div class="vc-consent" id="vc-consent">
               <h2>Originalvideo einbetten?</h2>
-              <p>Erst nach deinem Klick wird der Player von YouTube geladen. Dabei stellt dein Browser eine Verbindung zu YouTube (Google) her; übertragen werden mindestens deine IP-Adresse und technische Gerätedaten, und YouTube kann Cookies oder ähnliche Speicher nutzen. Wir verwenden den erweiterten Datenschutzmodus (youtube-nocookie.com), der das nach Angaben von YouTube einschränkt, aber nicht ausschließt. Bis dahin lädt diese Seite nichts von YouTube.</p>
+              <p>Erst nach deinem Klick wird der Player von YouTube geladen. Dabei stellt dein Browser eine Verbindung zu YouTube (Google) her; übertragen werden mindestens deine IP-Adresse und technische Gerätedaten, und YouTube kann Cookies oder ähnliche Speicher nutzen. Wir verwenden den erweiterten Datenschutzmodus (youtube-nocookie.com), der das nach Angaben von YouTube einschränkt, aber nicht ausschließt. Die Einstellung für YouTube-Vorschaubilder gilt unabhängig davon.</p>
               <p id="vc-pending" class="vc-pending" hidden></p>
               <div class="btn-row">
                 <button type="button" class="btn" id="vc-load">▶ Video laden</button>
@@ -389,16 +392,22 @@ async function pageVideoSync(id, opts = {}) {
     if (controller) { controller.destroy(); controller = null; }
     if (player && typeof player.destroy === 'function') { try { player.destroy(); } catch (e) { /* bereits entfernt */ } }
     player = null; ready = false;
+    setYouTubeEmbedActive(false);
     const h = $('vc-hold'); if (h) h.disabled = true;
   }
 
   async function startPlayer() {
+    if (destroyed || playerAttempt) return;
+    const attempt = {};
+    playerAttempt = attempt;
+    const isCurrent = () => !destroyed && playerAttempt === attempt && frame.isConnected;
+    setYouTubeEmbedActive(true);
     frame.innerHTML = '<div class="vc-loading" id="vc-yt" role="status">YouTube-Player wird geladen …</div>';
     timeEl.textContent = 'Player wird geladen …';
     let YT;
     try { YT = await loadYouTubeApi(); }
-    catch (err) { if (!destroyed) showFallback(err.message); return; }
-    if (destroyed) return;
+    catch (err) { if (isCurrent()) showFallback(err.message); return; }
+    if (!isCurrent()) return;
     const host = document.createElement('div');
     host.id = 'vc-yt';
     frame.replaceChildren(host);
@@ -409,9 +418,6 @@ async function pageVideoSync(id, opts = {}) {
       expectedDuration: d.scope.durationSeconds,
       onUpdate: render
     });
-    const attempt = {};
-    playerAttempt = attempt;
-    const isCurrent = () => !destroyed && playerAttempt === attempt;
     // Die IFrame-API kann geladen sein, obwohl die eingebettete Instanz nie antwortet.
     playerReadyTimer = setTimeout(() => {
       if (isCurrent()) showFallback('Der eingebettete YouTube-Player antwortet nicht.');
