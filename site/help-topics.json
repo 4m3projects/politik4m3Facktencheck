@@ -41,7 +41,7 @@
     "steps": [
       "Wähle „Video laden“ oder „Video mit Faktencheck hier abspielen“, wenn du den YouTube-Player laden willst. Dabei werden technische Daten wie deine IP-Adresse an YouTube übertragen.",
       "Eine Zeitmarke in der Liste wählt vor der Zustimmung nur die gewünschte Stelle aus. Nach dem Laden springt der Player zu dieser Stelle.",
-      "Der Schalter „YouTube“ unten gilt nur für Vorschaubilder. Die Wahl wird in diesem Browser gespeichert und ersetzt nicht den Klick zum Laden des Players. Alternativ öffnet „Auf YouTube“ das Original auf YouTube."
+      "Wenn du YouTube in der unteren Leiste ausschaltest, stoppst du den Player und blendest die Vorschaubilder aus. Einschalten aktiviert nur Vorschaubilder; ein Video lädst du weiterhin separat. Die Wahl für Vorschaubilder wird in diesem Browser gespeichert. Alternativ öffnet „Auf YouTube“ das Original auf YouTube."
     ]
   }
 }
