@@ -580,6 +580,80 @@ async function step(name, fn) {
     if (shots) { await page.goto(base + '#/rangliste/kanaele'); await page.waitForSelector('.rang-kanal'); await page.screenshot({ path: path.join(shots, 'rangliste-kanaele.png'), fullPage: true }); }
   });
 
+  await step('YouTube-Leiste stoppt separat geladene und noch ladende Player ohne Vorschaubilder einzuschalten', async () => {
+    const testContext = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    const ytRequests = [];
+    let releaseApi, notifyApi;
+    const apiRequested = new Promise(resolve => { notifyApi = resolve; });
+    const apiReleased = new Promise(resolve => { releaseApi = resolve; });
+    await testContext.route(url => !url.href.startsWith(base), async route => {
+      const url = route.request().url();
+      ytRequests.push(url);
+      if (url !== 'https://www.youtube.com/iframe_api') return route.abort();
+      notifyApi();
+      await apiReleased;
+      return route.fulfill({ status: 200, contentType: 'text/javascript', body: FAKE_API });
+    });
+    try {
+      const p = await testContext.newPage();
+      const url = base + `#/video/${VIDEO}/video`;
+      await p.goto(url);
+      const toggle = p.locator('.portal-tools #thumb-setting');
+      const load = p.locator('#vc-load');
+      const frame = p.locator('#vc-frame iframe');
+      const consent = p.locator('#vc-consent');
+      await consent.waitFor();
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false');
+      await load.click();
+      await apiRequested;
+      assert.match(await toggle.getAttribute('aria-label'), /Player stoppen/);
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'true');
+      await toggle.click();
+      await consent.waitFor();
+      releaseApi();
+      await p.waitForFunction(() => window.__yt);
+      assert.equal(await p.evaluate(() => window.__yt.players.length), 0);
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false');
+      assert.equal(await p.evaluate(() => localStorage.getItem('p4m3.ytVorschaubilder')), 'nein');
+      assert.deepEqual(ytRequests, ['https://www.youtube.com/iframe_api']);
+
+      await load.click();
+      await frame.waitFor();
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'true');
+      assert.equal(await p.evaluate(() => localStorage.getItem('p4m3.ytVorschaubilder')), 'nein');
+      await toggle.click();
+      await consent.waitFor();
+      assert.equal(await frame.count(), 0);
+      assert.equal(await p.evaluate(() => window.__yt.players[0].destroyed), true);
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false');
+      assert.deepEqual(ytRequests, ['https://www.youtube.com/iframe_api']);
+
+      await toggle.click();
+      await consent.waitFor();
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'true');
+      assert.equal(await frame.count(), 0, 'Vorschaufreigabe ersetzt keine Player-Zustimmung');
+      await toggle.click();
+      await consent.waitFor();
+      await p.evaluate(() => { window.__yt.failWith = 150; });
+      await load.click();
+      await p.locator('.vc-error').waitFor();
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false', 'ein Ladefehler setzt den Player-Status zurück');
+      await p.evaluate(() => { window.__yt.failWith = null; });
+      await p.locator('#vc-retry').click();
+      await frame.waitFor();
+      await p.evaluate(() => { location.hash = '#/'; });
+      await p.waitForSelector('.card');
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false', 'Navigation räumt die Sitzung auf');
+      assert.equal(await frame.count(), 0);
+      await p.goto(url);
+      await consent.waitFor();
+      assert.equal(await frame.count(), 0, 'Zustimmung wird nicht gespeichert');
+    } finally {
+      releaseApi();
+      await testContext.close();
+    }
+  });
+
   await step('Keine Skriptfehler in der Konsole', async () => {
     const relevant = consoleErrors.filter(e => !/net::ERR_FAILED|Failed to load resource/.test(e));
     assert.deepEqual(relevant, []);
