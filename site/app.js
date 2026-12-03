@@ -487,7 +487,7 @@ function thumbImg(videoId, url, cls = 'thumb') {
 function thumbPrompt() {
   if (thumbChoice()) return '';
   return `<div class="notice thumb-ask" role="region" aria-label="Vorschaubilder von YouTube">
-    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Ohne Zustimmung lädt diese Seite nichts von YouTube. Die Wahl wird nur in deinem Browser gespeichert und lässt sich unten in der Fußzeile ändern.</p>
+    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Ohne Zustimmung lädt diese Seite nichts von YouTube. Die Wahl wird nur in deinem Browser gespeichert und lässt sich über „YouTube“ in der unteren Leiste ändern.</p>
     <div class="btn-row"><button type="button" class="btn" data-thumbs="ja">Vorschaubilder anzeigen</button><button type="button" class="btn ghost" data-thumbs="nein">Nein, danke</button></div>
   </div>`;
 }
@@ -495,7 +495,10 @@ function updateThumbSetting() {
   const b = document.getElementById('thumb-setting');
   if (!b) return;
   const on = thumbChoice() === 'ja';
-  b.textContent = on ? 'YouTube-Vorschaubilder: an (ausschalten)' : 'YouTube-Vorschaubilder: aus (einschalten)';
+  const label = on ? 'YouTube-Vorschaubilder: an (ausschalten)' : 'YouTube-Vorschaubilder: aus (einschalten)';
+  const compact = b.querySelector?.('[data-thumb-state]');
+  if (compact) { compact.textContent = on ? 'an' : 'aus'; b.setAttribute('aria-label', label); b.title = label; }
+  else b.textContent = label;
   b.setAttribute('aria-pressed', on ? 'true' : 'false');
 }
 document.addEventListener('click', e => {
@@ -1787,6 +1790,10 @@ async function routePage(hash = location.hash, rjump = null) {
   const parts = h.split('/');
   if (state.cleanup) { try { state.cleanup(); } catch (e) { console.error(e); } state.cleanup = null; }
   try {
+    if (parts[0].split('#')[0] === 'hilfe' && window.FactPortalTools) {
+      await window.FactPortalTools.helpPage(parts[0].split('#')[1] || '', hash, setPage);
+      return;
+    }
     if (!state.index) {
       state.index = await getJson('index.json');
       const b = document.getElementById('build-info');
@@ -1874,7 +1881,7 @@ document.querySelector('a.skip[href="#inhalt"]')?.addEventListener('click', e =>
 });
 
 window.addEventListener('hashchange', route);
-document.addEventListener('DOMContentLoaded', route);
+document.addEventListener('DOMContentLoaded', () => { updateThumbSetting(); route(); });
 
 /* Dropdown „weitere Faktenchecks“ am Titel. Mit Maus öffnet es per Hover (CSS);
    auf Touchgeräten und per Tastatur über den Pfeil-Knopf. Ein Klick auf den Titel führt zur Startseite. */
