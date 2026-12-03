@@ -185,6 +185,37 @@ async function step(name, fn) {
     await mobile.close();
   });
 
+  await step('4M3-Leiste: präziser Teil-Link, Einstellungen und Hilfe ohne YouTube', async () => {
+    requests.length = 0;
+    const hash = `#/video/${VIDEO}/aussage/${data.claims[0].id}`;
+    await open(url, hash);
+    assert.equal(await page.locator('.topbar .portal-overview').count(), 0);
+    assert.equal(await page.locator('.portal-tools .portal-overview').getAttribute('href'),
+      'https://4m3projects.github.io/infos/projekte/faktenchecks/');
+    assert.equal(await page.locator('.portal-tools').evaluate(el => getComputedStyle(el).position), 'fixed');
+    assert.ok(!requests.some(u => /help-topics\.json/.test(u)));
+    await page.click('#portal-share-open');
+    assert.equal(await page.inputValue('#portal-share-link'), url + hash);
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(() => document.activeElement.id === 'portal-share-open');
+    await page.click('#portal-settings-open');
+    await page.check('[name="portal-theme"][value="dark"]');
+    assert.equal(await page.evaluate(() => localStorage.getItem('4m3.theme.v1')), 'dark');
+    await page.check('[name="portal-theme"][value="system"]');
+    await page.click('#portal-settings-dialog [data-portal-close]');
+    await page.click('#portal-help-open');
+    await page.locator('#portal-help-content h3').waitFor();
+    assert.match(await page.innerText('#portal-help-content h3'), /Aussagen und Quellen/);
+    await page.selectOption('#portal-help-topic', 'ampel');
+    await page.waitForFunction(() => document.getElementById('portal-help-content').textContent.includes('Grau bedeutet'));
+    assert.equal(page.url(), url + hash);
+    await page.click('#portal-help-route');
+    await page.waitForFunction(() => document.documentElement.dataset.route === '#/hilfe#ampel');
+    assert.equal(await page.locator('#inhalt h1').innerText(), 'Hilfe zur Webseite');
+    assert.equal(requests.filter(u => /help-topics\.json/.test(u)).length, 1);
+    assert.ok(!requests.some(u => /youtube\.com|youtube-nocookie\.com|ytimg\.com/.test(u)));
+  });
+
   await step('Keine Skriptfehler und keine fehlenden Dateien', async () => {
     /* Der Vergleichsaufbau ohne Übersichtsdaten meldet für uebersicht.json absichtlich 404. */
     const port = String(legacyServer.address().port);
