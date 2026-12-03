@@ -27,7 +27,7 @@ const STATUS = [
 ];
 const VKEY = Object.fromEntries(VERDICTS.map(v => [v.name, v.key]));
 
-const state = { index: null, videos: new Map(), md: new Map(), tip: null, cleanup: null, relations: { relations: [] }, rel: null, claimBodies: new Map() };
+const state = { index: null, videos: new Map(), md: new Map(), tip: null, cleanup: null, youtubeEmbedActive: false, relations: { relations: [] }, rel: null, claimBodies: new Map() };
 
 /* ---------- Hilfsfunktionen ---------- */
 
@@ -491,11 +491,20 @@ function thumbPrompt() {
     <div class="btn-row"><button type="button" class="btn" data-thumbs="ja">Vorschaubilder anzeigen</button><button type="button" class="btn ghost" data-thumbs="nein">Nein, danke</button></div>
   </div>`;
 }
+function youtubeToolsOn() { return thumbChoice() === 'ja' || state.youtubeEmbedActive; }
+function setYouTubeEmbedActive(active) {
+  state.youtubeEmbedActive = active;
+  updateThumbSetting();
+}
 function updateThumbSetting() {
   const b = document.getElementById('thumb-setting');
   if (!b) return;
-  const on = thumbChoice() === 'ja';
-  const label = on ? 'YouTube-Vorschaubilder: an (ausschalten)' : 'YouTube-Vorschaubilder: aus (einschalten)';
+  const previews = thumbChoice() === 'ja';
+  const playing = state.youtubeEmbedActive;
+  const on = youtubeToolsOn();
+  const label = playing
+    ? (previews ? 'YouTube: an (Player und Vorschaubilder ausschalten)' : 'YouTube: an (Player stoppen)')
+    : (previews ? 'YouTube: an (Vorschaubilder ausschalten)' : 'YouTube: aus (Vorschaubilder einschalten)');
   const compact = b.querySelector?.('[data-thumb-state]');
   if (compact) { compact.textContent = on ? 'an' : 'aus'; b.setAttribute('aria-label', label); b.title = label; }
   else b.textContent = label;
@@ -504,7 +513,7 @@ function updateThumbSetting() {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-thumbs]');
   if (b) { setThumbChoice(b.dataset.thumbs); return; }
-  if (e.target.closest('#thumb-setting')) setThumbChoice(thumbChoice() === 'ja' ? 'nein' : 'ja');
+  if (e.target.closest('#thumb-setting')) setThumbChoice(youtubeToolsOn() ? 'nein' : 'ja');
 });
 
 /* ---------- Vorschaubild unter Videolinks ---------- */
