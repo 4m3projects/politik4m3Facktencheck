@@ -1,0 +1,1969 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "jymh0a_Y608",
+    "videoUrl": "https://www.youtube.com/watch?v=jymh0a_Y608",
+    "durationSeconds": 2659,
+    "asOf": "2026-12-02",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "Kai: Vergleich des sichtbaren deutschen Originalplayer-Transkripts mit Programmunterlagen, direkter Presseberichterstattung, Quellentexten und Originalforschung. Öffentliche Tatsachen, Selbstauskunft, Meinung und strittiger Wortlaut wurden getrennt.",
+    "coverageNote": "Die Themen über die gesamte 44:19 lange Episode wurden anhand des sichtbaren deutschen YouTube-Transkripts erschlossen; die Einzelprüfung ist ein Teilbestand. Untertitel reichen von 00:00 bis 44:05. Entscheidende Stellen wurden im Zusammenhang gelesen, eine vollständige Wort-für-Wort-Erfassung und ein eigenständiger Bild-/Tonabgleich stehen aus."
+  },
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "Paul Ronzheimer",
+      "videoRole": "Moderation",
+      "identityBasis": "YouTube-Kanal und Einleitung des Originalplayer-Transkripts."
+    },
+    {
+      "id": "SP02",
+      "name": "Florian Schroeder",
+      "videoRole": "Gast",
+      "identityBasis": "Titel, Videobeschreibung und Begrüßung; Schreibweise nach offizieller ZDF-Pressemappe."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "RONZHEIMER. · YouTube-Original",
+      "url": "https://www.youtube.com/watch?v=jymh0a_Y608",
+      "details": "44:19; veröffentlicht am 01.12.2026. Deutsches Originalplayer-Transkript.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Sichtbare Metadaten und deutsches Transkript mit 355 Blöcken gelesen; kein vollständiger Bild-/Tonabgleich."
+    },
+    {
+      "id": "S002",
+      "title": "ZDF · Pressemappe zu Journal Deluxe",
+      "url": "https://presseportal.zdf.de/pressemappe/journal-deluxe-mit-florian-schroeder",
+      "details": "Format, Mitwirkende, Produktion, angekündigte Episodenzahl und Starttermine.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Pressemappe als Selbstauskunft gelesen. Das Jahr beim Termin der dritten Folge enthält einen offensichtlichen Tippfehler und ist nicht Grundlage."
+    },
+    {
+      "id": "S003",
+      "title": "ZDF · Journal Deluxe, Folgenübersicht",
+      "url": "https://www.zdf.de/shows/journal-deluxe-100",
+      "details": "Vier Folgen des Jahres 2026 mit Datums- und Inhaltsangaben.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Offizielle Folgenübersicht gelesen."
+    },
+    {
+      "id": "S004",
+      "title": "ZDF · Ende der bisherigen Form des ZDF Magazin Royale",
+      "url": "https://presseportal.zdf.de/pressemitteilung/xx",
+      "details": "Mitteilung vom 18.09.2026 über das Jahresende und Gespräche über ein neues Format.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Sendererklärung im Original gelesen."
+    },
+    {
+      "id": "S005",
+      "title": "Stefan Niggemeier · Bericht über die Präsentation für Journal Deluxe",
+      "url": "https://www.sueddeutsche.de/medien/zdf-florian-schroeder-satire-boehmermann-politisch-linke-gruene-li.3558450?reduced=true",
+      "details": "05.10.2026; zeitgenössischer Bericht zur Existenz und öffentlichen Deutung eines Konzeptpapiers.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Frei sichtbarer Einstieg und Verfasser überprüft; kein Zugriff auf das vollständige interne Papier."
+    },
+    {
+      "id": "S006",
+      "title": "Florian Schroeder im Tagesspiegel · Interview vor der Premiere",
+      "url": "https://www.tagesspiegel.de/kultur/florian-schroeder-uber-seine-neue-show-sie-werden-von-mir-nie-einen-witz-ubers-gendern-horen-16190419.html",
+      "details": "24.10.2026; Schroeders eigene Auskunft zur Ausrichtung, Reaktion auf die Debatte und zu Bill Maher.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Relevante Fragen und Antworten im Originalinterview gelesen; Selbstauskunft."
+    },
+    {
+      "id": "S007",
+      "title": "ZDF · Die IRANstalt 2",
+      "url": "https://www.zdf.de/video/shows/die-anstalt-104/die-anstalt-vom-17-maerz-2026-100",
+      "details": "17.03.2026; Programmbeschreibung zum Iran-Konflikt.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Offizielle Episodenseite mit Themenbeschreibung und Hinweis auf redaktionellen Faktencheck gelesen."
+    },
+    {
+      "id": "S008",
+      "title": "Koehler · Experimente zur Wahrnehmung von Expertenkonsens",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26752513/",
+      "details": "2016, Journal of Experimental Psychology: Applied.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Abstract der Originalstudie mit Versuchsbedingungen und Ergebnis gelesen."
+    },
+    {
+      "id": "S009",
+      "title": "Cook, Lewandowsky und Ecker · Experiment zu falscher Ausgewogenheit",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0175799",
+      "details": "2017, PLOS ONE; Experiment 1 zur Berichterstattung über Klimaforschung.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Methodik und Ergebnisse des Originalartikels gelesen."
+    },
+    {
+      "id": "S010",
+      "title": "ZDF · Journal Deluxe, Premiere",
+      "url": "https://www.zdf.de/video/shows/journal-deluxe-100/journal-deluxe-104",
+      "details": "29.10.2026; Themen der Auftaktfolge.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Offizielle Episodenseite gelesen; Aussagen zu Fragen im Interview nicht anhand dieser Kurzbeschreibung entschieden."
+    },
+    {
+      "id": "S011",
+      "title": "RONZHEIMER. · Folge mit Ricarda Lang",
+      "url": "https://podcasts.apple.com/de/podcast/stadtbild-afd-merz-was-regt-die-gr%C3%BCnen-so-auf-mit-ricarda/id1700432142?i=1000733407508",
+      "details": "25.10.2025; offizieller Podcast-Eintrag, Gäste und Moderation.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Veröffentlichte Beschreibung und Rollenangaben des Podcasts auf der Distributionsplattform gelesen."
+    },
+    {
+      "id": "S012",
+      "title": "Jens-Christian Rabe · SZ-Kritik zur Premiere",
+      "url": "https://www.sueddeutsche.de/medien/journal-deluxe-florian-schroeder-zdf-comedy-tv-kritik-satire-li.3561047?reduced=true",
+      "details": "30.10.2026; Originalkritik.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Frei zugängliche Überschrift und Einstieg der Originalrezension gelesen; damit kein Urteil über den Erfolg der Sendung."
+    },
+    {
+      "id": "S013",
+      "title": "ZDF · Journal Deluxe, Ausgabe vom 26.11.2026",
+      "url": "https://www.zdf.de/video/shows/journal-deluxe-100/journal-deluxe-110",
+      "details": "Vierte Ausgabe in der offiziellen Folgenübersicht.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Offizielle Episodenbeschreibung und Datierung gelesen."
+    },
+    {
+      "id": "S014",
+      "title": "ZDF Satire · Originalausschnitt mit Ulf Poschardt",
+      "url": "https://www.youtube.com/watch?v=lwRsturlFww",
+      "details": "Offizieller Ausschnitt mit Schroeder und Poschardt (22:34).",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Titel, Kanal, Laufzeit und Beschreibung im Originalplayer kontrolliert. Kein Transkriptknopf verfügbar; genauer Wortlaut und Zuschauerreaktionen hier nicht verifiziert."
+    },
+    {
+      "id": "S015",
+      "title": "Axel Springer · Rollenwechsel Ulf Poschardt",
+      "url": "https://www.axelspringer.com/de/pressemitteilungen/ulf-poschardt-wird-freiester-mitarbeiter-von-axel-springer",
+      "details": "13.05.2026; beruflicher Wechsel ab 01.07.2026.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Unternehmensmitteilung einschließlich früherer Aufgaben und neuer Rollenbezeichnung gelesen."
+    },
+    {
+      "id": "S016",
+      "title": "RONZHEIMER. · Folge mit Ulf Poschardt",
+      "url": "https://podcasts.apple.com/de/podcast/warum-merz-mich-nicht-mag-mit-ulf-poschardt/id1700432142?i=1000772299204",
+      "details": "Juni 2026; Originalbeschreibung der früheren Podcastfolge.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Episodenbeschreibung und Gästedaten des Podcasts gelesen."
+    },
+    {
+      "id": "S017",
+      "title": "Ulf Poschardt · WELT-Kommentar zur Wählerschaft",
+      "url": "https://www.welt.de/debatte/article6abe3820ca5c42fe8f931bef/muslimische-migration-der-grosse-austausch-des-wahlvolks.html",
+      "details": "02.10.2026. Originalkommentar; dokumentiert eine verschriftlichte Debatte und berufliche Byline.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Originalartikel auf zugängliche Abschnitte geprüft; er belegt keinen Wortlaut aus einem anderen Gespräch."
+    },
+    {
+      "id": "S018",
+      "title": "ZDF Ticketservice · Aufzeichnung vom 24.11.2026",
+      "url": "https://ticketservice.zdf.de/produkte/101621-tickets-journal-deluxe-mit-florian-schroeder-johannisthaler-filmatelier-jofa-berlin-am-24-11-2026",
+      "details": "Öffentliche Ticketseite mit Datum, Ort und Produktionsfirma.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Offizielles Angebot gelesen; keine vollständige Gästeliste oder Vorgaben an das Publikum."
+    },
+    {
+      "id": "S019",
+      "title": "Stefan Niggemeier · SZ-Kritik zu Folge vier",
+      "url": "https://www.sueddeutsche.de/medien/florian-schroeder-journal-deluxe-zdf-comedy-ulf-poschardt-li.3586040?reduced=true",
+      "details": "27.11.2026; Originalkritik.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Frei sichtbarer Einstieg bestätigt Autor und Gegenstand; die ausführlich zitierte Passage konnte nicht vollständig abgeglichen werden."
+    },
+    {
+      "id": "S020",
+      "title": "ZDF · Journal Deluxe, zweite Ausgabe",
+      "url": "https://www.zdf.de/video/shows/journal-deluxe-100/journal-deluxe-106",
+      "details": "12.11.2026; redaktionell angekündigte Themen.",
+      "accessedOn": "2026-12-02",
+      "accessBasis": "Offizielle Episodenseite gelesen; Programmbeschreibung ist kein Wortlautnachweis."
+    }
+  ],
+  "claims": [
+    {
+      "id": "jymh0a_Y608-A0001",
+      "videoId": "jymh0a_Y608",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Vor dem Start wurde Journal Deluxe in Teilen der Presse als Gegenentwurf zum bisherigen Format von Jan Böhmermann eingeordnet.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Premierenrezension der SZ und der Debatte im Tagesspiegel ist diese Deutung zu entnehmen. Das dokumentiert die Pressedeutung, keine Besetzung als offizieller Nachfolger durch das ZDF.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0001",
+          "startSeconds": 27,
+          "endSeconds": 42,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0002",
+      "videoId": "jymh0a_Y608",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Zum Zeitpunkt des Interviews lagen vier Ausgaben von Journal Deluxe vor.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das ZDF kündigte vier Folgen an. Die Folgenübersicht und die Mediathek datieren die vierte Ausgabe auf den 26. November, vor dem YouTube-Interview vom 1. Dezember. Vier Ausgaben sind kein Beleg für eine anschließende Dauerbestellung.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0002",
+          "startSeconds": 42,
+          "endSeconds": 51,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        },
+        {
+          "id": "jymh0a_Y608-O0003",
+          "startSeconds": 2553,
+          "endSeconds": 2561,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0003",
+      "videoId": "jymh0a_Y608",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ronzheimer war vor diesem Podcastgespräch Gast bei Journal Deluxe.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das ZDF führt Ronzheimer neben Céline Flores Willers und Sabine Rückert in der Ankündigung der dritten Ausgabe. Der Check hält diesen Zusammenhang fest, weil er die Rolle des Interviewers gegenüber der Sendung erklärt.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0004",
+          "startSeconds": 51,
+          "endSeconds": 60,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0004",
+      "videoId": "jymh0a_Y608",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Ende des ZDF Magazin Royale in der bisherigen Form war bereits angekündigt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das ZDF bestätigte am 18. September das Ende des Formats zum Jahresende und zugleich Gespräche über ein mögliches neues Format mit Böhmermann. Ein Ende des konkreten Formats ist nicht gleichbedeutend mit seinem Ausscheiden beim Sender.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0005",
+          "startSeconds": 85,
+          "endSeconds": 95,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0005",
+      "videoId": "jymh0a_Y608",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder hatte seine eigene politische Herkunft bereits vor der Premiere im Tagesspiegel eher links der Mitte verortet.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Originalinterview zeigt seine Selbstbeschreibung sowie seine Kritik an Teilen dieses Milieus. Die Prüfung bestätigt die öffentliche Äußerung, nicht eine objektive politische Einordnung der Person.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0006",
+          "startSeconds": 153,
+          "endSeconds": 176,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0006",
+      "videoId": "jymh0a_Y608",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder nannte Bill Mahers US-Show als Ausgangspunkt für seine eigene Formatidee.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Interview vom 24. Oktober dokumentiert dieselbe Aussage von Schroeder. Es ist eine vor der Premiere datierte Selbstauskunft zum Vorbild und enthält auch seine Aussage, dass sich die Entwicklung später davon entfernt habe.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0007",
+          "startSeconds": 264,
+          "endSeconds": 297,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0007",
+      "videoId": "jymh0a_Y608",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die SZ berichtete vor der Premiere über eine interne Präsentation mit einer stärkeren Ausrichtung der Satire auf Grüne und Linke.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Originalartikel erschien am 5. Oktober. Damit ist die Berichterstattung belegt. Für die Vollständigkeit des zitierten Papiers oder eine formale Vorgabe des ZDF ist der frei sichtbare Teil kein Beleg.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0008",
+          "startSeconds": 339,
+          "endSeconds": 355,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0008",
+      "videoId": "jymh0a_Y608",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die intern diskutierte politische Ausrichtung sei nur eine frühe Arbeitsskizze und nicht als endgültige redaktionelle Vorgabe gedacht gewesen.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Schroeder schildert die Entstehung aus der Innenperspektive. Der damalige SZ-Bericht und die öffentliche Pressemappe zeigen unterschiedliche Dokumenttypen, aber weder die vollständige Entwurfsfolge noch den internen Status des Papiers.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Gibt es die vollständige datierte Präsentation und eine zeitgenössische redaktionelle Einordnung ihres Status?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0009",
+          "startSeconds": 355,
+          "endSeconds": 413,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0009",
+      "videoId": "jymh0a_Y608",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder schließt aus, dass ZDF-Mitarbeitende die Präsentation an die Presse weitergegeben haben.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Der öffentliche Artikel nennt in den geprüften Teilen keinen Übermittler. Schroeders Einschätzung belegt nicht den Weg des Dokuments; auch eine gegenteilige Zuschreibung wäre ungesichert.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Gibt es eine belastbare öffentliche Quelle zum Weitergabeweg?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0010",
+          "startSeconds": 419,
+          "endSeconds": 438,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0010",
+      "videoId": "jymh0a_Y608",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die ZDF-Satiresendung Die Anstalt hatte bereits eine eigene Ausgabe zum Iran-Konflikt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das ZDF dokumentiert Die IRANstalt 2 vom 17. März 2026. Das stützt die Existenz des Beispiels, nicht die subjektive Bewertung des Tons oder eine Aussage über die gesamte politische Bandbreite der Sendung.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0011",
+          "startSeconds": 497,
+          "endSeconds": 516,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0011",
+      "videoId": "jymh0a_Y608",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Schroeder erlebt stärkere Moralisierung in Teilen der politischen Linken als früher.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Er begründet dies mit eigener Wahrnehmung. Ohne klar abgegrenzte Gruppen, Zeiträume und Messkriterien ist der Milieuvergleich in dieser Form eine Einschätzung.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0012",
+          "startSeconds": 621,
+          "endSeconds": 652,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0012",
+      "videoId": "jymh0a_Y608",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Schroeder kritisiert die Reaktionen aus Teilen seines früheren Umfelds auf den 7. Oktober als empathielos.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Er schildert eine persönliche und politische Bewertung. Das Gespräch bietet keine repräsentative Erhebung über die Reaktionen einer ganzen politischen Strömung.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0013",
+          "startSeconds": 671,
+          "endSeconds": 739,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0013",
+      "videoId": "jymh0a_Y608",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Studien können bei bestimmten Formen falscher Ausgewogenheit Auswirkungen auf Wahrnehmungen nachweisen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Koehlers Experimente zeigen eine verzerrte Wahrnehmung von Expertenkonsens durch die Gegenüberstellung einzelner Stimmen. Cook et al. beobachteten in einem anderen Experiment einen Effekt auf die Wahrnehmung des Klimakonsenses. Das stützt die begrenzte empirische Aussage, nicht die pauschale These, jeder Auftritt einer extremen Position verschiebe politische Überzeugungen. Letztere schildert Schroeder im Gespräch als fremdes Argument.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0014",
+          "startSeconds": 988,
+          "endSeconds": 1013,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0014",
+      "videoId": "jymh0a_Y608",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder beschreibt kaum direkten Kontakt mit Jan Böhmermann und erinnert sich an eine frühere Begegnung beim Fernsehpreis.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Öffentliche Äußerungen übereinander sagen nichts darüber aus, ob daneben persönliche Kontakte bestanden. Die Erinnerung wurde im Interview nicht unabhängig belegt. Das ungefähre Jahr ist ohne Stimm- und Kontextabgleich besonders unsicher.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        }
+      ],
+      "openQuestions": [
+        "Gibt es eine öffentlich dokumentierte Begegnung oder eine bestätigende Auskunft beider Beteiligten?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0015",
+          "startSeconds": 1162,
+          "endSeconds": 1183,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0015",
+      "videoId": "jymh0a_Y608",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Premiere von Journal Deluxe behandelte Männlichkeit.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die ZDF-Mediathek nennt Männlichkeit in Titel und Inhaltsangabe der Ausgabe vom 29. Oktober. Ein genauer Ablauf der einzelnen Gespräche ist aus der Beschreibung allein nicht ableitbar.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0016",
+          "startSeconds": 1339,
+          "endSeconds": 1355,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0016",
+      "videoId": "jymh0a_Y608",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ricarda Lang war in der ersten Folge zu Gast.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die offizielle Pressemappe und die Folgenübersicht führen Lang gemeinsam mit Dorothea Schupelius und Ronen Steinke für die erste Folge.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0017",
+          "startSeconds": 1347,
+          "endSeconds": 1362,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        },
+        {
+          "id": "jymh0a_Y608-O0018",
+          "startSeconds": 1517,
+          "endSeconds": 1525,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0017",
+      "videoId": "jymh0a_Y608",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ronzheimer hatte Ricarda Lang bereits für seinen eigenen Podcast interviewt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Originalbeschreibung des RONZHEIMER.-Eintrags vom 25. Oktober 2025 nennt beide in den entsprechenden Rollen.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0019",
+          "startSeconds": 1362,
+          "endSeconds": 1369,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0018",
+      "videoId": "jymh0a_Y608",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder erinnert sich, Ricarda Lang in der Sendung konkret nach der politischen Bedeutung des Klimathemas und nach Fehlern der Grünen gefragt zu haben.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die Programmbeschreibung nennt den Rückhalt der Grünen, erlaubt aber keinen Wortlautabgleich. Ohne den genauen Gesprächsausschnitt bleibt die konkrete Wiedergabe der Frage offen.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Wie lautet die Frage im vollständigen Auftaktgespräch, und in welchem Kontext wurde sie gestellt?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0020",
+          "startSeconds": 1442,
+          "endSeconds": 1452,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0019",
+      "videoId": "jymh0a_Y608",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Dietmar Bartsch war ebenfalls in einer der ersten vier Folgen zu Gast.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Pressemappe und die ZDF-Folgenübersicht nennen ihn für Ausgabe zwei am 12. November. Damit ist die Teilnahme belegt, nicht der hier erinnerte genaue Wortlaut zu Berliner Politik.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0021",
+          "startSeconds": 1494,
+          "endSeconds": 1509,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0020",
+      "videoId": "jymh0a_Y608",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Süddeutsche Zeitung veröffentlichte eine deutlich negative Rezension der Premiere.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die zugängliche Originalüberschrift vom 30. Oktober bestätigt die Zuschreibung an die SZ. Der Wertung über die Qualität der Show wird kein Faktenurteil gegeben. Das im selben Gespräch erwähnte separate ZEIT-Zitat ist damit nicht überprüft.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0022",
+          "startSeconds": 1585,
+          "endSeconds": 1596,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0021",
+      "videoId": "jymh0a_Y608",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ronzheimer beruft sich auch auf eine stark negative Kritik der ZEIT zur Premiere.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die SZ-Rezension ist auffindbar, lässt sich aber nicht als Nachweis eines separaten ZEIT-Artikels verwenden. Der konkret gemeinte Originaltext blieb beim Abgleich mit der Zeitungsattribution unbestimmt.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Welches Veröffentlichungsdatum und welcher Originalartikel gehören zu der ZEIT-Zuschreibung?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0023",
+          "startSeconds": 1593,
+          "endSeconds": 1604,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0022",
+      "videoId": "jymh0a_Y608",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ulf Poschardt war Gast in der vierten Ausgabe von Journal Deluxe.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der am 26. November veröffentlichte Gesprächsausschnitt von ZDF Satire identifiziert Schroeder und Poschardt und verweist auf die vierte Ausgabe. Die ZDF-Mediathek bestätigt das Datum der Sendung.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0024",
+          "startSeconds": 1820,
+          "endSeconds": 1827,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0023",
+      "videoId": "jymh0a_Y608",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Poschardt war Herausgeber und zuvor Chefredakteur bei WELT; Axel Springer stellte seine neue Rolle im Juli 2026 um.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Mitteilung des Unternehmens nennt Chefredaktion und Herausgeberschaft sowie den Wechsel zum 1. Juli. Der aktuelle WELT-Kommentar führt die neue Rollenbezeichnung. Daraus allein folgt keine arbeitsrechtliche Einordnung seines Vertrags.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0025",
+          "startSeconds": 1820,
+          "endSeconds": 1828,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0024",
+      "videoId": "jymh0a_Y608",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Poschardt war vor dem Schroeder-Interview bereits Gast bei Ronzheimer.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die frühere Podcastfolge vom Juni 2026 nennt Poschardt als Gast von Ronzheimer.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0026",
+          "startSeconds": 1827,
+          "endSeconds": 1835,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0025",
+      "videoId": "jymh0a_Y608",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder weist den Vorwurf des Falschzitierens zurück und verweist auf einen späteren wortgleichen Beleg.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Poschardts zugänglicher WELT-Text kann den schriftlichen Debattenbegriff belegen, aber keinen Wortlaut einer zweiten Passage in einer Audio- oder Videofassung. Welche zwei konkreten Stellen zu vergleichen sind und ob ihr Kontext gleich ist, bleibt offen.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Welche Ausgangsfassung, welche erste und welche rund zehn Minuten spätere Stelle meinte Schroeder? Stimmen Wortlaut und Kontext?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0027",
+          "startSeconds": 1918,
+          "endSeconds": 1934,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0026",
+      "videoId": "jymh0a_Y608",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Eine SZ-Rezension von Stefan Niggemeier befasste sich nach der Ausstrahlung mit Poschardts Auftritt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Autor und Thema sind im zugänglichen Original belegt. Die gesamte vorgelesene Passage und eine mögliche vorherige Publikumsanweisung lassen sich nicht aus der Überschrift ableiten.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0028",
+          "startSeconds": 2092,
+          "endSeconds": 2124,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0027",
+      "videoId": "jymh0a_Y608",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder sagt, das Publikum habe Poschardt beim Auftritt zunächst sehr positiv begrüßt und später auf bestimmte Äußerungen mit Lachen reagiert.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Aussagen von Beteiligten oder Kritiken allein beweisen nicht den Ablauf. Die veröffentlichte zweite Fassung ist vorhanden, aber ihre Tonspur sowie der Sendungsschnitt wurden nicht so abgeglichen, dass beide Reaktionen als geprüft gelten können.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Welche Stellen zeigen Begrüßung und späteres Lachen, und gibt es Unterschiede zwischen Aufzeichnung und Sendeschnitt?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0029",
+          "startSeconds": 2133,
+          "endSeconds": 2151,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0028",
+      "videoId": "jymh0a_Y608",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für die Aufzeichnung von Journal Deluxe gab es öffentlich angebotene Karten.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der offizielle Ticketservice dokumentiert öffentlich zugängliche Tickets für die Aufzeichnung am 24. November. Damit ist der Kartenverkauf grundsätzlich belegt, nicht wie alle Plätze in genau dieser Ausgabe vergeben wurden.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0030",
+          "startSeconds": 2152,
+          "endSeconds": 2170,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0029",
+      "videoId": "jymh0a_Y608",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder bestreitet, dass das Publikum für Poschardts Auftritt politisch gezielt zusammengestellt oder bezahlt wurde.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Ein öffentlicher Kartenverkauf stützt, dass regulärer Zugang möglich war. Er zeigt nicht die Vergabe sämtlicher Plätze. Die rhetorische Vermutung in der angesprochenen Kritik ist ihrerseits kein Beleg für Manipulation.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Gibt es unabhängige Unterlagen zu Auswahl oder Einweisung des Publikums für diese Aufzeichnung?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0031",
+          "startSeconds": 2152,
+          "endSeconds": 2160,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        },
+        {
+          "id": "jymh0a_Y608-O0032",
+          "startSeconds": 2182,
+          "endSeconds": 2200,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "jymh0a_Y608-A0030",
+      "videoId": "jymh0a_Y608",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Ronzheimer bewertet die Befragung Poschardts als deutlich härter als die von Lang.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Das ist eine wertende Gegenüberstellung. Prüfbar wären konkrete Fragen, Redezeiten, Unterbrechungen und Tonfall in beiden Originalgesprächen. Die Gesamtnote über Härte hängt vom Maßstab ab.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0033",
+          "startSeconds": 2440,
+          "endSeconds": 2456,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jymh0a_Y608-A0031",
+      "videoId": "jymh0a_Y608",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Schroeder berichtet, das ZDF sei mit der Entwicklung der vier Ausgaben sehr zufrieden.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die Pressemappe enthält positive Erwartungen vor dem Start, kein nachträgliches Urteil des Senders über alle vier Ausgaben. Die Aussage bleibt als von Schroeder wiedergegebene interne Einschätzung gekennzeichnet.",
+      "assessmentBasis": "Kai, 02.12.2026. Deutsches Originalplayer-Transkript und angegebene Quellen; kein gesonderter durchgängiger Stimm- oder Bildabgleich.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständiger Prüfgegenstand ohne Altpunkt.",
+        "assessmentChange": "Ersterfassung und Quellenabgleich durch Kai."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Gesprächskontext, nicht alleiniger Sachbeleg."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Sachbeleg, Selbstauskunft oder eingegrenzter Kontext gemäß Begründung."
+        }
+      ],
+      "openQuestions": [
+        "Gibt es eine öffentliche ZDF-Bilanz oder eine belastbare nachträgliche Aussage der Programmverantwortlichen?"
+      ],
+      "occurrences": [
+        {
+          "id": "jymh0a_Y608-O0034",
+          "startSeconds": 2568,
+          "endSeconds": 2574,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Sprecherwechsel aus Frage-Antwort-Verlauf und Gesprächsrolle erschlossen; kein gesonderter Stimmenabgleich.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Die Passage enthält einen eigenen Sachhinweis oder eine erkennbare Einschätzung; Fremdurteile werden nicht als eigene Tatsachenwertung übernommen.",
+          "note": "Ungefähres Suchfenster aus deutschsprachigem Transkript.",
+          "timeBasis": "Sichtbares Transkript im YouTube-Originalplayer.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "person": "Florian Schroeder",
+        "statementBy": "Gast",
+        "presentation": "Gespräch",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Aussage des interviewten Gastes in dessen Antwort; eigene Aussage des Moderators wird daraus nicht abgeleitet.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-02"
+      }
+    }
+  ],
+  "legacyPoints": []
+}

@@ -3,7 +3,9 @@
 - Original: [Rezo ja lol ey](https://www.youtube.com/watch?v=4Y1lZQsyuSQ)
 - Veröffentlichung: 2019-05-18
 - Länge: 54:57
-- Prüfung: **Kai** · 2026-11-26 · [Arbeitsstand und Koordination](https://github.com/4m3projects/politik4m3Facktencheck/issues/135)
+- Prüfung: **Kai** · 2026-11-29 · [Arbeitsstand und Koordination](https://github.com/4m3projects/politik4m3Facktencheck/issues/135)
+- Kurzüberblick: Kurz vor der Europawahl 2019 kritisiert Rezo die Politik von CDU und CSU, etwa bei Bildung, sozialer Ungleichheit und Klimaschutz. Der Faktencheck prüft seine Zahlen und Vergleiche nach dem Wissensstand von 2019.
+- Kernaussagen: A0016, A0017, A0048
 
 ## Erste Ergebnisse (keine Gesamtbilanz)
 
@@ -29,8 +31,8 @@
 
 **CO₂-Budget und Klimapolitik:** Weniger als neun Jahre bei konstantem Ausstoß war unter einer damaligen IPCC-Annahme plausibel. Das Budget war keine feststehende Naturkonstante und schrieb keinen gemeinsamen Abschalttag für alle fossilen Tätigkeiten vor. Bei der Sibiu-Initiative fehlte Deutschlands Unterschrift auf dem ursprünglichen Papier; daraus folgt kein nachgewiesenes Veto.
 
-**Erbschaften und Naturkatastrophen:** Die DIW-Befragung stützt die Bedeutung von Erbschaften, erlaubt aber keinen Schluss über alle reichen Menschen. Die damaligen Katastrophenstatistiken zeigen erhebliche Schäden und Millionen Binnenvertreibungen. Ihre Gesamtzahlen messen nicht den allein durch menschliche Erwärmung verursachten Anteil.
+**Erbschaften und Naturkatastrophen:** Rezos eingeblendete Grafik zeigt den geschätzten Anteil ererbten Vermögens am gesamten Privatvermögen in Deutschland. Sie zeigt nicht, wie viele reiche Menschen vor allem durch Erbschaften reich wurden. Auch die DIW-Befragung erlaubt keinen Schluss über alle reichen Menschen. Die damaligen Katastrophenstatistiken zeigen erhebliche Schäden und Millionen Binnenvertreibungen. Ihre Gesamtzahlen messen nicht den allein durch menschliche Erwärmung verursachten Anteil.
 
 ## Prüfgrenzen
 
-Bisher ist nur ein Teilbestand quellengeprüft, mit Einzelbefunden zur CO₂-Bepreisung und einer Wiederholung der Scientists-for-Future-Zahl im Schlussteil. Das Video ist noch nicht durchgehend erfasst. Die deutschen Untertitel sind über den Originalplayer sichtbar; Fundstellen sind ungefähre Suchfenster. Bildmaterial und Originalton wurden nicht separat kontrolliert. Das genaue Aufnahmedatum ist nicht belegt; als spätester Stichtag gilt daher die Veröffentlichung am **18. Mai 2019**. Spätere Erkenntnisse und politische Entwicklungen werden davon getrennt. Die verlinkte Original-Quellenliste antwortet nicht mehr; eine zeitgenössische Spiegelung hilft beim Auffinden der Originalstudien, gilt aber nicht als unabhängiger Sachbeleg. Wiederholungen, Wertungen und Fremdzitate nicht als mehrere Rezo-Fehler zählen. Die Wahlwirkung ist nicht Teil dieser ersten Bewertung.
+Bisher ist nur ein Teilbestand quellengeprüft, mit Einzelbefunden zur CO₂-Bepreisung und einer Wiederholung der Scientists-for-Future-Zahl im Schlussteil. Das Video ist noch nicht durchgehend erfasst. Die deutschen Untertitel sind über den Originalplayer sichtbar; Fundstellen sind ungefähre Suchfenster. Archivierte Standbilder wurden stichprobenartig geprüft; ein vollständiger Bild- und Tonabgleich steht aus. Das genaue Aufnahmedatum ist nicht belegt; als spätester Stichtag gilt daher die Veröffentlichung am **18. Mai 2019**. Spätere Erkenntnisse und politische Entwicklungen werden davon getrennt. Die verlinkte Original-Quellenliste antwortet nicht mehr; ein Auszug von 2019 und die Kasseler Videoanalyse dokumentieren die Zuordnung der Kürzel W2 und W5. Das prüft nicht jeden Eintrag und ersetzt keine Sachprüfung der Originalstudien. Wiederholungen, Wertungen und Fremdzitate nicht als mehrere Rezo-Fehler zählen. Die Wahlwirkung ist nicht Teil dieser ersten Bewertung.

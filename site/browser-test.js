@@ -16,46 +16,11 @@ const { chromium } = require('playwright');
 const ROOT = path.join(__dirname, '..');
 const VIDEO = 'mlxFA9T88I0';
 
-/* Seite wie im Workflow zusammenstellen (vereinfachte Nachbildung). */
+/* Seite mit demselben Aufbau wie der Workflow (scripts/build-site.js), hier ohne ausgeblendete Videos,
+   weil die Prüfungen auch an ausgeblendeten Videos laufen. */
 function buildSite() {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'p4m3-site-'));
-  for (const f of ['index.html', 'style.css', 'app.js', 'sync.js', 'video.js', 'relations.js', 'rhetoric.js', 'faktenindex.js', 'faktenindex-ui.js', 'rangliste.js', 'wissen.js', 'gegendarstellung.js', 'themen.js']) fs.copyFileSync(path.join(__dirname, f), path.join(out, f));
-  const videos = [];
-  const base = path.join(ROOT, 'faktenchecks');
-  for (const id of fs.readdirSync(base).filter(x => /^[A-Za-z0-9_-]{11}$/.test(x))) {
-    const dir = path.join(base, id);
-    const files = [];
-    const walk = rel => {
-      for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true })) {
-        const r = rel ? rel + '/' + e.name : e.name;
-        if (e.isDirectory()) walk(r);
-        else if (e.name.endsWith('.md')) files.push(r);
-      }
-    };
-    walk('');
-    files.sort();
-    for (const f of files) {
-      fs.mkdirSync(path.dirname(path.join(out, 'daten', id, f)), { recursive: true });
-      fs.copyFileSync(path.join(dir, f), path.join(out, 'daten', id, f));
-    }
-    const structured = fs.existsSync(path.join(dir, 'strukturiert', 'aussagen.json'));
-    if (structured) for (const f of ['aussagen.json', 'statistik.json']) {
-      const p = path.join(dir, 'strukturiert', f);
-      if (fs.existsSync(p)) fs.copyFileSync(p, path.join(out, 'daten', id, 'strukturiert', f));
-    }
-    const title = (/^# (.+)$/m.exec(fs.readFileSync(path.join(dir, 'README.md'), 'utf8')) || [])[1] || id;
-    const metaPath = path.join(dir, 'video.json');
-    const rhetPath = path.join(dir, 'rhetorik.json');
-    const rhetoric = fs.existsSync(rhetPath);
-    if (rhetoric) { fs.mkdirSync(path.join(out, 'daten', id), { recursive: true }); fs.copyFileSync(rhetPath, path.join(out, 'daten', id, 'rhetorik.json')); }
-    videos.push({ id, title, structured, rhetoric, files, video: fs.existsSync(metaPath) ? JSON.parse(fs.readFileSync(metaPath, 'utf8')) : null });
-  }
-  fs.copyFileSync(path.join(base, 'beziehungen.json'), path.join(out, 'daten', 'beziehungen.json'));
-  fs.writeFileSync(path.join(out, 'daten', 'index.json'), JSON.stringify({ generated: new Date().toISOString(), commit: 'test', repository: '4m3projects/politik4m3Facktencheck', videos }));
-  /* Wissensverzeichnis wie im Workflow (node scripts/wissen.js export). */
-  require('node:child_process').execFileSync(process.execPath, [path.join(__dirname, '..', 'scripts', 'wissen.js'), 'export', path.join(out, 'daten', 'wissen.json')]);
-  /* Verlauf wie im Workflow (node scripts/verlauf.js export). */
-  require('node:child_process').execFileSync(process.execPath, [path.join(__dirname, '..', 'scripts', 'verlauf.js'), 'export', path.join(out, 'daten', 'verlauf.json')]);
+  require('../scripts/build-site.js').build(out, { commit: 'test', hidden: [], requireTopics: false /* ausgeblendete Videos haben keine Themen */ });
   return out;
 }
 
@@ -134,6 +99,7 @@ async function step(name, fn) {
   await step('Startseite und Aussagen-Ansicht weiter funktionsfähig', async () => {
     await page.goto(base + '#/');
     await page.waitForSelector('.card');
+    assert.equal(await page.locator('.card :is(.legend-filter, .dist-filter)').count(), 0, 'keine verschachtelten Buttons im Startseitenlink');
     await page.goto(base + `#/video/${VIDEO}`);
     await page.waitForSelector('#claims .claim');
     assert.ok(await page.locator('.tabs a', { hasText: 'Video mit Faktencheck' }).count() === 1);
@@ -142,6 +108,98 @@ async function step(name, fn) {
     await page.locator('.notice.todo a').click();
     await page.waitForSelector('#pruefstatus');
     assert.match(await page.locator('#pruefstatus').textContent(), /Nicht ausreichend belegbar/);
+  });
+
+  await step('Kurzüberblick, Quellen und interner Zeitsprung auf kleinem Display', async () => {
+    const id = 'CZEa85NHWog', url = base + '#/video/' + id;
+    await page.setViewportSize({ width: 360, height: 800 });
+    await page.goto(url);
+    const overview = page.getByRole('region', { name: 'Kurzüberblick' });
+    await overview.waitFor();
+    if (shots) await page.screenshot({ path: path.join(shots, 'kurzueberblick-mobil.png') });
+    assert.match(await overview.innerText(), /Sandra Maischberger[\s\S]*Frank Thelen/);
+    assert.equal(await overview.getByRole('link', { name: /^Prüfung und Belege / }).count(), 3);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+    const proofs = overview.getByRole('link', { name: /^Prüfung und Belege / });
+    await proofs.first().focus();
+    await page.keyboard.press('Enter');
+    const claim = page.locator('#' + id + '-A0006');
+    await claim.locator('.sources').waitFor();
+    await page.waitForFunction(id => document.activeElement === document.querySelector('#' + id + ' > details > summary'), id + '-A0006');
+    await page.keyboard.press('Tab');
+    assert.ok(await claim.locator(':scope > details a:focus').count(), 'Tab bleibt bei der gezielten Fundstelle');
+    assert.equal(await claim.locator(':scope > details').getAttribute('open'), '');
+    assert.match(await claim.getByRole('link', { name: 'Auf YouTube ansehen' }).first().getAttribute('href'), /[?&]t=485s/);
+    await claim.getByRole('link', { name: /Im Seitenplayer ab/ }).click();
+    await page.waitForSelector('#vc-pending:not([hidden])');
+    assert.match(await page.locator('#vc-load').innerText(), /00:08:05/);
+    assert.match(await page.locator('#vc-consent a').getAttribute('href'), /[?&]t=485s/);
+    assert.ok(await page.locator('#vc-' + id + '-O0006.is-current').count());
+    await page.reload();
+    await page.waitForSelector('#vc-pending:not([hidden])');
+    assert.equal(await page.locator('iframe').count(), 0);
+    for (const time of ['0', '9999999', '-1', 'abc']) {
+      await page.goto(url + '/video/zeit/' + time);
+      await page.waitForFunction(valid => {
+        const el = document.getElementById('vc-pending');
+        return el && el.hidden !== valid;
+      }, time === '0');
+      if (time === '0') assert.match(await page.locator('#vc-load').innerText(), /00:00:00/);
+    }
+    await page.goto(url + '/bericht/README.md');
+    const callout = page.locator('.prose a[href="#/video/' + id + '/video/zeit/492"]').first();
+    await callout.waitFor();
+    assert.equal(await page.locator('.prose a[href$="t=492s"][target="_blank"]').count() > 0, true);
+    assert.deepEqual(external, []);
+    await page.setViewportSize({ width: 1360, height: 860 });
+  });
+
+  await step('Bewertungslegende nutzt das Dropdown und springt zur ersten Aussage', async () => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(base + `#/video/${VIDEO}`);
+    const off = page.getByRole('button', { name: /^Noch nicht geprüft \d+$/ });
+    const visible = page.locator('#claims .claim:not([hidden])');
+    await off.focus();
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('#f-v').inputValue(), 'offen');
+    assert.equal(await off.getAttribute('aria-pressed'), 'true');
+    assert.ok(await visible.count() > 0);
+    assert.equal(await visible.locator('.badge-todo').count(), await visible.count());
+    assert.equal(await page.evaluate(() => document.activeElement.id), await visible.first().getAttribute('id'));
+    assert.ok(await page.evaluate(() => {
+      const a = document.activeElement.getBoundingClientRect(), head = document.querySelector('.topbar').getBoundingClientRect();
+      return a.top >= head.bottom && a.top < innerHeight;
+    }), 'erste Aussage bleibt unter der Kopfzeile sichtbar');
+    await page.locator('#f-v').selectOption('');
+    assert.equal(await off.getAttribute('aria-pressed'), 'false', 'manuelle Auswahl aktualisiert die Legende');
+    await page.locator('#f-q').fill('kein-möglicher-fixture-suchtreffer-4493');
+    await off.click();
+    assert.equal(await page.locator('#f-q').inputValue(), 'kein-möglicher-fixture-suchtreffer-4493');
+    assert.equal(await visible.count(), 0);
+    assert.equal(await page.evaluate(() => document.activeElement.id), 'count');
+    await page.setViewportSize({ width: 1360, height: 860 });
+  });
+
+  await step('Direkter Klick auf das rote Balkensegment filtert und springt zur ersten Widerlegung', async () => {
+    await page.goto(base + `#/video/${VIDEO}`);
+    await page.locator('#f-q').fill('');
+    const red = page.locator('.dist .dist-filter[data-verdict-filter="widerlegt"]');
+    const label = await red.getAttribute('aria-label');
+    assert.match(label, /Widerlegt: \d+ von \d+ \(.*%\)/);
+    await red.hover();
+    assert.match(await page.locator('.tip-panel').textContent(), /Widerlegt:/);
+    await red.click();
+    const shown = page.locator('#claims .claim:not([hidden])');
+    assert.equal(await page.locator('#f-v').inputValue(), 'widerlegt');
+    assert.equal(await red.getAttribute('aria-pressed'), 'true');
+    assert.equal(await page.getByRole('button', { name: /^Widerlegt \d+$/ }).getAttribute('aria-pressed'), 'true');
+    assert.ok(await shown.count() > 0);
+    assert.equal(await shown.locator('.badge .fill-widerlegt').count(), await shown.count());
+    assert.equal(await page.evaluate(() => document.activeElement.id), await shown.first().getAttribute('id'));
+    assert.ok(await page.evaluate(() => {
+      const a = document.activeElement.getBoundingClientRect(), head = document.querySelector('.topbar').getBoundingClientRect();
+      return a.top >= head.bottom && a.top < innerHeight;
+    }));
   });
 
   await step('Video-Ansicht ohne YouTube: Liste vollständig lesbar, keine externen Anfragen', async () => {
@@ -184,8 +242,22 @@ async function step(name, fn) {
     await page.setViewportSize({ width: 390, height: 844 });
     assert.ok(await page.locator('#vc-c').isVisible() && await overview.isVisible());
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+    await page.locator('#vc-clear').click();
+    const off = overview.locator('.legend-filter[data-verdict-filter="offen"]');
+    await off.click();
+    assert.equal(await page.locator('#vc-v').inputValue(), 'offen');
+    assert.equal(await off.getAttribute('aria-pressed'), 'true');
+    assert.ok(await visible.count() > 0 && await visible.count() < total);
+    assert.equal(await visible.locator('.badge-todo').count(), await visible.count());
+    assert.equal(await page.evaluate(() => document.activeElement.id), await visible.first().getAttribute('id'));
+    assert.equal(await page.locator('#vc-consent').isVisible(), true);
+    assert.ok(await page.evaluate(() => {
+      const a = document.activeElement.getBoundingClientRect(), head = document.querySelector('.topbar').getBoundingClientRect();
+      return a.top >= head.bottom && a.top < innerHeight;
+    }), 'erste Fundstelle bleibt unter der Kopfzeile sichtbar');
     await page.setViewportSize({ width: 1360, height: 860 });
     await page.locator('#vc-clear').click();
+    assert.equal(await off.getAttribute('aria-pressed'), 'false');
     assert.equal(await visible.count(), total);
     assert.deepEqual(external, []);
   });
@@ -420,6 +492,18 @@ async function step(name, fn) {
     const c = await p.locator('#vc-consent').boundingBox(), lb = await p.locator('#vc-load').boundingBox();
     assert.ok(lb.y + lb.height <= c.y + c.height + 1, 'Ladeknopf ohne inneres Scrollen erreichbar');
     if (shots) { await p.locator('#vc-frame').scrollIntoViewIfNeeded(); await p.screenshot({ path: path.join(shots, 'mobil.png'), fullPage: false }); }
+    const red = p.locator('.vc-overview .dist-filter[data-verdict-filter="widerlegt"]');
+    await red.tap();
+    const found = p.locator('.vc-item:not([hidden])');
+    assert.equal(await p.locator('#vc-v').inputValue(), 'widerlegt');
+    assert.ok(await found.count() > 0);
+    assert.equal(await found.locator('.badge .fill-widerlegt').count(), await found.count());
+    assert.equal(await p.evaluate(() => document.activeElement.id), await found.first().getAttribute('id'));
+    assert.ok(await p.evaluate(() => {
+      const a = document.activeElement.getBoundingClientRect(), head = document.querySelector('.topbar').getBoundingClientRect();
+      return a.top >= head.bottom && a.top < innerHeight;
+    }));
+    assert.equal(await p.locator('#vc-consent').isVisible(), true);
     await m.close();
   });
 
@@ -494,6 +578,80 @@ async function step(name, fn) {
     await page.locator('a.channel-link').first().click();
     await page.waitForSelector('.rang-kanal-kopf');
     if (shots) { await page.goto(base + '#/rangliste/kanaele'); await page.waitForSelector('.rang-kanal'); await page.screenshot({ path: path.join(shots, 'rangliste-kanaele.png'), fullPage: true }); }
+  });
+
+  await step('YouTube-Leiste stoppt separat geladene und noch ladende Player ohne Vorschaubilder einzuschalten', async () => {
+    const testContext = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    const ytRequests = [];
+    let releaseApi, notifyApi;
+    const apiRequested = new Promise(resolve => { notifyApi = resolve; });
+    const apiReleased = new Promise(resolve => { releaseApi = resolve; });
+    await testContext.route(url => !url.href.startsWith(base), async route => {
+      const url = route.request().url();
+      ytRequests.push(url);
+      if (url !== 'https://www.youtube.com/iframe_api') return route.abort();
+      notifyApi();
+      await apiReleased;
+      return route.fulfill({ status: 200, contentType: 'text/javascript', body: FAKE_API });
+    });
+    try {
+      const p = await testContext.newPage();
+      const url = base + `#/video/${VIDEO}/video`;
+      await p.goto(url);
+      const toggle = p.locator('.portal-tools #thumb-setting');
+      const load = p.locator('#vc-load');
+      const frame = p.locator('#vc-frame iframe');
+      const consent = p.locator('#vc-consent');
+      await consent.waitFor();
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false');
+      await load.click();
+      await apiRequested;
+      assert.match(await toggle.getAttribute('aria-label'), /Player stoppen/);
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'true');
+      await toggle.click();
+      await consent.waitFor();
+      releaseApi();
+      await p.waitForFunction(() => window.__yt);
+      assert.equal(await p.evaluate(() => window.__yt.players.length), 0);
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false');
+      assert.equal(await p.evaluate(() => localStorage.getItem('p4m3.ytVorschaubilder')), 'nein');
+      assert.deepEqual(ytRequests, ['https://www.youtube.com/iframe_api']);
+
+      await load.click();
+      await frame.waitFor();
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'true');
+      assert.equal(await p.evaluate(() => localStorage.getItem('p4m3.ytVorschaubilder')), 'nein');
+      await toggle.click();
+      await consent.waitFor();
+      assert.equal(await frame.count(), 0);
+      assert.equal(await p.evaluate(() => window.__yt.players[0].destroyed), true);
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false');
+      assert.deepEqual(ytRequests, ['https://www.youtube.com/iframe_api']);
+
+      await toggle.click();
+      await consent.waitFor();
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'true');
+      assert.equal(await frame.count(), 0, 'Vorschaufreigabe ersetzt keine Player-Zustimmung');
+      await toggle.click();
+      await consent.waitFor();
+      await p.evaluate(() => { window.__yt.failWith = 150; });
+      await load.click();
+      await p.locator('.vc-error').waitFor();
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false', 'ein Ladefehler setzt den Player-Status zurück');
+      await p.evaluate(() => { window.__yt.failWith = null; });
+      await p.locator('#vc-retry').click();
+      await frame.waitFor();
+      await p.evaluate(() => { location.hash = '#/'; });
+      await p.waitForSelector('.card');
+      assert.equal(await toggle.getAttribute('aria-pressed'), 'false', 'Navigation räumt die Sitzung auf');
+      assert.equal(await frame.count(), 0);
+      await p.goto(url);
+      await consent.waitFor();
+      assert.equal(await frame.count(), 0, 'Zustimmung wird nicht gespeichert');
+    } finally {
+      releaseApi();
+      await testContext.close();
+    }
   });
 
   await step('Keine Skriptfehler in der Konsole', async () => {

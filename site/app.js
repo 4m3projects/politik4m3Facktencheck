@@ -27,7 +27,7 @@ const STATUS = [
 ];
 const VKEY = Object.fromEntries(VERDICTS.map(v => [v.name, v.key]));
 
-const state = { index: null, videos: new Map(), md: new Map(), tip: null, cleanup: null, relations: { relations: [] }, rel: null };
+const state = { index: null, videos: new Map(), md: new Map(), tip: null, cleanup: null, youtubeEmbedActive: false, relations: { relations: [] }, rel: null, claimBodies: new Map() };
 
 /* ---------- Hilfsfunktionen ---------- */
 
@@ -53,7 +53,19 @@ function deDate(iso) {
 function videoTimeUrl(url, sec) {
   const u = safeUrl(url);
   if (!u) return null;
-  return u + (u.includes('?') ? '&' : '?') + 't=' + Math.max(0, Math.floor(sec)) + 's';
+  try {
+    const target = new URL(u);
+    target.searchParams.set('t', Math.max(0, Math.floor(sec)) + 's');
+    return target.href;
+  } catch (_) { return null; }
+}
+function videoAtHref(v, sec) {
+  const scope = v.data?.scope;
+  const ytId = FactSync.youtubeId(scope?.videoUrl);
+  if (!ytId || (scope.videoId && scope.videoId !== ytId) ||
+      !Number.isFinite(sec) || sec < 0 ||
+      (Number.isFinite(scope.durationSeconds) && sec >= scope.durationSeconds)) return null;
+  return `#/video/${encodeURIComponent(v.id)}/video/zeit/${Math.floor(sec)}`;
 }
 function num(n) { return Number(n).toLocaleString('de-DE'); }
 function pct(n) { return n == null ? '–' : Number(n).toLocaleString('de-DE', { maximumFractionDigits: 1 }) + ' %'; }
@@ -108,19 +120,51 @@ function bucketOf(c) {
 }
 
 /* Verteilung aller strukturierten Aussagen: Endbewertungen plus offene/laufende Prüfungen. */
-function distribution(claims) {
+function distribution(claims, filterId = null) {
   const buckets = [...VERDICTS, ...STATUS].map(b => ({ ...b, n: 0 }));
   for (const c of claims) {
     const b = buckets.find(x => x.key === bucketOf(c));
     if (b) b.n++;
   }
   const total = claims.length || 1;
-  const bar = buckets.filter(b => b.n > 0).map(b =>
-    `<span class="fill-${b.key}" style="flex:${b.n}" data-tip="${esc(b.name)}: ${b.n} von ${claims.length} (${pct(b.n / total * 100)})"></span>`).join('');
-  const legend = buckets.filter(b => b.n > 0).map(b =>
-    `<li><i class="fill-${b.key}" aria-hidden="true"></i>${esc(b.name)} <b>${b.n}</b></li>`).join('');
+  const bar = buckets.filter(b => b.n > 0).map(b => {
+    const tip = esc(`${b.name}: ${b.n} von ${claims.length} (${pct(b.n / total * 100)})`);
+    const segment = `class="fill-${b.key}${filterId ? ' dist-filter' : ''}" style="flex:${b.n}" data-tip="${tip}"`;
+    return filterId
+      ? `<button type="button" ${segment} aria-label="${tip} – Aussagen filtern" data-verdict-filter="${esc(b.key)}" aria-controls="${esc(filterId)}" aria-pressed="false"></button>`
+      : `<span ${segment}></span>`;
+  }).join('');
+  const legend = buckets.filter(b => b.n > 0).map(b => {
+    const entry = `<i class="fill-${b.key}" aria-hidden="true"></i>${esc(b.name)} <b>${b.n}</b>`;
+    return filterId
+      ? `<li><button type="button" class="legend-filter" data-verdict-filter="${esc(b.key)}" aria-controls="${esc(filterId)}" aria-pressed="false">${entry}</button></li>`
+      : `<li>${entry}</li>`;
+  }).join('');
   const label = buckets.filter(b => b.n > 0).map(b => `${b.name}: ${b.n}`).join(', ');
-  return `<div class="dist" role="img" aria-label="Verteilung der ${claims.length} strukturierten Aussagen – ${esc(label)}">${bar}</div><ul class="legend">${legend}</ul>`;
+  return `<div class="dist${filterId ? ' dist-interactive' : ''}" role="${filterId ? 'group' : 'img'}" aria-label="Verteilung der ${claims.length} strukturierten Aussagen – ${esc(label)}">${bar}</div><ul class="legend">${legend}</ul>`;
+}
+
+/* Dieselbe Bewertungs-Auswahl wie das Dropdown, ohne weitere Filter zu verändern. */
+function bindVerdictLegend(root, select, cards, empty, onJump) {
+  const buttons = [...root.querySelectorAll('[data-verdict-filter]')];
+  const sync = () => {
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.verdictFilter === select.value));
+  };
+  select.addEventListener('input', sync);
+  sync();
+  for (const b of buttons) b.addEventListener('click', () => {
+    if (document.querySelector('.tip-panel:not([hidden])')) hideTip();
+    select.value = b.dataset.verdictFilter;
+    select.dispatchEvent(new Event('input', { bubbles: true }));
+    const target = cards.find(card => !card.hidden) || empty;
+    if (onJump) onJump();
+    target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'start', behavior: 'instant' });
+    const barBottom = document.querySelector('.topbar')?.getBoundingClientRect().bottom || 0;
+    const overlap = barBottom + 8 - target.getBoundingClientRect().top;
+    if (overlap > 0) window.scrollBy({ top: -overlap, behavior: 'instant' });
+  });
 }
 
 /* ---------- Hinweistafeln (Tooltips) ----------
@@ -235,7 +279,16 @@ function unescapeMdText(s) {
 }
 
 function mdLink(text, href, ctx) {
-  if (/^https:\/\//i.test(href)) return `<a href="${esc(href)}" rel="noopener noreferrer" target="_blank">${text}</a>`;
+  if (/^https:\/\//i.test(href)) {
+    const external = extLink(href, text);
+    const scope = ctx.video?.data?.scope;
+    if (!scope || FactSync.youtubeId(href) !== FactSync.youtubeId(scope.videoUrl)) return external;
+    let t;
+    try { t = new URL(href).searchParams.get('t'); } catch (_) { return external; }
+    if (!/^\d{1,7}s?$/.test(t || '')) return external;
+    const sec = parseInt(t, 10), here = videoAtHref(ctx.video, sec);
+    return here ? `<a href="${esc(here)}" aria-label="Fundstelle bei ${hms(sec)} im Seitenplayer öffnen">${text}</a> <span class="report-time-alt">(${extLink(href, 'YouTube')})</span>` : external;
+  }
   if (/^[a-z]+:/i.test(href)) return text; // andere Schemata werden nicht verlinkt
   const [path, frag] = splitFragment(href);
   const anchor = decodeLinkPart(frag);
@@ -376,16 +429,37 @@ async function loadVideo(id) {
   if (state.videos.has(id)) return state.videos.get(id);
   const entry = state.index.videos.find(v => v.id === id);
   if (!entry) throw new Error('Unbekanntes Video: ' + id);
-  const [readme, data, stats, rhet] = await Promise.all([
+  const [readme, data, stats, rhet, intro] = await Promise.all([
     getText(id + '/README.md').catch(() => ''),
     entry.structured ? getJson(id + '/strukturiert/aussagen.json') : Promise.resolve(null),
     entry.structured ? getJson(id + '/strukturiert/statistik.json').catch(() => null) : Promise.resolve(null),
     /* Zweite Ebene (Rhetorik) ist optional; fehlt sie, gilt das Video als rhetorisch noch nicht geprüft. */
-    entry.rhetoric ? getJson(id + '/rhetorik.json').catch(() => null) : Promise.resolve(null)
+    entry.rhetoric ? getJson(id + '/rhetorik.json').catch(() => null) : Promise.resolve(null),
+    entry.files?.includes('01_kurz.md') ? getText(id + '/01_kurz.md').catch(() => '') : Promise.resolve('')
   ]);
-  const v = { ...entry, readme, meta: readmeMeta(readme), data, stats, rhet };
+  const v = { ...entry, readme, meta: readmeMeta(readme), data, stats, rhet, intro };
   state.videos.set(id, v);
   return v;
+}
+
+/* Übersichtsdaten aller Videos (daten/uebersicht.json, erzeugt von scripts/build-site.js): README-Kopf, Umfang,
+   Darstellungshinweise und je Aussage nur die Felder für Faktenindex, Ampel und Verteilung. Startseite, Methodik und
+   Rangliste brauchen nicht mehr; die vollständigen Daten lädt erst die Videoseite. Bereits vollständig geladene Videos
+   werden bevorzugt. Fehlt die Datei (ältere Aufbauten, Tests), werden wie früher alle Videos vollständig geladen. */
+async function loadOverview() {
+  if (!state.overview) {
+    state.overview = getJson('uebersicht.json').then(o => {
+      if (!o || !Array.isArray(o.videos) || (state.index.commit && o.commit && o.commit !== state.index.commit)) return null;
+      return new Map(o.videos.map(x => [x.id, x]));
+    }).catch(() => null);
+  }
+  const ov = await state.overview;
+  return Promise.all(state.index.videos.map(entry => {
+    if (state.videos.has(entry.id)) return state.videos.get(entry.id);
+    const o = ov?.get(entry.id);
+    if (!o) return loadVideo(entry.id).catch(() => ({ ...entry, meta: {}, data: null }));
+    return { ...entry, readme: '', meta: readmeMeta(o.readmeHead || ''), data: o.data, stats: null, rhet: o.rhet, intro: '', overview: true };
+  }));
 }
 
 /* ---------- YouTube-Vorschaubilder nur nach Zustimmung ---------- */
@@ -413,21 +487,33 @@ function thumbImg(videoId, url, cls = 'thumb') {
 function thumbPrompt() {
   if (thumbChoice()) return '';
   return `<div class="notice thumb-ask" role="region" aria-label="Vorschaubilder von YouTube">
-    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Ohne Zustimmung lädt diese Seite nichts von YouTube. Die Wahl wird nur in deinem Browser gespeichert und lässt sich unten in der Fußzeile ändern.</p>
+    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Ohne Zustimmung lädt diese Seite nichts von YouTube. Die Wahl wird nur in deinem Browser gespeichert und lässt sich über „YouTube“ in der unteren Leiste ändern.</p>
     <div class="btn-row"><button type="button" class="btn" data-thumbs="ja">Vorschaubilder anzeigen</button><button type="button" class="btn ghost" data-thumbs="nein">Nein, danke</button></div>
   </div>`;
+}
+function youtubeToolsOn() { return thumbChoice() === 'ja' || state.youtubeEmbedActive; }
+function setYouTubeEmbedActive(active) {
+  state.youtubeEmbedActive = active;
+  updateThumbSetting();
 }
 function updateThumbSetting() {
   const b = document.getElementById('thumb-setting');
   if (!b) return;
-  const on = thumbChoice() === 'ja';
-  b.textContent = on ? 'YouTube-Vorschaubilder: an (ausschalten)' : 'YouTube-Vorschaubilder: aus (einschalten)';
+  const previews = thumbChoice() === 'ja';
+  const playing = state.youtubeEmbedActive;
+  const on = youtubeToolsOn();
+  const label = playing
+    ? (previews ? 'YouTube: an (Player und Vorschaubilder ausschalten)' : 'YouTube: an (Player stoppen)')
+    : (previews ? 'YouTube: an (Vorschaubilder ausschalten)' : 'YouTube: aus (Vorschaubilder einschalten)');
+  const compact = b.querySelector?.('[data-thumb-state]');
+  if (compact) { compact.textContent = on ? 'an' : 'aus'; b.setAttribute('aria-label', label); b.title = label; }
+  else b.textContent = label;
   b.setAttribute('aria-pressed', on ? 'true' : 'false');
 }
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-thumbs]');
   if (b) { setThumbChoice(b.dataset.thumbs); return; }
-  if (e.target.closest('#thumb-setting')) setThumbChoice(thumbChoice() === 'ja' ? 'nein' : 'ja');
+  if (e.target.closest('#thumb-setting')) setThumbChoice(youtubeToolsOn() ? 'nein' : 'ja');
 });
 
 /* ---------- Vorschaubild unter Videolinks ---------- */
@@ -651,7 +737,7 @@ function roleLine(v) {
   if (!m) return shortBadge(v) ? `<p class="role-line">${shortBadge(v)}</p>` : '';
   if (m.role === 'original') {
     const n = (state.rel.byOriginal.get(v.id) || []).length;
-    return `<p class="role-line">${shortBadge(v)}<span class="badge kind">Original</span>${n ? ` <a href="#/video/${esc(v.id)}/reaktionen">${n} zugeordnete Reaktion${n === 1 ? '' : 'en'}</a>` : ''}</p>`;
+    return `<p class="role-line">${shortBadge(v)}<span class="badge kind">Original</span>${n ? ` <a class="rel-cta" href="#/video/${esc(v.id)}/reaktionen">${n} zugeordnete Reaktion${n === 1 ? '' : 'en'} ansehen <span aria-hidden="true">↓</span></a>` : ''}</p>`;
   }
   const origs = (state.rel.byReaction.get(v.id) || []).map(r => `<a href="#/video/${esc(r.originalVideoId)}">${esc(videoName(r.originalVideoId))}</a>`);
   return `<p class="role-line">${shortBadge(v)}<span class="badge kind">${esc(reactionTypeName(m.reactionType))}</span> von ${channelLink(m.channel)}${origs.length ? ` · bezieht sich auf: ${origs.join(', ')}` : ''}</p>`;
@@ -743,7 +829,7 @@ function ampelOverview(all) {
 }
 
 async function pageHome() {
-  const all = await Promise.all(state.index.videos.map(v => loadVideo(v.id).catch(() => ({ ...v, meta: {}, data: null }))));
+  const all = await loadOverview();
   all.sort(FactRelations.compareVideoRecency);
   /* Hauptübersicht: alle Videos außer Reaktionen; Reaktionen erscheinen bei ihrem Original.
      Videos ohne video.json gelten hier als normale Faktenchecks. */
@@ -770,7 +856,7 @@ async function pageHome() {
         <p class="meta">${claims.length} strukturierte Aussagen · ${claims.filter(c => c.status === 'Abgeschlossen').length} abgeschlossen${scope && scope.totalLegacyPoints ? ` · ${scope.totalLegacyPoints - scope.unmigratedLegacyPoints} von ${scope.totalLegacyPoints} Prüfpunkten des Erststands strukturiert` : ''}</p>`
         : '<p class="meta">Noch keine strukturierten Aussagen; Berichte als Text verfügbar.</p>'}
       ${rhetSummary(v, false)}
-      ${v.video?.role === 'original' ? `<p class="meta">${nReact ? `${nReact} zugeordnete Reaktion${nReact === 1 ? '' : 'en'} und weitere Faktenchecks` : 'Noch keine Reaktionen zugeordnet'}</p>` : ''}
+      ${v.video?.role === 'original' ? `<p class="meta${nReact ? ' rel-hint' : ''}">${nReact ? `${nReact} zugeordnete Reaktion${nReact === 1 ? '' : 'en'} und weitere Faktenchecks` : 'Noch keine Reaktionen zugeordnet'}</p>` : ''}
       <span class="more">Zum Faktencheck →</span>
     </a>`;
   };
@@ -935,38 +1021,8 @@ function claimCard(c, v, chapterTitles, linkedVideos, rhetList, counters) {
   const color = c.verdict ? `var(--v-${VKEY[c.verdict]})` : isUnverifiable(c) ? 'var(--s-nichtpruefbar)' : (c.status === 'In Bearbeitung' ? 'var(--s-bearbeitung)' : 'var(--s-offen)');
   const spk = id => (id && speakers[id] ? (speakers[id].name || 'Unbenannte Stimme ' + id) : id);
 
-  const occ = (c.occurrences || []).map(o => {
-    let who;
-    if (o.attributionStatus === 'Bestätigt') who = `<strong>${esc(spk(o.speakerId))}</strong> <span class="badge plain">Zuordnung bestätigt</span>`;
-    else if (o.attributionStatus === 'Plausibel') who = `vermutlich <strong>${esc(spk(o.candidateSpeakerId))}</strong> <span class="badge plain">Zuordnung plausibel, nicht bestätigt</span>`;
-    else who = `<span class="badge plain">Sprecher ungeklärt</span>`;
-    const url = videoTimeUrl(d.scope.videoUrl, o.startSeconds);
-    const hist = (o.timeHistory || []).map(h => `<li>${hms(h.startSeconds)}–${hms(h.endSeconds)} (${esc(h.precision)}): ${esc(h.basis)}</li>`).join('');
-    return `<div class="occ">
-      <div class="occ-top">${url ? extLink(url, `<span class="time">${hms(o.startSeconds)}–${hms(o.endSeconds)}</span>`) : `<span class="time">${hms(o.startSeconds)}–${hms(o.endSeconds)}</span>`}
-        <span class="badge plain">Zeit ${esc(o.precision)}</span>${who}<span class="badge plain">${esc(o.role)} (${esc(o.roleStatus)})</span></div>
-      <dl class="kv">
-        ${o.note ? `<dt>Hinweis</dt><dd>${esc(o.note)}</dd>` : ''}
-        <dt>Sprecherzuordnung</dt><dd>${esc(o.attributionBasis)}</dd>
-        <dt>Aussagebezug</dt><dd>${esc(o.roleBasis)}</dd>
-        <dt>Zeitgrundlage</dt><dd>${esc(o.timeBasis)}</dd>
-        ${o.legacySpeaker ? `<dt>Frühere Angabe</dt><dd>${esc(o.legacySpeaker)}</dd>` : ''}
-        ${hist ? `<dt>Frühere Fundstellen</dt><dd><ul class="questions">${hist}</ul></dd>` : ''}
-      </dl></div>`;
-  }).join('');
-
-  const srcs = (c.sourceRefs || []).map(r => {
-    const s = sources[r.sourceId];
-    if (!s) return `<li><span class="src-title">${esc(r.sourceId)}</span><div class="src-note">${esc(r.note)}</div></li>`;
-    return `<li><div class="src-title">${extLink(s.url, esc(s.title))}</div>
-      <div class="src-meta">${esc(s.details)} · abgerufen ${esc(deDate(s.accessedOn))}</div>
-      <div class="src-meta">Zugriff: ${esc(s.accessBasis)}</div>
-      ${r.note ? `<div class="src-note">Bezug: ${esc(r.note)}</div>` : ''}</li>`;
-  }).join('');
-
-  const rel = (c.relations || []).map(r => `<li>${esc(r.type)} <a href="#/video/${esc(v.id)}/aussage/${esc(r.claimId)}">${esc(r.claimId.replace(v.id + '-', ''))}</a>: ${esc(r.note)}</li>`).join('');
-  const q = (c.openQuestions || []).map(x => `<li>${esc(x)}</li>`).join('');
-  const research = researchBlock(c);
+  const firstTime = (c.occurrences || []).find(o => videoAtHref(v, o.startSeconds));
+  const firstHref = firstTime && videoAtHref(v, firstTime.startSeconds);
   const chapter = chapterTitles[c.chapter];
   const xlinks = (state.rel?.byClaim.get(c.id) || []).map(({ relation: r, link: l }) => {
     const cmp = linkedVideos ? linkView(r, l, linkedVideos).cmp : { state: 'kein_vergleich' };
@@ -976,6 +1032,60 @@ function claimCard(c, v, chapterTitles, linkedVideos, rhetList, counters) {
     return { cmp, html: `<li>${stateBadge(cmp.state)} <a href="${esc(target)}">${esc(videoName(otherVideo))}${otherClaim ? ' · ' + esc(shortClaim(otherClaim, otherVideo)) : ''}</a> – ${esc(FactRelations.LINK_TYPES[l.type])}</li>` };
   });
   const hasConflict = xlinks.some(x => x.cmp.state === 'konflikt');
+
+  /* Inhalt der aufklappbaren Details erst beim Öffnen erzeugen (fillClaimBody): Lange Videos haben Hunderte Aussagen
+     mit je vielen Fundstellen und Quellen; zugeklappt würden sie nur Speicher und Aufbauzeit kosten. */
+  state.claimBodies.set(c.id, () => {
+    const occ = (c.occurrences || []).map(o => {
+      let who;
+      if (o.attributionStatus === 'Bestätigt') who = `<strong>${esc(spk(o.speakerId))}</strong> <span class="badge plain">Zuordnung bestätigt</span>`;
+      else if (o.attributionStatus === 'Plausibel') who = `vermutlich <strong>${esc(spk(o.candidateSpeakerId))}</strong> <span class="badge plain">Zuordnung plausibel, nicht bestätigt</span>`;
+      else who = `<span class="badge plain">Sprecher ungeklärt</span>`;
+      const here = videoAtHref(v, o.startSeconds);
+      const url = Number.isFinite(o.startSeconds) && o.startSeconds >= 0 ? videoTimeUrl(d.scope.videoUrl, o.startSeconds) : null;
+      const hist = (o.timeHistory || []).map(h => `<li>${hms(h.startSeconds)}–${hms(h.endSeconds)} (${esc(h.precision)}): ${esc(h.basis)}</li>`).join('');
+      return `<div class="occ">
+        <div class="occ-top">${here ? `<a class="time" href="${esc(here)}" aria-label="Fundstelle bei ${hms(o.startSeconds)} im Seitenplayer öffnen">▶ ${hms(o.startSeconds)}–${hms(o.endSeconds)}</a>` : (url ? `<span class="time">${hms(o.startSeconds)}–${hms(o.endSeconds)}</span>` : '<span class="time">Ohne Zeitmarke</span>')}
+          ${url ? extLink(url, 'Auf YouTube ansehen') : ''}
+          <span class="badge plain">Zeit ${esc(o.precision)}</span>${who}<span class="badge plain">${esc(o.role)} (${esc(o.roleStatus)})</span></div>
+        <dl class="kv">
+          ${o.note ? `<dt>Hinweis</dt><dd>${esc(o.note)}</dd>` : ''}
+          <dt>Sprecherzuordnung</dt><dd>${esc(o.attributionBasis)}</dd>
+          <dt>Aussagebezug</dt><dd>${esc(o.roleBasis)}</dd>
+          <dt>Zeitgrundlage</dt><dd>${esc(o.timeBasis)}</dd>
+          ${o.legacySpeaker ? `<dt>Frühere Angabe</dt><dd>${esc(o.legacySpeaker)}</dd>` : ''}
+          ${hist ? `<dt>Frühere Fundstellen</dt><dd><ul class="questions">${hist}</ul></dd>` : ''}
+        </dl></div>`;
+    }).join('');
+
+    const srcs = (c.sourceRefs || []).map(r => {
+      const s = sources[r.sourceId];
+      if (!s) return `<li><span class="src-title">${esc(r.sourceId)}</span><div class="src-note">${esc(r.note)}</div></li>`;
+      return `<li><div class="src-title">${extLink(s.url, esc(s.title))}</div>
+        <div class="src-meta">${esc(s.details)} · abgerufen ${esc(deDate(s.accessedOn))}</div>
+        <div class="src-meta">Zugriff: ${esc(s.accessBasis)}</div>
+        ${r.note ? `<div class="src-note">Bezug: ${esc(r.note)}</div>` : ''}</li>`;
+    }).join('');
+
+    const rel = (c.relations || []).map(r => `<li>${esc(r.type)} <a href="#/video/${esc(v.id)}/aussage/${esc(r.claimId)}">${esc(r.claimId.replace(v.id + '-', ''))}</a>: ${esc(r.note)}</li>`).join('');
+    const q = (c.openQuestions || []).map(x => `<li>${esc(x)}</li>`).join('');
+    const research = researchBlock(c);
+    return `      <div class="claim-body">
+        <div><h4>Grundlage der Bewertung</h4><p class="small" style="color:var(--text-2)">${esc(c.assessmentBasis)}</p></div>
+        <div><h4>Fundstellen im Video (${(c.occurrences || []).length})</h4>${occ}</div>
+        <div><h4>Quellen</h4>${srcs ? `<ul class="sources">${srcs}</ul>` : '<p class="small">Dieser Aussage sind keine Sachquellen zugeordnet.</p>'}</div>
+        ${q ? `<div><h4>${isUnverifiable(c) ? 'Was für eine Prüfung fehlt' : 'Offene Fragen'}</h4><ul class="questions">${q}</ul></div>` : ''}
+        ${fiClaimBlock(c, v)}
+        ${research}
+        ${rel ? `<div><h4>Beziehungen</h4><ul class="questions">${rel}</ul></div>` : ''}
+        ${xlinks.length ? `<div><h4>Verknüpfte Aussagen in anderen Videos</h4><ul class="questions">${xlinks.map(x => x.html).join('')}</ul></div>` : ''}
+        <div><h4>Herkunft</h4><dl class="kv">
+          <dt>Erfassung</dt><dd>${esc(c.migration?.changeType)}${c.legacyId ? ' · früherer Prüfpunkt ' + esc(c.legacyId) : ''}</dd>
+          <dt>Zuordnung</dt><dd>${esc(c.migration?.mapping)}</dd>
+          <dt>Bewertungsänderung</dt><dd>${esc(c.migration?.assessmentChange)}</dd>
+        </dl></div>
+      </div>`;
+  });
 
   return `<article class="claim" id="${esc(c.id)}">
     <div class="claim-head">
@@ -991,30 +1101,33 @@ function claimCard(c, v, chapterTitles, linkedVideos, rhetList, counters) {
         <div class="claim-desc-label">Prüfgegenstand – unsere Beschreibung, kein Zitat</div>
         <p class="claim-desc">${esc(c.description)}</p>
         <p class="claim-reason">${esc(c.reason)}</p>
+        ${firstHref ? `<a class="claim-watch" href="${esc(firstHref)}">▶ Im Seitenplayer ab ${shortTime(firstTime.startSeconds)}</a>` : ''}
         ${fiAttributionNotice(c)}
         ${rhetBlock(rhetList, v)}
         ${counterBlock(counters, false)}
       </div>
     </div>
-    <details>
+    <details data-claim-body="pending">
       <summary>Fundstellen, Quellen und Prüfgrundlage</summary>
-      <div class="claim-body">
-        <div><h4>Grundlage der Bewertung</h4><p class="small" style="color:var(--text-2)">${esc(c.assessmentBasis)}</p></div>
-        <div><h4>Fundstellen im Video (${(c.occurrences || []).length})</h4>${occ}</div>
-        <div><h4>Quellen</h4>${srcs ? `<ul class="sources">${srcs}</ul>` : '<p class="small">Dieser Aussage sind keine Sachquellen zugeordnet.</p>'}</div>
-        ${q ? `<div><h4>${isUnverifiable(c) ? 'Was für eine Prüfung fehlt' : 'Offene Fragen'}</h4><ul class="questions">${q}</ul></div>` : ''}
-        ${fiClaimBlock(c, v)}
-        ${research}
-        ${rel ? `<div><h4>Beziehungen</h4><ul class="questions">${rel}</ul></div>` : ''}
-        ${xlinks.length ? `<div><h4>Verknüpfte Aussagen in anderen Videos</h4><ul class="questions">${xlinks.map(x => x.html).join('')}</ul></div>` : ''}
-        <div><h4>Herkunft</h4><dl class="kv">
-          <dt>Erfassung</dt><dd>${esc(c.migration?.changeType)}${c.legacyId ? ' · früherer Prüfpunkt ' + esc(c.legacyId) : ''}</dd>
-          <dt>Zuordnung</dt><dd>${esc(c.migration?.mapping)}</dd>
-          <dt>Bewertungsänderung</dt><dd>${esc(c.migration?.assessmentChange)}</dd>
-        </dl></div>
-      </div>
     </details>
   </article>`;
+}
+
+/* Details einer Aussagekarte beim ersten Öffnen füllen. Gibt den Inhalt als HTML zurück (auch für die Textsuche). */
+function claimBodyHtml(id) {
+  const make = state.claimBodies.get(id);
+  return make ? make() : '';
+}
+function fillClaimBody(details) {
+  if (!details || details.dataset.claimBody !== 'pending') return;
+  details.dataset.claimBody = 'done';
+  details.insertAdjacentHTML('beforeend', claimBodyHtml(details.closest('.claim')?.id));
+}
+/* Text der zugeklappten Details für die Suche, ohne sie ins Dokument einzufügen. */
+function claimBodyText(id) {
+  const t = document.createElement('template');
+  t.innerHTML = claimBodyHtml(id);
+  return t.content.textContent;
 }
 
 /* Recherchedokumentation (optional, docs/AGENTEN_RECHERCHE.md): tatsächlich durchgeführte Durchgänge,
@@ -1063,29 +1176,98 @@ function videoCrumbs(v) {
   return `<nav class="crumbs" aria-label="Brotkrumen"><a href="#/">Faktenchecks</a> / ${origs.length ? origs.join(' · ') + ' / ' : ''}<span aria-current="page">${esc(crumbTitle(v.id, v))}</span></nav>`;
 }
 
+/* Editorial text is plain text, and featured items reference existing claims rather than copying verdicts. */
+function videoOverview(v) {
+  const claims = v.data?.claims || [];
+  const text = v.meta['Kurzüberblick'] || (v.intro || '').split(/\r?\n\s*\r?\n/)
+    .map(s => stripMd(s.replace(/\s+/g, ' ')).trim())
+    .find(s => s.length > 50 && !/^(?:[#*\[>-]|Stand\s*:|Status\s*:)/i.test(s));
+  const clean = String(text || '').trim();
+  const sentences = clean.match(/[^.!?]+[.!?](?=\s|$)/g) || [];
+  let intro = clean.length <= 380 ? clean : '';
+  if (!intro) for (const s of sentences) {
+    if ((intro + s).length > 380) break;
+    intro += s;
+  }
+  if (clean && !intro) intro = clean.slice(0, 377).replace(/\s+\S*$/, '') + '…';
+  const named = role => [...new Set((v.data?.speakers || []).filter(s => role.test(s.videoRole || '') && !/plausibel|vermutet|kandidat/i.test(s.videoRole) && s.name).map(s => s.name))].slice(0, 3).join(', ');
+  const host = v.meta.Moderation || named(/\b(?:Moderation|Moderator(?:in)?|Gastgeber(?:in)?|Host|Interviewer(?:in)?)\b/i);
+  const guest = v.meta.Gast || named(/^(?:Interviewgast|Gast)\b/i);
+  const explicit = (v.meta.Kernaussagen || '').split(',').map(x => x.trim()).filter(Boolean);
+  const distinct = list => [...new Map(list.map(c => [c.id, c])).values()];
+  let picks = distinct(explicit.map(key => claims.find(c => c.id === key || c.id === v.id + '-' + key)).filter(Boolean));
+  if (!picks.length) {
+    const eligible = claims.filter(c => c.description && c.verdict && c.verdict !== 'Meinung / Prognose' && c.sourceRefs?.length &&
+      !['Zitierte Person', 'Ungeklärt'].includes(c.attribution?.statementBy) && c.attribution?.creatorStance !== 'Distanziert');
+    const chapters = new Set();
+    picks = eligible.filter(c => {
+      if (chapters.has(c.chapter)) return false;
+      chapters.add(c.chapter);
+      return true;
+    }).slice(0, 3);
+    if (picks.length < 3) picks = distinct([...picks, ...eligible]);
+  }
+  if (!intro && !host && !guest && !picks.length) return '';
+  const items = picks.slice(0, 3).map(c => {
+    const desc = c.description.length > 170 ? c.description.slice(0, 167).replace(/\s+\S*$/, '') + '…' : c.description;
+    const first = (c.occurrences || []).find(o => videoAtHref(v, o.startSeconds));
+    const to = first && videoAtHref(v, first.startSeconds);
+    const label = 'overview-' + esc(c.id);
+    return `<li><p id="${label}-claim">${esc(desc)}</p><div class="video-overview-links">
+      <a id="${label}-proof" aria-labelledby="${label}-proof ${label}-claim" href="#/video/${esc(v.id)}/aussage/${esc(c.id)}">Prüfung und Belege</a>
+      ${to ? `<a href="${esc(to)}">▶ Stelle bei ${shortTime(first.startSeconds)}</a>` : ''}
+    </div></li>`;
+  }).join('');
+  return `<section class="video-overview" aria-labelledby="video-overview-title">
+    <h2 id="video-overview-title">Kurzüberblick</h2>
+    ${intro ? `<p class="video-overview-intro">${esc(intro)}</p>` : ''}
+    ${host || guest ? `<dl class="video-overview-roles">
+      ${host ? `<div><dt>Moderation</dt><dd>${esc(host)}</dd></div>` : ''}
+      ${guest ? `<div><dt>Gast</dt><dd>${esc(guest)}</dd></div>` : ''}
+    </dl>` : ''}
+    ${items ? `<h3>${explicit.length ? 'Zentrale Aussagen' : 'Ausgewählte Aussagen'}</h3><ul class="video-overview-claims">${items}</ul>` : ''}
+  </section>`;
+}
+
+/* Reiter „Reaktionen“ mit Zählerblase; vorhandene Reaktionen hervorgehoben, damit man sie bemerkt. */
+function relTabLabel(n) {
+  return `Reaktionen <span class="tab-count${n ? ' has' : ''}">${n}</span>`;
+}
+
+function shortTime(sec) { return hms(sec).replace(/^00:/, ''); }
+
 function videoHeader(v, tab) {
   const scope = v.data?.scope;
+  const youtubeUrl = scope?.videoUrl || v.video?.videoUrl;
+  const playerPath = v.data && FactSync.youtubeId(youtubeUrl) ? `#/video/${esc(v.id)}/video` : null;
+  const playPath = playerPath && tab !== 'video' ? playerPath + '/start' : null;
+  const preview = playPath ? thumbImg(v.id, youtubeUrl, 'video-preview-img') : '';
+  const playbackTip = 'Startet den YouTube-Player (youtube-nocookie.com) direkt neben dem Faktencheck. Dabei werden Daten an YouTube übertragen.';
   const tabs = [
     v.data ? ['aussagen', `#/video/${v.id}`, 'Aussagen'] : null,
-    v.data && FactSync.youtubeId(scope?.videoUrl) ? ['video', `#/video/${v.id}/video`, 'Video mit Faktencheck'] : null,
+    playerPath ? ['video', playerPath, 'Video mit Faktencheck'] : null,
     ['berichte', `#/video/${v.id}/bericht/README.md`, 'Berichte'],
-    v.video?.role === 'original' ? ['reaktionen', `#/video/${v.id}/reaktionen`, `Reaktionen (${(state.rel.byOriginal.get(v.id) || []).length})`] : null,
+    v.video?.role === 'original' ? ['reaktionen', `#/video/${v.id}/reaktionen`, relTabLabel((state.rel.byOriginal.get(v.id) || []).length)] : null,
     v.video?.role === 'reaction' ? ['reaktionen', `#/video/${v.id}/reaktionen`, 'Bezug zum Original'] : null,
   ].filter(Boolean);
   return `${videoCrumbs(v)}
   <header class="video-head">
     <h1>${esc(v.title)}</h1>
+    ${tab !== 'video' ? videoOverview(v) : ''}
     ${roleLine(v)}
     ${typeof videoTopicLine === 'function' ? videoTopicLine(v.id) : ''}
     ${fiHeader(v)}
     ${v.video?.workStatus === 'Abgeschlossen' ? `<p class="meta"><strong>${esc(reviewLabel(v))}</strong> · Darstellung: ${esc(FactRhetoric.reviewState(v.rhet).status)}</p>` : ''}
     <ul class="facts">${videoFacts(v, true)}</ul>
+    ${preview ? `<a class="video-preview" href="${playPath}" aria-label="Video mit Faktencheck hier abspielen" data-tip="${playbackTip}">${preview}<span class="video-preview-play" aria-hidden="true">▶</span></a>` : ''}
     <div class="btn-row">
-      ${tabs.some(t => t[0] === 'video') && tab !== 'video' ? `<a class="btn" href="#/video/${esc(v.id)}/video/start" data-tip="Startet den YouTube-Player (youtube-nocookie.com) direkt neben dem Faktencheck. Dabei werden Daten an YouTube übertragen.">▶ Video mit Faktencheck hier abspielen</a>` : ''}
-      ${(scope?.videoUrl || v.video?.videoUrl) ? extLink(scope?.videoUrl || v.video.videoUrl, `<span class="btn ghost">${v.video?.role === 'reaction' ? 'Video' : 'Originalvideo'} auf YouTube</span>`) : ''}
+      ${playPath ? `<a class="btn" href="${playPath}" data-tip="${playbackTip}">▶ Video mit Faktencheck hier abspielen</a>` : ''}
+      ${youtubeUrl ? extLink(youtubeUrl, `<span class="btn">${v.video?.playbackUrl ? 'Musikvideo' : v.video?.role === 'reaction' ? 'Video' : 'Originalvideo'} auf YouTube</span>`) : ''}
       <a class="btn ghost" href="${esc(blobUrl('faktenchecks/' + v.id))}" rel="noopener noreferrer" target="_blank">Daten auf GitHub</a>
+      <button type="button" class="btn ghost" data-share-video="${esc(v.id)}" data-tip="Kopiert einen Link mit Titel und Kurzbeschreibung für Messenger und soziale Netzwerke">Link teilen</button>
     </div>
-    ${tabs.some(t => t[0] === 'video') && tab !== 'video' ? '<p class="small btn-note">Der Knopf „hier abspielen“ lädt den YouTube-Player im erweiterten Datenschutzmodus; dabei werden Daten wie deine IP-Adresse an YouTube (Google) übertragen.</p>' : ''}
+    <p class="small share-status" role="status" aria-live="polite"></p>
+    ${playPath ? '<p class="small btn-note">„Hier abspielen“ lädt den YouTube-Player im erweiterten Datenschutzmodus; dabei werden Daten wie deine IP-Adresse an YouTube (Google) übertragen.</p>' : ''}
   </header>
   <nav class="tabs" aria-label="Ansicht">${tabs.map(t => `<a href="${esc(t[1])}"${t[0] === tab ? ' aria-current="page"' : ''}>${t[2]}</a>`).join('')}</nav>`;
 }
@@ -1093,6 +1275,7 @@ function videoHeader(v, tab) {
 async function pageVideo(id, focusClaim) {
   const v = await loadVideo(id);
   if (!v.data) { location.replace(`#/video/${id}/bericht/README.md`); return; }
+  state.claimBodies.clear();
   const d = v.data, s = v.stats, scope = d.scope;
   const titles = chapterTitlesFor(v);
   await fillChapterTitles(v, titles);
@@ -1131,7 +1314,7 @@ async function pageVideo(id, focusClaim) {
           <div style="margin-top:16px">
             <h2>Verteilung aller erfassten Aussagen</h2>
             <p class="small">Hier zählen auch zitierte, hinterfragte und zurückgewiesene Aussagen mit.</p>
-            ${distribution(d.claims)}
+            ${distribution(d.claims, 'claims')}
           </div>
           <div style="margin-top:16px">${rhetSummary(v, true)}</div>
         </section>
@@ -1178,6 +1361,21 @@ async function pageVideo(id, focusClaim) {
   if (frs) frs.addEventListener('change', () => { setRhetShown(frs.checked); if (!frs.checked && fr) fr.value = ''; apply(); });
   const cards = [...document.querySelectorAll('#claims .claim')];
   const byId = Object.fromEntries(d.claims.map(c => [c.id, c]));
+  /* Die Suche findet auch Text aus noch nicht geöffneten Details (Quellen, Fundstellen, Prüfgrundlage). */
+  const searchText = new Map();
+  const textOf = el => {
+    if (!searchText.has(el.id)) {
+      const body = el.querySelector(':scope > details[data-claim-body="pending"]') ? claimBodyText(el.id) : '';
+      searchText.set(el.id, (el.textContent + ' ' + body).toLowerCase());
+    }
+    return searchText.get(el.id);
+  };
+  const claimsEl = document.getElementById('claims');
+  claimsEl.addEventListener('toggle', e => { if (e.target.open) fillClaimBody(e.target); }, true);
+  claimsEl.addEventListener('click', e => {
+    const sum = e.target.closest('summary');
+    if (sum && sum.parentElement?.dataset.claimBody === 'pending') fillClaimBody(sum.parentElement);
+  });
   const apply = () => {
     const term = q.value.trim().toLowerCase();
     let n = 0;
@@ -1186,12 +1384,13 @@ async function pageVideo(id, focusClaim) {
       const rl = rhetByClaim.get(c.id) || [];
       const okR = !fr || !fr.value || (fr.value === '*' ? rl.length > 0 : rl.some(a => a.feature === fr.value));
       const ok = (!fv.value || bucketOf(c) === fv.value) && (!fc.value || String(c.chapter) === fc.value) && okR &&
-        (!term || el.textContent.toLowerCase().includes(term));
+        (!term || textOf(el).includes(term));
       el.hidden = !ok; if (ok) n++;
     }
     document.getElementById('count').textContent = n === cards.length ? `${n} Aussagen` : `${n} von ${cards.length} Aussagen`;
   };
   [q, fv, fc, fr].filter(Boolean).forEach(el => el.addEventListener('input', apply));
+  bindVerdictLegend(main(), fv, cards, document.getElementById('count'));
   document.querySelectorAll('[data-rhet-filter]').forEach(b => b.addEventListener('click', () => {
     if (!fr) return;
     fr.value = fr.value === b.dataset.rhetFilter ? '' : b.dataset.rhetFilter;
@@ -1205,8 +1404,14 @@ async function pageVideo(id, focusClaim) {
     const el = document.getElementById(focusClaim);
     if (el) {
       el.classList.add('highlight');
-      el.querySelector(':scope > details').open = true;
-      requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }));
+      const details = el.querySelector(':scope > details');
+      fillClaimBody(details);
+      details.open = true;
+      requestAnimationFrame(() => {
+        if (!el.isConnected) return;
+        details.querySelector(':scope > summary').focus({ preventScroll: true });
+        el.scrollIntoView({ block: 'start' });
+      });
     }
   } else {
     window.scrollTo(0, 0);
@@ -1249,7 +1454,7 @@ async function pageReport(id, file, anchor = '', hash = location.hash, rjump = n
 
   const src = await getText(v.id + '/' + file);
   if (hash !== location.hash) return false;
-  const html = renderMarkdown(src, { videoId: v.id, file, files: v.files });
+  const html = renderMarkdown(src, { videoId: v.id, video: v, file, files: v.files });
   setPage(`<div class="wrap">
     ${videoHeader(v, 'berichte')}
     <div class="report-layout">
@@ -1273,16 +1478,19 @@ async function pageRelations(id) {
   const v = await loadVideo(id);
   if (!v.video) { location.replace(`#/video/${id}`); return; }
   const html = await relationsSection(v);
+  /* Kommt man von einer Ansicht desselben Videos (gleicher Kopf), bleibt die Position, damit der Sprung zum
+     Abschnitt von dort aus sichtbar weich nach unten gleitet (revealRelations). */
+  const same = main()?.querySelector('[data-share-video]')?.dataset.shareVideo === id;
   setPage(`<div class="wrap">
     ${videoHeader(v, 'reaktionen')}
     ${html}
   </div>`, 'start');
   document.title = (v.video.role === 'original' ? 'Reaktionen: ' : 'Bezug zum Original: ') + v.title + ' – Politik4M3 Faktencheck';
-  window.scrollTo(0, 0);
+  if (!same) window.scrollTo(0, 0);
 }
 
 async function pageMethod() {
-  const all = await Promise.all(state.index.videos.map(v => loadVideo(v.id).catch(() => ({ ...v, meta: {}, data: null }))));
+  const all = await loadOverview();
   setPage(`<div class="wrap">
     <nav class="crumbs" aria-label="Brotkrumen"><a href="#/">Faktenchecks</a> / Methodik</nav>
     <header class="video-head"><h1>So prüfen wir</h1>
@@ -1439,7 +1647,7 @@ async function pageVerlauf() {
 
 /* Rangliste: Videos nach ihrem berechneten Faktenindex, gute oben (site/rangliste.js, docs/RANGLISTE.md). */
 async function pageRangliste(view = 'videos', channel = '') {
-  const all = await Promise.all(state.index.videos.map(v => loadVideo(v.id).catch(() => ({ ...v, meta: {}, data: null }))));
+  const all = await loadOverview();
   setPage(FactRanking.renderPage(all, {
     view, channel,
     roleKey: v => v.video?.role || '',
@@ -1518,13 +1726,71 @@ function showReportAnchor(anchor, jump) {
 
 async function route() {
   const hash = location.hash;
+  const first = !state.routed;
+  state.routed = true;
   const fresh = j => (j && Date.now() - j.at < 2000 ? j : null);
   const jump = fresh(state.tabJump), rjump = fresh(state.reportJump);
   state.tabJump = null; state.reportJump = null;
   const anchored = await routePage(hash, rjump);
+  /* Fertig gezeichnete Ansicht kennzeichnen (für Browsertests und Hilfsmittel; ohne Wirkung auf die Darstellung). */
+  if (hash === location.hash && document.documentElement) document.documentElement.dataset.route = hash;
   if (hash !== location.hash || anchored) return;
+  const rel = isRelationsHash(hash);
   if (jump) keepTabsInView(jump);
   else if (rjump) showReportStart(rjump);
+  else if (rel) revealRelations(!first);
+  else if (!first) focusNewPage();
+  if (rel) flashRelations();
+}
+
+/* Reaktionen: Der Videokopf ist lang, der Abschnitt steht darunter. Ohne Sprung merkt man nach dem Klick auf
+   „… zugeordnete Reaktionen“ nicht, dass sich etwas geändert hat. Daher die Reiterleiste unter die Kopfleiste
+   scrollen (weich, außer bei reduzierter Bewegung oder beim ersten Aufruf) und den Abschnitt kurz hervorheben.
+   Ein Reiterklick behält dagegen seine Position (keepTabsInView), der Abschnitt steht dann direkt darunter. */
+function isRelationsHash(hash) { return /^#\/video\/[^/]+\/reaktionen$/.test(hash || ''); }
+function relationsSectionEl() { return main()?.querySelector('#reaktionen, #bezuege'); }
+function revealRelations(smooth) {
+  const sec = relationsSectionEl();
+  if (!sec) return;
+  const t = main().querySelector('.tabs') || sec;
+  const bar = document.querySelector('.topbar');
+  const y = Math.max(0, window.scrollY + t.getBoundingClientRect().top - (bar ? bar.getBoundingClientRect().height : 0) - 8);
+  const calm = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: y, behavior: smooth && !calm ? 'smooth' : 'auto' });
+  if (!smooth) return;
+  const h = sec.querySelector('h2');
+  if (h) { if (!h.hasAttribute('tabindex')) h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+}
+function flashRelations() {
+  const sec = relationsSectionEl();
+  if (!sec) return;
+  sec.classList.remove('flash');
+  void sec.offsetWidth; /* Animation neu starten */
+  sec.classList.add('flash');
+  clearTimeout(state.flashTimer);
+  state.flashTimer = setTimeout(() => sec.classList.remove('flash'), 2000);
+}
+/* Erneuter Klick auf einen Reaktionen-Link der schon offenen Ansicht: kein hashchange, also selbst hinscrollen. */
+if (typeof document !== 'undefined') document.addEventListener('click', e => {
+  if (e.defaultPrevented || e.button !== 0 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const a = e.target.closest?.('a[href]');
+  if (!a || a.getAttribute('href') !== location.hash || !isRelationsHash(location.hash)) return;
+  e.preventDefault();
+  revealRelations(true);
+  flashRelations();
+});
+
+/* Nach einem Seitenwechsel die Hauptüberschrift fokussieren, damit Screenreader und Tastatur auf der neuen Seite
+   beginnen. Nur wenn der Fokus nicht schon sinnvoll im Inhalt liegt (z. B. auf einer gezielt geöffneten Aussage oder
+   einem Filter) und nicht beim ersten Aufruf der Seite. Verschiebt die Scrollposition nicht. */
+function focusNewPage() {
+  const content = main();
+  const active = document.activeElement;
+  if (content && active && active !== document.body && active.isConnected && content.contains(active)) return;
+  const h1 = content?.querySelector('h1');
+  if (!h1) return;
+  if (!h1.hasAttribute('tabindex')) h1.setAttribute('tabindex', '-1');
+  h1.focus({ preventScroll: true });
 }
 
 async function routePage(hash = location.hash, rjump = null) {
@@ -1533,6 +1799,10 @@ async function routePage(hash = location.hash, rjump = null) {
   const parts = h.split('/');
   if (state.cleanup) { try { state.cleanup(); } catch (e) { console.error(e); } state.cleanup = null; }
   try {
+    if (parts[0].split('#')[0] === 'hilfe' && window.FactPortalTools) {
+      await window.FactPortalTools.helpPage(parts[0].split('#')[1] || '', hash, setPage);
+      return;
+    }
     if (!state.index) {
       state.index = await getJson('index.json');
       const b = document.getElementById('build-info');
@@ -1554,7 +1824,10 @@ async function routePage(hash = location.hash, rjump = null) {
     if (hash !== location.hash) return;
     if (report) return await pageReport(report.id, report.file, report.anchor, hash, rjump);
     if (parts[0] === 'video' && parts[1]) {
-      if (parts[2] === 'video') return await pageVideoSync(parts[1], { autostart: parts[3] === 'start' });
+      if (parts[2] === 'video') return await pageVideoSync(parts[1], {
+        autostart: parts[3] === 'start',
+        startAt: parts[3] === 'zeit' && /^\d{1,7}$/.test(parts[4] || '') && parts.length === 5 ? Number(parts[4]) : null
+      });
       if (parts[2] === 'reaktionen') return await pageRelations(parts[1]);
       if (parts[2] === 'aussage') return await pageVideo(parts[1], parts[3]);
       return await pageVideo(parts[1]);
@@ -1582,6 +1855,30 @@ async function routePage(hash = location.hash, rjump = null) {
   }
 }
 
+/* Link teilen: Die Einstiegsseite video/<ID>/ (scripts/build-site.js) trägt Titel und Beschreibung für die Vorschau in
+   Messengern und leitet zur Videoseite weiter. Auf dem Handy öffnet sich das Teilen-Menü, sonst wird der Link kopiert. */
+function shareUrl(id) {
+  return new URL('video/' + encodeURIComponent(id) + '/', location.href.split('#')[0]).href;
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest?.('[data-share-video]');
+  if (!b) return;
+  const id = b.dataset.shareVideo;
+  const url = shareUrl(id);
+  const status = b.closest('.video-head')?.querySelector('.share-status');
+  const say = html => { if (status) status.innerHTML = html; };
+  const title = entryOf(id)?.title || document.title;
+  if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+    try { await navigator.share({ title, url }); return; } catch (err) { if (err?.name === 'AbortError') return; }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    say(`Link kopiert: <a href="${esc(url)}">${esc(url)}</a>`);
+  } catch (_) {
+    say(`Diesen Link kannst du teilen: <a href="${esc(url)}">${esc(url)}</a>`);
+  }
+});
+
 /* Der Inhaltssprung darf den Hash der aktuellen Ansicht nicht überschreiben. */
 document.querySelector('a.skip[href="#inhalt"]')?.addEventListener('click', e => {
   if (e.defaultPrevented || e.button !== 0 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
@@ -1593,7 +1890,7 @@ document.querySelector('a.skip[href="#inhalt"]')?.addEventListener('click', e =>
 });
 
 window.addEventListener('hashchange', route);
-document.addEventListener('DOMContentLoaded', route);
+document.addEventListener('DOMContentLoaded', () => { updateThumbSetting(); route(); });
 
 /* Dropdown „weitere Faktenchecks“ am Titel. Mit Maus öffnet es per Hover (CSS);
    auf Touchgeräten und per Tastatur über den Pfeil-Knopf. Ein Klick auf den Titel führt zur Startseite. */

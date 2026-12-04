@@ -111,7 +111,9 @@ function vcRhetFlags(list) {
 }
 
 async function pageVideoSync(id, opts = {}) {
+  const hash = location.hash;
   const v = await loadVideo(id);
+  if (hash !== location.hash) return;
   const d = v.data;
   const ytId = d ? FactSync.youtubeId(d.scope.videoUrl) : null;
   if (!d || !ytId || (d.scope.videoId && d.scope.videoId !== ytId)) { location.replace(`#/video/${id}`); return; }
@@ -125,6 +127,7 @@ async function pageVideoSync(id, opts = {}) {
     /* Belegte Gegenaussagen aus anderen geprüften Videos (nur bei kritischen Aussagen). */
     counterOf: await counterContext(v)
   };
+  if (hash !== location.hash) return;
   const rhetFlags = id => vcRhetFlags(ctx.rhet.get(id) || []);
   const timeline = FactSync.buildTimeline(d.claims, { durationSeconds: d.scope.durationSeconds });
   const occOf = e => (byClaim[e.claimId].occurrences || [])[e.index - 1];
@@ -142,6 +145,7 @@ async function pageVideoSync(id, opts = {}) {
     ${d.scope.kind === 'Teilbestand' && !researchDone(d.scope) ? `<p class="notice warn"><strong>Teilbestand:</strong> Nur ein Teil der Aussagen dieses Videos ist strukturiert geprüft. Stellen ohne Eintrag sind nicht automatisch unproblematisch.</p>` : ''}
   </div>
   <section class="vc" id="vc" data-layout="${prefs.layout === 'stack' ? 'stack' : 'side'}" data-format="${FactRelations.isShort(v.video, d.scope.videoUrl) ? 'short' : 'video'}" aria-label="Video mit Faktencheck">
+    <div class="portal-dialog-head vc-expanded-head"><h2>Video mit Faktencheck</h2><button type="button" class="portal-tool-button vc-close" id="vc-close" aria-label="Schließen" title="Großansicht schließen" data-portal-close>×</button></div>
     <div class="vc-shell">
       <div class="vc-toolbar">
         <div class="seg" role="group" aria-label="Anordnung von Video und Aussagen">
@@ -151,14 +155,13 @@ async function pageVideoSync(id, opts = {}) {
         <label class="vc-check"><input type="checkbox" id="vc-auto"${prefs.autoscroll ? ' checked' : ''}> Liste automatisch mitscrollen</label>
         <button type="button" class="btn ghost" id="vc-hold" aria-pressed="false" disabled title="Hält die Hervorhebung an, z. B. während einer Werbung">⏸ Synchronisierung anhalten</button>
         <button type="button" class="btn ghost vc-expand" id="vc-expand" aria-haspopup="dialog">⛶ Großansicht</button>
-        <button type="button" class="btn ghost vc-close" id="vc-close">✕ Großansicht schließen</button>
       </div>
       <div class="vc-grid">
         <div class="vc-player-col">
           <div class="vc-frame" id="vc-frame">
             <div class="vc-consent" id="vc-consent">
               <h2>Originalvideo einbetten?</h2>
-              <p>Erst nach deinem Klick wird der Player von YouTube geladen. Dabei stellt dein Browser eine Verbindung zu YouTube (Google) her; übertragen werden mindestens deine IP-Adresse und technische Gerätedaten, und YouTube kann Cookies oder ähnliche Speicher nutzen. Wir verwenden den erweiterten Datenschutzmodus (youtube-nocookie.com), der das nach Angaben von YouTube einschränkt, aber nicht ausschließt. Bis dahin lädt diese Seite nichts von YouTube.</p>
+              <p>Erst nach deinem Klick wird der Player von YouTube geladen. Dabei stellt dein Browser eine Verbindung zu YouTube (Google) her; übertragen werden mindestens deine IP-Adresse und technische Gerätedaten, und YouTube kann Cookies oder ähnliche Speicher nutzen. Wir verwenden den erweiterten Datenschutzmodus (youtube-nocookie.com), der das nach Angaben von YouTube einschränkt, aber nicht ausschließt. Die Einstellung für YouTube-Vorschaubilder gilt unabhängig davon.</p>
               <p id="vc-pending" class="vc-pending" hidden></p>
               <div class="btn-row">
                 <button type="button" class="btn" id="vc-load">▶ Video laden</button>
@@ -177,7 +180,7 @@ async function pageVideoSync(id, opts = {}) {
           <section class="vc-overview" aria-labelledby="vc-dist-h">
             <h2 class="vc-list-head" id="vc-dist-h">Verteilung aller erfassten Aussagen</h2>
             <p class="small">${num(d.claims.length)} Aussagen insgesamt. Wiederholungen werden hier nur einmal gezählt; die Liste zeigt alle Fundstellen.</p>
-            ${distribution(d.claims)}
+            ${distribution(d.claims, 'vc-scroll')}
           </section>
           <h2 class="vc-list-head" id="vc-list-h">Fundstellen im Zeitverlauf <span class="muted">(${timeline.entries.length})</span></h2>
           <div class="filters vc-filters" role="search" aria-label="Fundstellen filtern">
@@ -228,12 +231,13 @@ async function pageVideoSync(id, opts = {}) {
       : shown === total ? `${num(total)} Fundstellen` : `${num(shown)} von ${num(total)} Fundstellen`;
     clear.disabled = !(search.value || verdict.value || chapter.value);
   };
-  const resetFilters = () => { search.value = verdict.value = chapter.value = ''; applyFilters(); };
+  const resetFilters = () => { search.value = verdict.value = chapter.value = ''; verdict.dispatchEvent(new Event('input', { bubbles: true })); };
   [search, verdict, chapter].forEach(el => el.addEventListener('input', applyFilters));
   clear.addEventListener('click', () => { resetFilters(); search.focus(); });
   applyFilters();
 
   let player = null, ready = false, pendingSeek = null, controller = null, lastUserScroll = 0, destroyed = false, expanded = false, lastFocus = null, autoplay = false;
+  bindVerdictLegend(vc, verdict, Object.values(itemEls), $('vc-result'), () => { lastUserScroll = Date.now(); });
 
   /* ---------- Layout und Großansicht ---------- */
   const setLayout = layout => {
@@ -257,7 +261,7 @@ async function pageVideoSync(id, opts = {}) {
     }
   };
   // Alles außerhalb des Dialogs ist während der Großansicht nicht erreichbar (auch nicht per Tab aus dem Player heraus).
-  const outside = () => [document.querySelector('.topbar'), document.querySelector('.footer'), document.querySelector('.skip'),
+  const outside = () => [document.querySelector('.topbar'), document.querySelector('.footer'), document.querySelector('.portal-tools'), document.querySelector('.skip'),
     ...[...vc.parentElement.children].filter(el => el !== vc)].filter(Boolean);
   const setOutsideInert = on => outside().forEach(el => { if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert'); });
   const setExpanded = on => {
@@ -362,34 +366,48 @@ async function pageVideoSync(id, opts = {}) {
   }
 
   /* ---------- Player ---------- */
+  let playerAttempt = null, playerReadyTimer = null;
+  function clearPlayerReadyTimer() {
+    if (playerReadyTimer !== null) clearTimeout(playerReadyTimer);
+    playerReadyTimer = null;
+  }
   function showFallback(message) {
-    ready = false;
     if (controller) { controller.setState('error'); }
+    teardownPlayer();
+    const fallbackTime = pendingSeek ?? opts.startAt;
     frame.innerHTML = `<div class="vc-consent vc-error" role="alert">
       <h2>Video kann hier nicht abgespielt werden</h2>
       <p>${esc(message)}</p>
-      <div class="btn-row">${extUrl ? extLink(extUrl, '<span class="btn">Video auf YouTube öffnen</span>') : ''}
+      <div class="btn-row">${extUrl ? extLink(videoAtHref(v, fallbackTime) ? videoTimeUrl(extUrl, fallbackTime) : extUrl, '<span class="btn">Video auf YouTube öffnen</span>') : ''}
         <button type="button" class="btn ghost" id="vc-retry">Erneut versuchen</button></div>
       <p class="small">Die Zeitmarken in der Liste öffnen auf Wunsch die jeweilige Stelle direkt auf YouTube („Stelle auf YouTube öffnen“ in den Details).</p>
     </div>`;
     timeEl.textContent = 'Playerfehler';
-    $('vc-retry').addEventListener('click', () => { teardownPlayer(); frame.innerHTML = '<div id="vc-yt"></div>'; startPlayer(); });
+    $('vc-retry').addEventListener('click', startPlayer);
   }
 
   function teardownPlayer() {
+    playerAttempt = null; // Späte Rückrufe nach Fehler, Wiederholung oder Navigation ignorieren.
+    clearPlayerReadyTimer();
     if (controller) { controller.destroy(); controller = null; }
     if (player && typeof player.destroy === 'function') { try { player.destroy(); } catch (e) { /* bereits entfernt */ } }
     player = null; ready = false;
+    setYouTubeEmbedActive(false);
     const h = $('vc-hold'); if (h) h.disabled = true;
   }
 
   async function startPlayer() {
+    if (destroyed || playerAttempt) return;
+    const attempt = {};
+    playerAttempt = attempt;
+    const isCurrent = () => !destroyed && playerAttempt === attempt && frame.isConnected;
+    setYouTubeEmbedActive(true);
     frame.innerHTML = '<div class="vc-loading" id="vc-yt" role="status">YouTube-Player wird geladen …</div>';
     timeEl.textContent = 'Player wird geladen …';
     let YT;
     try { YT = await loadYouTubeApi(); }
-    catch (err) { if (!destroyed) showFallback(err.message); return; }
-    if (destroyed) return;
+    catch (err) { if (isCurrent()) showFallback(err.message); return; }
+    if (!isCurrent()) return;
     const host = document.createElement('div');
     host.id = 'vc-yt';
     frame.replaceChildren(host);
@@ -400,6 +418,10 @@ async function pageVideoSync(id, opts = {}) {
       expectedDuration: d.scope.durationSeconds,
       onUpdate: render
     });
+    // Die IFrame-API kann geladen sein, obwohl die eingebettete Instanz nie antwortet.
+    playerReadyTimer = setTimeout(() => {
+      if (isCurrent()) showFallback('Der eingebettete YouTube-Player antwortet nicht.');
+    }, YT_TIMEOUT_MS);
     try {
       player = new YT.Player(host, {
         host: YT_HOST,
@@ -409,7 +431,8 @@ async function pageVideoSync(id, opts = {}) {
         playerVars: { playsinline: 1, rel: 0, enablejsapi: 1, origin: location.origin, start: pendingSeek != null ? Math.floor(pendingSeek) : 0 },
         events: {
           onReady: () => {
-            if (destroyed) return;
+            if (!isCurrent()) return;
+            clearPlayerReadyTimer();
             ready = true;
             $('vc-hold').disabled = false;
             const iframe = player.getIframe && player.getIframe();
@@ -418,8 +441,8 @@ async function pageVideoSync(id, opts = {}) {
             if (pendingSeek != null) { const t = pendingSeek; pendingSeek = null; player.seekTo(t, true); player.playVideo(); controller.markSeek(t); }
             else if (autoplay) player.playVideo();
           },
-          onStateChange: e => { if (controller) controller.setState(FactSync.stateName(e.data)); },
-          onError: e => showFallback(FactSync.errorText(e.data))
+          onStateChange: e => { if (isCurrent()) controller.setState(FactSync.stateName(e.data)); },
+          onError: e => { if (isCurrent()) showFallback(FactSync.errorText(e.data)); }
         }
       });
     } catch (err) {
@@ -455,6 +478,12 @@ async function pageVideoSync(id, opts = {}) {
   /* Knopf „Video mit Faktencheck hier abspielen“ auf der Detailseite: Der Klick dort ist die
      ausdrückliche Zustimmung (Hinweis steht am Knopf). Gilt nur für diesen Aufruf; die Adresse wird
      auf die normale Video-Ansicht zurückgesetzt, damit Neuladen nicht erneut automatisch startet. */
+  if (videoAtHref(v, opts.startAt)) {
+    seekTo({ start: opts.startAt });
+    // Auch im Alternativlink im Datenschutzhinweis dieselbe Fundstelle öffnen.
+    const fallback = $('vc-consent').querySelector('a');
+    if (fallback) fallback.href = videoTimeUrl(extUrl, opts.startAt);
+  }
   if (opts.autostart) {
     history.replaceState(null, '', `#/video/${id}/video`);
     autoplay = true;

@@ -542,6 +542,77 @@
           "note": "Die 90-Länder-Behauptung ist unabhängig überprüfbar und in Alfreds gesprochener Prüfung nicht einzeln behandelt; keine Gegenprüfung dieser Zahl durch Alfred behauptet."
         }
       ]
+    },
+    {
+      "id": "R0004",
+      "reactionVideoId": "BcNmM1FpkUI",
+      "originalVideoId": "zl7N0Yf9Iac",
+      "certainty": "Belegt",
+      "basis": "Das WELT-Nachgespräch nennt den Podcast, die Premierenfolge und beide Hosts und spielt erkennbare Passagen aus dem Original ein. Redaktionelle Einordnung desselben Medienhauses, kein unabhängiger Faktencheck.",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "change": "Kai: Originalbezug und konkrete Einspieler im YouTube-Player und der offiziellen Langfassung abgeglichen."
+        }
+      ],
+      "claimLinks": [
+        {
+          "id": "L0049",
+          "type": "gibt_wieder",
+          "originalClaimId": "zl7N0Yf9Iac-A0014",
+          "reactionClaimId": "BcNmM1FpkUI-A0006",
+          "reactionSeconds": 141,
+          "note": "WELT zeigt Weidels Selbstzuschreibung und stellt ihr eine Gegenposition gegenüber."
+        },
+        {
+          "id": "L0050",
+          "type": "gibt_wieder",
+          "originalClaimId": "zl7N0Yf9Iac-A0015",
+          "reactionClaimId": "BcNmM1FpkUI-A0007",
+          "reactionSeconds": 157,
+          "note": "Identischer Vorwurf aus dem Original; Schusters Widerspruch ist dokumentiert, aber kein unabhängiger Gegenbeweis für alle denkbaren informellen Vorgänge."
+        },
+        {
+          "id": "L0051",
+          "type": "gibt_wieder",
+          "originalClaimId": "zl7N0Yf9Iac-A0016",
+          "reactionClaimId": "BcNmM1FpkUI-A0024",
+          "reactionSeconds": 791,
+          "note": "Der Einspieler wiederholt eine Erwartung, keinen bereits gestellten Antrag."
+        },
+        {
+          "id": "L0052",
+          "type": "gibt_wieder",
+          "originalClaimId": "zl7N0Yf9Iac-A0017",
+          "reactionClaimId": "BcNmM1FpkUI-A0025",
+          "reactionSeconds": 802,
+          "note": "Der Einspieler wiederholt die behauptete Bundesratsmehrheit."
+        },
+        {
+          "id": "L0053",
+          "type": "ergaenzt",
+          "originalClaimId": "zl7N0Yf9Iac-A0019",
+          "reactionClaimId": "BcNmM1FpkUI-A0031",
+          "reactionSeconds": 929,
+          "note": "WELT bespricht operative Befugnisse; der Gesetzesstand am Sendetag wird gesondert nachgetragen."
+        },
+        {
+          "id": "L0054",
+          "type": "ergaenzt",
+          "originalClaimId": "zl7N0Yf9Iac-A0020",
+          "reactionClaimId": "BcNmM1FpkUI-A0032",
+          "reactionSeconds": 929,
+          "note": "Technische Datenänderung wird von der Rechtfertigung erfundener Beweise getrennt."
+        },
+        {
+          "id": "L0055",
+          "type": "gibt_wieder",
+          "originalClaimId": "zl7N0Yf9Iac-A0081",
+          "reactionClaimId": "BcNmM1FpkUI-A0026",
+          "reactionSeconds": 820,
+          "note": "Der Einspieler greift den eigenständigen Vorwurf einer geplanten oder tatsächlichen Datenverfälschung auf."
+        }
+      ]
     }
   ]
 }

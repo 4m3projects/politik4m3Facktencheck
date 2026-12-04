@@ -1057,6 +1057,16 @@
       "date": "2026-11-24",
       "agent": "Codex",
       "change": "116 zusätzliche Erfassungskandidaten vorhandenen Themen zugeordnet; Extremismus behandelt, Frankreich und Staatsfinanzen nur erwähnt. Keine neue Themen-ID und keine neue öffentliche Kategorie."
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "Codex",
+      "change": "Themenzuordnung aller achtzehn nachrecherchierten Aussagen geprüft; vorhandene IDs passen, keine neue öffentliche Themenkategorie."
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "Codex",
+      "change": "Ergänzend A0039, A0045, A0046, A0067, A0127 und A0128 nachrecherchiert. Vorhandene Themen internationale-politik, wirtschaft, ki und rechtsstaat passen weiterhin; keine neue öffentliche Kategorie."
     }
   ]
 }

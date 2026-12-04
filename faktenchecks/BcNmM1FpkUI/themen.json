@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "videoId": "BcNmM1FpkUI",
+  "basis": "Bestehende Themen, zugeordnet anhand der Transkriptabschnitte und überprüften Aussagen.",
+  "topics": [
+    {
+      "topic": "wahlen",
+      "relevance": "Behandelt",
+      "basis": "Umfragen und Wahltermine.",
+      "segments": [
+        {
+          "startSeconds": 43,
+          "endSeconds": 609,
+          "note": "Umfragen und Wahltermine."
+        }
+      ]
+    },
+    {
+      "topic": "sachsen-anhalt",
+      "relevance": "Behandelt",
+      "basis": "Ministerpräsidentenwahl und Mehrheitslage.",
+      "segments": [
+        {
+          "startSeconds": 43,
+          "endSeconds": 58,
+          "note": "Ministerpräsidentenwahl und Mehrheitslage."
+        }
+      ]
+    },
+    {
+      "topic": "extremismus",
+      "relevance": "Schwerpunkt",
+      "basis": "Zentralrat, Höcke, Einstufungen und öffentlicher Umgang mit der AfD.",
+      "segments": [
+        {
+          "startSeconds": 103,
+          "endSeconds": 650,
+          "note": "Zentralrat, Höcke, Einstufungen und öffentlicher Umgang mit der AfD."
+        }
+      ]
+    },
+    {
+      "topic": "migration",
+      "relevance": "Behandelt",
+      "basis": "Streit um Remigration und Chrupallas Zahl.",
+      "segments": [
+        {
+          "startSeconds": 698,
+          "endSeconds": 780,
+          "note": "Streit um Remigration und Chrupallas Zahl."
+        }
+      ]
+    },
+    {
+      "topic": "rechtsstaat",
+      "relevance": "Schwerpunkt",
+      "basis": "Parteiverbot, Abstimmung, Eingriffsregeln und gerichtliche Kontrolle.",
+      "segments": [
+        {
+          "startSeconds": 783,
+          "endSeconds": 999,
+          "note": "Parteiverbot, Abstimmung, Eingriffsregeln und gerichtliche Kontrolle."
+        }
+      ]
+    },
+    {
+      "topic": "geheimdienste",
+      "relevance": "Schwerpunkt",
+      "basis": "Reform und Zuständigkeiten.",
+      "segments": [
+        {
+          "startSeconds": 846,
+          "endSeconds": 999,
+          "note": "Reform und Zuständigkeiten."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "BcNmM1FpkUI-A0002",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0003",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0004",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0006",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0007",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0011",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0014",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0015",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0017",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0018",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0020",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0021",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0022",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0023",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0024",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0025",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0026",
+      "topics": [
+        "rechtsstaat",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0027",
+      "topics": [
+        "rechtsstaat",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0028",
+      "topics": [
+        "rechtsstaat",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0029",
+      "topics": [
+        "rechtsstaat",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0030",
+      "topics": [
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0031",
+      "topics": [
+        "rechtsstaat",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0032",
+      "topics": [
+        "rechtsstaat",
+        "geheimdienste"
+      ]
+    },
+    {
+      "claimId": "BcNmM1FpkUI-A0033",
+      "topics": [
+        "extremismus",
+        "rechtsstaat",
+        "geheimdienste"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-11-29",
+      "agent": "Kai",
+      "change": "Themenschwerpunkte und Aussagebezüge zur WELT-Einordnung erfasst."
+    }
+  ]
+}

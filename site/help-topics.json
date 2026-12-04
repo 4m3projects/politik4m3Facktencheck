@@ -1,0 +1,47 @@
+{
+  "navigation": {
+    "title": "Faktenchecks finden",
+    "intro": "Über die Kopfzeile gelangst du zu Faktenchecks, Themen, Rangliste, Methodik und Verlauf.",
+    "steps": [
+      "Wähle unter „Faktenchecks“ ein Video oder nutze die Suche. „Themen“ sammelt geprüfte Aussagen zu einem Sachgebiet aus mehreren Videos.",
+      "Im geöffneten Faktencheck wechselst du zwischen „Aussagen“, „Video mit Faktencheck“ und weiteren Ansichten wie Bericht oder Reaktionen, sofern sie vorhanden sind.",
+      "Unten öffnet „4M3“ die Übersicht der Faktencheck-Projekte. Mit „Teilen“ gibst du einen Link zur gerade geöffneten Ansicht weiter."
+    ]
+  },
+  "aussagen": {
+    "title": "Aussagen und Quellen prüfen",
+    "intro": "Jede Karte beschreibt eine einzelne Aussage und zeigt ihr Urteil oder ihren Prüfstatus.",
+    "steps": [
+      "Öffne die Details einer Aussage, um Begründung, Quellen, Fundstellen und gegebenenfalls offene Fragen und die Zuordnung zum Sprecher zu sehen.",
+      "Lies die verlinkte Quelle zusammen mit der Begründung. Manchmal stützt sie nur einen bestimmten Teil der Aussage.",
+      "In der Video-Ansicht können mehrere Fundstellen zur selben Aussage erscheinen. Darstellungshinweise sind getrennt und beeinflussen die Bewertung nicht."
+    ]
+  },
+  "verteilung": {
+    "title": "Verteilungsbalken und Filter benutzen",
+    "intro": "Der Balken zählt die erfassten Aussagen nach Urteil oder Prüfstatus. Er ist nicht die Gesamtampel.",
+    "steps": [
+      "Tippe auf einen farbigen Abschnitt oder auf den passenden Eintrag in der Legende. Dann zeigt die Liste nur noch diese Kategorie. Erneutes Antippen oder die Wahl „Alle Bewertungen“ im Bewertungsfilter hebt die Auswahl auf.",
+      "Mit Textsuche und Kapitelfilter kannst du die Liste zusätzlich eingrenzen. Die Anzahl im Balken bezieht sich auf den erfassten Bestand, nicht auf jedes Wort im Video.",
+      "In „Video mit Faktencheck“ filterst du die Fundstellen genauso, ohne den Player zu starten oder seine Position zu ändern."
+    ]
+  },
+  "ampel": {
+    "title": "Gesamtampel und Prüfumfang verstehen",
+    "intro": "Grün, Gelb und Rot zeigen ein berechnetes Ergebnis für die geprüften Aussagen, sofern die Voraussetzungen der Methodik erfüllt sind. Sie sind kein Pauschalurteil über ein Video oder eine Person.",
+    "steps": [
+      "Grau bedeutet, dass es keine belastbare Wertung gibt, etwa weil zu wenige Aussagen bewertet sind oder die Prüfabdeckung nicht ausreicht. Grau ist weder „falsch“ noch „richtig“.",
+      "„Teilbestand“ bezeichnet eine Prüfung mit begrenztem Umfang. Auch eine farbige Ampel besagt nicht, dass jede Stelle des Videos geprüft wurde.",
+      "„Noch nicht geprüft“ heißt, dass die Prüfung offen ist. „Nicht überprüfbar“ heißt, dass diese Aussage mit den verfügbaren Grundlagen nicht sinnvoll geprüft werden kann."
+    ]
+  },
+  "player": {
+    "title": "Video und YouTube-Freigabe",
+    "intro": "Aussagen, Quellen und Zeitmarken kannst du ohne eingebetteten YouTube-Player lesen.",
+    "steps": [
+      "Wähle „Video laden“ oder „Video mit Faktencheck hier abspielen“, wenn du den YouTube-Player laden willst. Dabei werden technische Daten wie deine IP-Adresse an YouTube übertragen.",
+      "Eine Zeitmarke in der Liste wählt vor der Zustimmung nur die gewünschte Stelle aus. Nach dem Laden springt der Player zu dieser Stelle.",
+      "Wenn du YouTube in der unteren Leiste ausschaltest, stoppst du den Player und blendest die Vorschaubilder aus. Einschalten aktiviert nur Vorschaubilder; ein Video lädst du weiterhin separat. Die Wahl für Vorschaubilder wird in diesem Browser gespeichert. Alternativ öffnet „Auf YouTube“ das Original auf YouTube."
+    ]
+  }
+}

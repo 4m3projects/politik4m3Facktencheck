@@ -5,12 +5,12 @@
     "videoId": "2YKo9Y53UnI",
     "videoUrl": "https://www.youtube.com/watch?v=2YKo9Y53UnI",
     "durationSeconds": 2923,
-    "asOf": "2026-11-24",
+    "asOf": "2026-11-29",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle.",
+    "researchNote": "Codex, 24.11.2026: erneuter chronologischer Erfassungsdurchgang des ganzen angezeigten deutschen Originalplayertexts und anschließende Einzelrecherche. Bestehende 21 Datensätze bleiben erhalten; neue Kandidaten werden vor der Recherche angelegt. Bewertungen und offene Schritte sind je Aussage dokumentiert. Die bisherige Zweitprüfung bleibt als historischer Zwischenstand nachvollziehbar. Keine gehörte Originaltonspur, keine durchgehende Bildkontrolle. Codex ergänzte am 29.11.2026 24 Sachprüfungen nach erneuter Originalplayertext-Lektüre. Originalton und durchgehende Bildprüfung fehlen weiter. Die ausdrücklich offenen Detailfragen bleiben sichtbar; kein Gesamtabschluss.",
     "coverageNote": "Erneute vollständige Lektüre des im Originalplayer angezeigten deutschen Textes von 00:01 bis zum letzten Eintrag 48:28; Textsichtung über alle Themenabschnitte, siehe ERFASSUNG_2026-11-24.md. Teilbestand: noch offene Sachrecherche, unsichere Rollen und Zeitmarken, keine bestätigten Sprecherstimmen. Playerlaufzeit 48:39 gegenüber übernommenen 48:43 ungeklärt; letzter Texteintrag enthält Abspann, genauer Schluss nicht kontrolliert. Eine zweite unabhängige Vollinventur und vollständiger Bild-/Tonabgleich fehlen. Erfasste Fakten, Fundstellen und abgeschlossene Prüfungen sind getrennte Zählungen; keine Gesamtvideostatistik."
   },
   "legacyPoints": [],
@@ -60,8 +60,8 @@
       "title": "Heise: Volkswagen und Industriespionage",
       "url": "https://www.heise.de/news/Industriespionage-VW-jahrelang-Ziel-mutmasslich-chinesischer-Angreifer-9692407.html",
       "details": "Heise, 20.04.2024.",
-      "accessedOn": "2026-11-24",
-      "accessBasis": "Bericht über Zeitraum 2010–2015, rund 19.000 Dateien und mutmaßliche China-Verbindung gelesen."
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Bericht über Zeitraum 2010–2015, rund 19.000 Dateien und mutmaßliche China-Verbindung gelesen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex."
     },
     {
       "id": "S007",
@@ -84,8 +84,8 @@
       "title": "Bundestag: Reform des Nachrichtendienstrechts beschlossen",
       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530",
       "details": "Deutscher Bundestag, 13.11.2026.",
-      "accessedOn": "2026-11-24",
-      "accessBasis": "Parlamentsbericht zu verabschiedeter Reform und Beispiel für zulässige aktive Maßnahmen gelesen; die juristischen Detailvoraussetzungen nicht vollständig anhand der Endgesetzfassung abgeglichen."
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Parlamentsbericht zu verabschiedeter Reform und Beispiel für zulässige aktive Maßnahmen gelesen; die juristischen Detailvoraussetzungen nicht vollständig anhand der Endgesetzfassung abgeglichen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex."
     },
     {
       "id": "S010",
@@ -204,8 +204,8 @@
       "title": "Originaltranskript im YouTube-Player: Lanz + Precht 272",
       "url": "https://www.youtube.com/watch?v=2YKo9Y53UnI",
       "details": "ZDFheute Nachrichten; sichtbares Veröffentlichungsdatum 20.11.2026. Abruf am 24.11.2026.",
-      "accessedOn": "2026-11-24",
-      "accessBasis": "Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg."
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Codex öffnete die Originalseite, klappte die Beschreibung auf und betätigte Transkript anzeigen. Das gesamte angezeigte deutsche Transkript einschließlich Abspann von 00:01 bis 48:28 wurde gelesen. Playeranzeige 48:39; der übernommene Laufzeitwert beträgt 48:43. Keine akustische oder durchgehende visuelle Verifikation. Nur Herkunftsbeleg, kein unabhängiger Sachbeleg. Codex: am 29.11.2026 den im Player erneut angebotenen deutschen Text von 00:04 bis zum letzten Eintrag 48:28 einschließlich Abspann gelesen; kein Ton gehört. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex."
     },
     {
       "id": "S025",
@@ -220,16 +220,16 @@
       "title": "Amtliches Protokoll der 109. Sitzung des Deutschen Bundestages",
       "url": "https://www.bundestag.de/resource/blob/1232636/amtpr21109.pdf",
       "details": "Deutscher Bundestag, 13.11.2026, Tagesordnungspunkt 26, Seite 1.",
-      "accessedOn": "2026-11-24",
-      "accessBasis": "Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens."
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Codex öffnete das Dokument und las TOP 26: Schlussabstimmung 308/190/71 sowie abgelehnte Änderungsanträge der Grünen. Kein Beleg des Inkrafttretens. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex."
     },
     {
       "id": "S027",
       "title": "BGH-Beschluss vom 21.10.2026, IV AR (VZ) 2/25 – veröffentlichte Entscheidungsgründe",
       "url": "https://datenbank.nwb.de/Dokument/1105066/",
       "details": "Bundesgerichtshof; Wiedergabe bei NWB, Beschluss vom 21.10.2026.",
-      "accessedOn": "2026-11-24",
-      "accessBasis": "Codex las den öffentlich sichtbaren Entscheidungskopf und die Gründe Randnummern 1–8: Gegenstand ist die Ablehnung der Zustellung einer Unterlassungsklage; die Rechtsbeschwerde hat insoweit Erfolg. Weiterer Volltext zugangsbeschränkt. Amtliche Volltextlinks über dejure scheiterten mit HTTP 403; kein vollständiger amtlicher Entscheidungsabruf."
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Codex las den öffentlich sichtbaren Entscheidungskopf und die Gründe Randnummern 1–8: Gegenstand ist die Ablehnung der Zustellung einer Unterlassungsklage; die Rechtsbeschwerde hat insoweit Erfolg. Weiterer Volltext zugangsbeschränkt. Amtliche Volltextlinks über dejure scheiterten mit HTTP 403; kein vollständiger amtlicher Entscheidungsabruf. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex."
     },
     {
       "id": "S028",
@@ -300,8 +300,8 @@
       "title": "Wild Horse Nine – offizielle Filmangaben",
       "url": "https://press.searchlightpictures.com/wild-horse-nine",
       "details": "Searchlight Pictures, Verleiherangaben; Kinostart USA 06.11.2026.",
-      "accessedOn": "2026-11-24",
-      "accessBasis": "Offizielle Inhaltsangabe und Besetzung gelesen; keine Filmkopie, Bilder oder Produktionsnotizen heruntergeladen, Film nicht selbst gesehen."
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Offizielle Inhaltsangabe und Besetzung gelesen; keine Filmkopie, Bilder oder Produktionsnotizen heruntergeladen, Film nicht selbst gesehen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex."
     },
     {
       "id": "S037",
@@ -356,16 +356,16 @@
       "title": "Marokkanische Hinweise im Fall Amri",
       "url": "https://www.bundestag.de/webarchiv/textarchiv/2019/kw12-pa-ua-amri-628466",
       "details": "Deutscher Bundestag, Ausschussbericht vom 21.03.2019.",
-      "accessedOn": "2026-11-24",
-      "accessBasis": "Zeugenaussagen zu vier marokkanischen Hinweisen, deren Informationsgrundlage und Rückfragen gelesen; nicht als abschließender Gesamtbericht ausgegeben."
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Zeugenaussagen zu vier marokkanischen Hinweisen, deren Informationsgrundlage und Rückfragen gelesen; nicht als abschließender Gesamtbericht ausgegeben. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex."
     },
     {
       "id": "S044",
       "title": "BND-Präsident über Informationsweitergabe im Fall Amri",
       "url": "https://www.bundestag.de/webarchiv/presse/hib/2020_11/804362-804362",
       "details": "Deutscher Bundestag, hib 1204/2020, November 2020.",
-      "accessedOn": "2026-11-24",
-      "accessBasis": "Aussage zu marokkanischen Hinweisen, unterlassener Weiterleitung ans BfV und Begrenzung der daraus ableitbaren Verhinderbarkeit selbst gelesen."
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Aussage zu marokkanischen Hinweisen, unterlassener Weiterleitung ans BfV und Begrenzung der daraus ableitbaren Verhinderbarkeit selbst gelesen. Erneut geöffnet und im zugeordneten Umfang gelesen am 29.11.2026 durch Codex."
     },
     {
       "id": "S045",
@@ -430,6 +430,174 @@
       "details": "NDR, 04.09.2026, 16:08 Uhr.",
       "accessedOn": "2026-11-24",
       "accessBasis": "Artikeltext zu Person, Wahlziel, Ausschussentscheidung und prozessual begrenzter OVG-Entscheidung gelesen."
+    },
+    {
+      "id": "S053",
+      "title": "Volkswagen Konzern: Auslieferungen 2020",
+      "url": "https://annualreport2020.volkswagenag.com/group-management-report/business-development/deliveries.html",
+      "details": "Volkswagen AG, Geschäftsbericht 2020, veröffentlicht 2021; weltweite Konzernauslieferungen einschließlich chinesischer Gemeinschaftsunternehmen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Gesamtzahl 9.305.372 und Abgrenzung der Auslieferungen gelesen; Unternehmensselbstauskunft."
+    },
+    {
+      "id": "S054",
+      "title": "Volkswagen Group China: Geschäftsjahr 2020",
+      "url": "https://annualreport2020.volkswagenag.com/divisions/volkswagen-group-china.html",
+      "details": "Volkswagen AG, Geschäftsbericht 2020; China einschließlich Importen, Tabelle mit Vorjahresvergleich.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Auslieferungen 3.849.000 sowie Kennzahlenabgrenzung gelesen; Unternehmensselbstauskunft."
+    },
+    {
+      "id": "S055",
+      "title": "BVerwG: Urteil 6 A 4.20",
+      "url": "https://www.bverwg.de/240221U6A4.20.0",
+      "details": "Bundesverwaltungsgericht, 24.02.2021, insbesondere Randnummer 16.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Amtlich veröffentlichte Gründe zum gesetzlichen Aufgabenrahmen des BND gelesen."
+    },
+    {
+      "id": "S056",
+      "title": "Organisation und Aufgaben des BND, § 1 BNDG",
+      "url": "https://www.gesetze-im-internet.de/bndg/__1.html",
+      "details": "Bundesministerium der Justiz / Bundesamt für Justiz, beim Abruf geltender Text; Aufgabenbestimmung mit früherem Gerichtsmaßstab verglichen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Absätze 1 und 2 gelesen. Keine vollständige Endnormprüfung der für 2027 vorgesehenen Reform."
+    },
+    {
+      "id": "S057",
+      "title": "BVerwG: Urteil 2 A 19.21",
+      "url": "https://www.bverwg.de/020323U2A19.21.0",
+      "details": "Bundesverwaltungsgericht, 02.03.2023, besonders Randnummern 36 und 48.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Amtliche Gründe zur gesteigerten Verschwiegenheit beim BND gelesen. § 67 BBG war gesondert nicht abrufbar; deshalb keine vollständige aktuelle Normprüfung behauptet."
+    },
+    {
+      "id": "S058",
+      "title": "Niedersächsisches Verfassungsschutzgesetz: Neubekanntmachung 2021",
+      "url": "https://www.niedersachsen.de/download/173318/Nds._GVBl._Nr._32_2021_vom_12.08.2021_S._563-580.pdf",
+      "details": "Niedersächsisches GVBl. Nr. 32/2021, 12.08.2021, § 2 und § 9; institutionelle Grundregel.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Zuständigkeits- und Rechtsbindungsregel gelesen; Organisationsplan 2026 ergänzend geprüft. Keine vollständige Änderungshistorie sämtlicher Befugnisse."
+    },
+    {
+      "id": "S059",
+      "title": "Innenministerium Niedersachsen: Organisationsplan",
+      "url": "https://www.mi.niedersachsen.de/download/187218/Organigramm_01.01.2026.pdf",
+      "details": "Niedersächsisches Ministerium für Inneres, Sport und Digitalisierung; PDF-Inhalt beim Abruf Stand 23.11.2026, abweichend vom Dateinamen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Ministeriumsleitung und Verfassungsschutzabteilung gelesen; späterer Organisationsbeleg, kein unveränderter Archivstand vom Videotag."
+    },
+    {
+      "id": "S060",
+      "title": "Daniela Behrens: Abgeordnetenbiografie",
+      "url": "https://www.landtag-niedersachsen.de/abgeordnete-und-fraktionen/abgeordnete/details/daniela-behrens/",
+      "details": "Niedersächsischer Landtag; Biografie nennt SPD-Mitgliedschaft seit 1994 und Innenministeramt seit 25.01.2023.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Partei- und Amtsangaben der amtlichen Biografie gelesen; frühere Ministeriums-URL lieferte keinen verwertbaren Text."
+    },
+    {
+      "id": "S061",
+      "title": "Landkreis Lüneburg: Kreiswahlausschuss und Verfassungstreueprüfung",
+      "url": "https://www.landkreis-lueneburg.de/ueber-den-landkreis/politik-und-verwaltung/wahlen/kreiswahlausschuss.html",
+      "details": "Landkreis Lüneburg, Erläuterungen zum Verfahren 2026, Sitzung am 29.07.2026; nicht auf andere Bewerber übertragener Einzelfall.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Abschnitte über Leitfaden, Mitgliedschaft, herausgehobene Funktionen und Einzelfallprüfung gelesen."
+    },
+    {
+      "id": "S062",
+      "title": "Leitfaden zur Verfassungstreueprüfung kommunaler Direktwahlbewerber",
+      "url": "https://apollo-news.net/wp-content/uploads/2026/07/Apollo-News-Exklusiv-Leitfaden-zur-Pruefung-der-Verfassungstreue.pdf",
+      "details": "Dokument nennt als Herausgeber das niedersächsische Innenministerium im Einvernehmen mit dem Landeswahlleiter; Stand Juni 2026. Kopie bei Apollo News.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Titelblatt und einschlägige Abschnitte III.4 und V gelesen; Herkunft als veröffentlichte Dokumentkopie gekennzeichnet. Amtliche Verfahrensbeschreibung S061 zum Abgleich; kein Echtheitsgutachten und keine gerichtliche Billigung."
+    },
+    {
+      "id": "S063",
+      "title": "EU: erstmalige Listung Usmanows 2022",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R0336",
+      "details": "Rat der Europäischen Union, Durchführungsverordnung (EU) 2022/336 vom 28.02.2022, Anhang, Eintrag 673.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Historischen Listungseintrag und Datum gelesen; keine Aussage über Fortdauer 2026."
+    },
+    {
+      "id": "S064",
+      "title": "USTR: Presidential Tariff Actions",
+      "url": "https://ustr.gov/trade-topics/presidential-tariff-actions",
+      "details": "US-Handelsbeauftragter; datierte Präsidialakte und China-Vereinbarungen 2025–2026.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "China-Abschnitt und zeitlich gegliederte Zollliste gelesen; amtliche Dokumentation der US-Regierung."
+    },
+    {
+      "id": "S065",
+      "title": "US-Präsident: Statement on United States Tariff Adjustments",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202500452/html/DCPD-202500452.htm",
+      "details": "US Government Publishing Office, Erklärung Donald Trumps vom 09.04.2025, DCPD202500452.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Vollständige kurze Erklärung zur Erhöhung von China-Zöllen gelesen; historische Ankündigung, kein unverändert geltender Zollsatz für November 2026."
+    },
+    {
+      "id": "S066",
+      "title": "NVIDIA: Jensen Huang in Washington und China",
+      "url": "https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/",
+      "details": "NVIDIA Newsroom, 14.07.2025, H20-Verkaufsanträge und öffentlich formulierte Strategie für US-Technologie.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Gesamten Unternehmensbeitrag einschließlich der zugeschriebenen Strategieaussage gelesen. Unternehmensselbstauskunft, kein Nachweis tatsächlich eingetretener Abhängigkeit."
+    },
+    {
+      "id": "S067",
+      "title": "Weltbank: World Development Indicators, BIP in laufenden US-Dollar",
+      "url": "https://databank.worldbank.org/reports.aspx?country=RUS%2CCHN%2CUSA&series=NY.GDP.MKTP.CD&source=2",
+      "details": "Jahreswerte 2024 und 2025 für Russland, China und USA; am 29.11.2026 abrufbare Reihe.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Tabellenkopf, Einheit NY.GDP.MKTP.CD und alle drei Länderzeilen gelesen. Zahlen können gegenüber früheren Veröffentlichungen revidiert sein; kein Archivstand vom Aufnahmetag."
+    },
+    {
+      "id": "S068",
+      "title": "US-Justizministerium: Operation Gatekeeper",
+      "url": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+      "details": "08.12.2025, aktualisiert 09.12.2025; Schuldeingeständnis von Hsu und Hao Global am 10.10.2025.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Behördenmitteilung einschließlich der Absätze zu tatsächlichen Lieferungen, Exportversuchen und gesonderten Beschuldigungen gelesen. Keine eigene Einsicht in sämtliche Verfahrensakten."
+    },
+    {
+      "id": "S069",
+      "title": "US-Handels- und Justizministerium: Megaspeed-Ermittlung",
+      "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+      "details": "17.11.2026, aktualisiert 18.11.2026; Ermittlungsbeginn 2024 und Vor-Ort-Kontrolle Juni 2025.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Gesamte amtliche Mitteilung gelesen. Belegt den behördlich mitgeteilten Ermittlungsstand, keinen rechtskräftigen Schuldnachweis."
+    },
+    {
+      "id": "S070",
+      "title": "Megaspeed: Kontakt und Hauptstandort",
+      "url": "https://megaspeed.ai/contacts.html",
+      "details": "Kontaktseite, ohne sichtbares Veröffentlichungsdatum; Singapur als Hauptstandort.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Kontaktangaben auf der Unternehmensseite gelesen. Selbstauskunft; kein vollständiger Handelsregisterauszug."
+    },
+    {
+      "id": "S071",
+      "title": "Megaspeed: Stellungnahme zu Exportkontrollen",
+      "url": "https://megaspeed.ai/",
+      "details": "Datierte Unternehmensstellungnahme vom 12.11.2026 auf der Startseite.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Abschnitt zur behördlichen Kontrolle und angekündigten eigenen Compliance-Prüfung gelesen. Parteidarstellung, keine unabhängige Entlastung."
+    },
+    {
+      "id": "S072",
+      "title": "EuG: Usmanov gegen Rat, T-1117/23 – Wiedergabe bei lagen.nu",
+      "url": "https://lagen.nu/celex/62023TJ1117",
+      "details": "Urteil vom 03.09.2025, ECLI:EU:T:2025:810; insbesondere Rn. 100, 155 und 173–181.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Genannte Randnummern im wiedergegebenen Gerichtsentscheid gelesen; Primärentscheidung über Drittanbieter. Amtliche EUR-Lex-HTML-Fassung durch JavaScript-/Roboterprüfung nicht zugänglich, PDF-Abruf ebenfalls fehlgeschlagen. Tatsächlich gelesene Ersatzquelle ist diese Entscheidungswiedergabe; keine Einsicht in den vollständigen Hamburger Prozess."
+    },
+    {
+      "id": "S073",
+      "title": "EuG: T-1117/23 – amtlicher EUR-Lex-Nachweis",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A62023TJ1117",
+      "details": "Urteil vom 03.09.2025; amtliche Dokumentidentifikation.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Erfolgloser Abrufversuch am 29.11.2026: JavaScript-/Roboterprüfung statt Entscheidungstext; auch englische HTML-/PDF-Varianten nicht zugänglich. Kein Sachbeleg aus diesem Abruf. Gelesene Ersatzquelle: S072."
     }
   ],
   "speakers": [
@@ -2124,25 +2292,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Der besprochene Film wird als Wild Horse mit John Malkovich identifiziert.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Verleiherangaben und Filmtitel gegen den Originalton prüfen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die offizielle Verleihseite identifiziert Wild Horse Nine mit John Malkovich. Der verkürzte Filmtitel im Gespräch lässt sich damit eindeutig zuordnen. Geprüft ist die Filmidentität, keine Behauptung über reale CIA-Vorgänge.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0022; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Verleiherangaben und Filmtitel gegen den Originalton prüfen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S036",
+          "note": "Offizielle Besetzung und vollständiger Titel; erneut gelesen."
         }
       ],
-      "openQuestions": [
-        "Verleiherangaben und Filmtitel gegen den Originalton prüfen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0027",
@@ -2171,6 +2340,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S036"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -2180,25 +2367,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Die Filmhandlung verbindet CIA-Agenten mit dem chilenischen Machtwechsel von 1973.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Offizielle Inhaltsangabe des Verleihers lesen; Fiktion von Geschichtsaussage trennen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Verleihsynopse setzt die Geschichte kurz vor dem chilenischen Putsch 1973 an und nennt zwei CIA-Agenten. Dieser fiktionale Handlungsrahmen passt zur besprochenen Zuordnung. Er belegt keine tatsächliche operative Verantwortung der CIA für einzelne historische Ereignisse.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0023; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Offizielle Inhaltsangabe des Verleihers lesen; Fiktion von Geschichtsaussage trennen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S036",
+          "note": "Verleihsynopse zum fiktionalen Rahmen."
         }
       ],
-      "openQuestions": [
-        "Offizielle Inhaltsangabe des Verleihers lesen; Fiktion von Geschichtsaussage trennen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0028",
@@ -2227,6 +2415,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S036"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -3097,25 +3303,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Russlands Wirtschaftsleistung bleibt deutlich hinter den USA und China zurück.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "In der am Prüftag abgerufenen Weltbankreihe beträgt das nominale BIP 2025 rund 2,56 Billionen US-Dollar für Russland, 19,50 für China und 30,77 für die USA. Auch 2024 ist der Abstand groß. Damit ist der Größenvergleich beim BIP zu laufenden Wechselkursen gestützt. Er sagt nichts über militärische Macht oder einzelne Industrien; Kaufkraftbereinigung verändert Größen und Rangfolge. Die Reihe ist kein gesicherter historischer Abrufstand vom Aufnahmetag.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0039; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S067",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
         }
       ],
-      "openQuestions": [
-        "Zeitgleiche BIP-Daten mit gleicher Definition nominal oder kaufkraftbereinigt vergleichen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0044",
@@ -3144,6 +3351,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Vergleich derselben Weltbank-Jahresreihe und derselben Einheit statt Vermischung nominaler und kaufkraftbereinigter Werte.",
+            "sourceIds": [
+              "S024",
+              "S067"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -3429,25 +3654,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Nvidia-Chips seien trotz US-Ausfuhrbeschränkungen nach China gelangt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der allgemeine Kern ist amtlich dokumentiert: Das US-Justizministerium berichtet über Hsus und Hao Globals Schuldeingeständnisse sowie tatsächlich nach China und Hongkong gelieferte H100-/H200-GPUs trotz Exportbeschränkungen. Lieferungen und vereitelte Versuche werden getrennt genannt. Das bestätigt keinen unbewiesenen Megaspeed-Vorgang und keine persönliche Beteiligung Jensen Huangs.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0045; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S068",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
         }
       ],
-      "openQuestions": [
-        "Behördenmeldungen zum konkreten Exportfall, Chiptyp und Tatzeit lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0050",
@@ -3476,6 +3702,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Amtliche Mitteilung zu Exporten mit Schuldeingeständnis gelesen; abgeschlossene Lieferungen von Vorwürfen und Exportversuchen getrennt.",
+            "sourceIds": [
+              "S024",
+              "S068"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -3485,25 +3729,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Megaspeed spiele bei den mutmaßlichen Chip-Umleitungen eine wesentliche Rolle.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Eine zentrale Stellung im untersuchten Verdachtskomplex ist belegt: Die Ministerien nennen Megaspeed als Gegenstand einer seit 2024 laufenden Exportkontrollermittlung, einschließlich Vor-Ort-Prüfung 2025. Das Unternehmen bestätigt eine BIS-Kontrolle und erklärt Kooperationsbereitschaft. Eine tatsächlich nachgewiesene Umleitung oder schuldhafte Beteiligung folgt daraus nicht. Die Bewertung gilt deshalb dem Verdachts- und Ermittlungsbezug, nicht feststehender Täterschaft.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0046; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Teilweise belegt. Frühere Begründung: Noch nicht geprüft – Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
+        },
+        {
+          "sourceId": "S071",
+          "note": "Datierte Selbstauskunft als Gegenposition zur laufenden Ermittlung."
         }
       ],
-      "openQuestions": [
-        "Ermittlungsstand statt feststehender Täterschaft darstellen; Behörden- und Firmenangaben lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0051",
@@ -3532,7 +3781,27 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
-      }
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Amtlichen Ermittlungsstand und zeitgenössische Unternehmensreaktion getrennt gelesen; Gegenposition berücksichtigt.",
+            "sourceIds": [
+              "S024",
+              "S069",
+              "S071"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
+      },
+      "shortReason": "Die Ermittlung gegen Megaspeed ist bestätigt; eine tatsächliche Chip-Umleitung und individuelle Schuld sind damit noch nicht nachgewiesen."
     },
     {
       "id": "2YKo9Y53UnI-A0047",
@@ -3768,25 +4037,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Trumps China-Politik umfasst öffentlich verhängte Zölle und Drohungen.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Zeitbezogene Verordnungen bzw. US-Regierungsmitteilungen prüfen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Amtliche US-Unterlagen dokumentieren sowohl die China-Zollerhöhungen als auch Trumps öffentliche Eskalationsankündigungen im April 2025. Damit ist diese allgemeine Beschreibung seiner Politik vor dem Video belegt. Die damaligen Sätze sind keine Angabe zum unverändert geltenden Zollniveau im November 2026.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 (Codex): Originalplayertext erneut im Zusammenhang und datierte Originalquellen gelesen. Keine Tonkontrolle; Sprecher und Zeitpräzision unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0051; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Zeitbezogene Verordnungen bzw. US-Regierungsmitteilungen prüfen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S064",
+          "note": "Vor dem Video veröffentlichte Originalquelle zur politischen Handlung bzw. öffentlich vertretenen Strategie."
+        },
+        {
+          "sourceId": "S065",
+          "note": "Vor dem Video veröffentlichte Originalquelle zur politischen Handlung bzw. öffentlich vertretenen Strategie."
         }
       ],
-      "openQuestions": [
-        "Zeitbezogene Verordnungen bzw. US-Regierungsmitteilungen prüfen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0056",
@@ -3815,6 +4089,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Wissenssuche zu KI und Wirtschaft sowie Originalquellenabgleich mit Regierungsdokumentation und NVIDIA-Veröffentlichung.",
+            "sourceIds": [
+              "S024",
+              "S064",
+              "S065"
+            ],
+            "result": "Historische öffentliche Handlung bzw. Strategiebegründung dokumentiert; tatsächliche wirtschaftliche Wirkung nicht als bewiesen ausgegeben."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -3824,25 +4117,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Huang begründete Chipverkäufe nach China mit einer langfristigen technologischen Bindung.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Öffentliches Originalinterview oder Unternehmensrede zur Argumentation suchen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "NVIDIAs eigener Bericht über Huangs Gespräche im Juli 2025 verbindet erneute H20-Verkaufsanträge mit dem Ziel, weltweite KI-Anwendungen auf dem amerikanischen Technologie-Ökosystem aufzubauen. Damit ist die öffentlich vertretene Strategie einer langfristigen technologischen Bindung dokumentiert. Ob Verkäufe diese Wirkung tatsächlich erzeugen, wird damit nicht bewiesen.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 (Codex): Originalplayertext erneut im Zusammenhang und datierte Originalquellen gelesen. Keine Tonkontrolle; Sprecher und Zeitpräzision unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0052; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Öffentliches Originalinterview oder Unternehmensrede zur Argumentation suchen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S066",
+          "note": "Vor dem Video veröffentlichte Originalquelle zur politischen Handlung bzw. öffentlich vertretenen Strategie."
         }
       ],
-      "openQuestions": [
-        "Öffentliches Originalinterview oder Unternehmensrede zur Argumentation suchen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0057",
@@ -3871,6 +4165,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Wissenssuche zu KI und Wirtschaft sowie Originalquellenabgleich mit Regierungsdokumentation und NVIDIA-Veröffentlichung.",
+            "sourceIds": [
+              "S024",
+              "S066"
+            ],
+            "result": "Historische öffentliche Handlung bzw. Strategiebegründung dokumentiert; tatsächliche wirtschaftliche Wirkung nicht als bewiesen ausgegeben."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -4383,25 +4695,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Der VW-Datendiebstahl betraf auch Entwicklungsdaten zu Antriebstechnologien.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Geladene Berichterstattung zum VW-Fall auf konkret benannte Dateibereiche prüfen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Berichterstattung über die internen VW-Unterlagen nennt Motoren, Getriebe, Elektromobilität und Brennstoffzellen als betroffene Entwicklungsbereiche. VW bestätigte den damaligen Angriff gegenüber den recherchierenden Medien. Eigene Einsicht in die vertraulichen Dateien liegt nicht vor; die mutmaßliche chinesische Täterschaft ist davon getrennt.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0062; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Geladene Berichterstattung zum VW-Fall auf konkret benannte Dateibereiche prüfen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Artikel vom 20.04.2024, Entwicklungsbereiche und VW-Stellungnahme erneut gelesen."
         }
       ],
-      "openQuestions": [
-        "Geladene Berichterstattung zum VW-Fall auf konkret benannte Dateibereiche prüfen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0067",
@@ -4430,6 +4743,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S006"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -4495,24 +4826,31 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "China erreichte zeitweise nahezu die Hälfte von Volkswagens Fahrzeugabsatz.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Konzernabsatzreihen und Marken-/Konzernbezug im Höchstjahr prüfen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Eine hohe Abhängigkeit vom chinesischen Absatzmarkt ist dokumentiert: 2020 stehen 3,849 Millionen China-Auslieferungen 9,305 Millionen weltweiten Konzernauslieferungen gegenüber, also rund 41,4 Prozent. Das ist deutlich mehr als ein Drittel, aber unter der Hälfte. Konzern und einzelne Marke sowie Auslieferungen, Umsatz und Gewinn sind verschiedene Bezugsgrößen. Ein historischer Höchstwert nahe 50 Prozent für den gesamten Konzern ist damit nicht nachgewiesen.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0064; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Teilweise belegt. Frühere Begründung: Noch nicht geprüft – Konzernabsatzreihen und Marken-/Konzernbezug im Höchstjahr prüfen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S053",
+          "note": "Weltweite Konzernauslieferungen als Nenner."
+        },
+        {
+          "sourceId": "S054",
+          "note": "China-Auslieferungen als Zähler; eigene Quotientenrechnung."
         }
       ],
       "openQuestions": [
-        "Konzernabsatzreihen und Marken-/Konzernbezug im Höchstjahr prüfen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
+        "Bei behauptetem Höchstwert Jahr und Konzern- oder Markenbezug anhand der vollständigen Absatzreihe bestimmen."
       ],
       "occurrences": [
         {
@@ -4542,6 +4880,26 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "shortReason": "2020 gingen rund 41,4 % der Konzernauslieferungen nach China; ein Höchstwert nahe 50 % ist damit nicht nachgewiesen.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S053",
+              "S054"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -4663,25 +5021,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Megaspeed wird als Unternehmen mit Sitz in Singapur bezeichnet.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Handelsregister oder überprüfbare Unternehmensunterlagen lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die US-Ministerien ordnen Megaspeed Singapur zu. Dazu passt der auf der eigenen Kontaktseite genannte Hauptstandort in Singapur. Das stützt die knappe Standortangabe. Eine darüber hinausgehende Prüfung von Konzernstruktur, Eigentümern und allen Betriebsstätten ist damit nicht geleistet.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0067; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Handelsregister oder überprüfbare Unternehmensunterlagen lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S069",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
+        },
+        {
+          "sourceId": "S070",
+          "note": "Geöffnete und im relevanten Umfang gelesene Quelle; Grenzen stehen in Begründung und Zugriffsgrundlage."
         }
       ],
-      "openQuestions": [
-        "Handelsregister oder überprüfbare Unternehmensunterlagen lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0072",
@@ -4710,6 +5073,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Amtliche geografische Einordnung gegen die ausdrücklich als Selbstauskunft behandelte Unternehmensadresse geprüft.",
+            "sourceIds": [
+              "S024",
+              "S069",
+              "S070"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -5249,25 +5631,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Der BND dürfe keine Industriespionage zum Nutzen deutscher Unternehmen betreiben.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Gesetzlichen Aufgabenrahmen und Unterscheidung zwischen Wirtschaftsaufklärung und Wettbewerbshilfe lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Bundesverwaltungsgericht zählt Wirtschaftsspionage zugunsten wirtschaftlicher Konkurrenten nicht zum gesetzlichen Aufgabenbereich des BND. § 1 Absatz 2 BNDG bindet die Auslandsaufklärung an außen- und sicherheitspolitische Bedeutung. Wirtschaftlich relevante Sicherheitsaufklärung ist deshalb möglich; die Aussage betrifft die kommerzielle Wettbewerbshilfe, nicht jedes wirtschaftliche Thema.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0077; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Gesetzlichen Aufgabenrahmen und Unterscheidung zwischen Wirtschaftsaufklärung und Wettbewerbshilfe lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S055",
+          "note": "Gerichtliche Einordnung in Randnummer 16."
+        },
+        {
+          "sourceId": "S056",
+          "note": "Gesetzlicher Zweck der Auslandsaufklärung."
         }
       ],
-      "openQuestions": [
-        "Gesetzlichen Aufgabenrahmen und Unterscheidung zwischen Wirtschaftsaufklärung und Wettbewerbshilfe lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0082",
@@ -5313,6 +5700,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S055",
+              "S056"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -5322,25 +5728,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Dobrindt habe die Reform mit äußeren und inneren Bedrohungen der Demokratie begründet.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Parlamentsrede im offiziellen Protokoll prüfen; Begründung als Position des Ministers erfassen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der amtliche Parlamentsbericht gibt Dobrindts Begründung mit Terrorismus, Extremismus, fremden Mächten und der Gefährdung der Demokratie wieder. Damit ist belegt, dass er die Reform so begründete. Ob jede neue Befugnis notwendig oder verhältnismäßig ist, folgt daraus nicht.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0078; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Parlamentsrede im offiziellen Protokoll prüfen; Begründung als Position des Ministers erfassen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Rededarstellung zur ersten und abschließenden Beratung erneut gelesen."
         }
       ],
-      "openQuestions": [
-        "Parlamentsrede im offiziellen Protokoll prüfen; Begründung als Position des Ministers erfassen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0083",
@@ -5369,6 +5776,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S009"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -5378,25 +5803,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "AfD und Linke lehnten die Befugniserweiterung im Bundestag ab.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Schlussabstimmung und Fraktionsreden im Parlamentsprotokoll lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bundestagsbericht hält für die zweite Beratung die Ablehnung durch AfD und Die Linke fest. Das amtliche Protokoll bestätigt die Annahme des Gesamtentwurfs in dritter Beratung. Die Fraktionsposition zum Regierungsvorhaben ist von der Abstimmung über einzelne Änderungsanträge und eigene Reformvorschläge zu unterscheiden.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0079; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Schlussabstimmung und Fraktionsreden im Parlamentsprotokoll lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Fraktionspositionen bei der Gesetzesberatung."
+        },
+        {
+          "sourceId": "S026",
+          "note": "Gesamtbeschluss vom 13.11.2026."
         }
       ],
-      "openQuestions": [
-        "Schlussabstimmung und Fraktionsreden im Parlamentsprotokoll lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0084",
@@ -5425,6 +5855,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S009",
+              "S026"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -6243,24 +6692,27 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Geheimdienstbeschäftigte unterliegen auch im privaten Umfeld weitreichender beruflicher Verschwiegenheit.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Öffentliche Hinweise zur Bewerbung und gesetzliche Verschwiegenheitspflichten lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das Bundesverwaltungsgericht beschreibt eine gesteigerte Verschwiegenheitspflicht für BND-Bedienstete. Dienstlich geschützte Informationen dürfen daher auch im privaten Umfeld nicht beliebig weitergegeben werden. Daraus folgt weder ein Verbot sämtlicher Gespräche über den Beruf noch, dass alle Beschäftigten ihre Arbeitsstelle gegenüber jeder nahestehenden Person geheim halten müssen.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0093; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Öffentliche Hinweise zur Bewerbung und gesetzliche Verschwiegenheitspflichten lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S057",
+          "note": "Randnummer 48: besonderer Geheimnisschutz im Nachrichtendienst."
         }
       ],
       "openQuestions": [
-        "Öffentliche Hinweise zur Bewerbung und gesetzliche Verschwiegenheitspflichten lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
+        "Aktuelle Einzelnorm und konkrete Ausnahmen bei einer weitergehenden rechtlichen Detailprüfung nachlesen."
       ],
       "occurrences": [
         {
@@ -6290,6 +6742,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S057"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -6418,25 +6888,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Mangelnder Informationsaustausch wird als Ursache für Amris Entgehen vor behördlichen Maßnahmen dargestellt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Berichtsbefunde zu kausaler Relevanz und tatsächlich verfügbaren Eingriffsmöglichkeiten prüfen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Der Untersuchungsausschuss dokumentiert Mängel bei Kommunikation und Kooperation. BND-Präsident Kahl bewertete die ausgebliebene sofortige Weitergabe marokkanischer Hinweise an das BfV rückblickend als Fehler. Zugleich erklärte er, diese Weitergabe allein hätte den Anschlag wohl nicht verhindert. Informationsmängel sind damit ein belegter Teil des Problems; eine einfache Alleinursache ist nicht nachgewiesen.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0096; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Teilweise belegt. Frühere Begründung: Noch nicht geprüft – Berichtsbefunde zu kausaler Relevanz und tatsächlich verfügbaren Eingriffsmöglichkeiten prüfen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S044",
+          "note": "Öffentlich dokumentierte Aussage Kahls vom November 2020 erneut gelesen."
         }
       ],
-      "openQuestions": [
-        "Berichtsbefunde zu kausaler Relevanz und tatsächlich verfügbaren Eingriffsmöglichkeiten prüfen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0101",
@@ -6465,6 +6936,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "shortReason": "Kommunikationsmängel sind dokumentiert; die verhindernde Wirkung einer einzelnen besseren Weitergabe ist damit nicht belegt.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S044"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -6474,24 +6964,31 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Ein marokkanischer Dienst habe einen entscheidenden Amri-Hinweis einschließlich aktueller Telefonnummer gegeben.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Zeitpunkt, Inhalt und Stellenwert marokkanischer Hinweise im Untersuchungsbericht prüfen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Vier marokkanische Warnungen im Herbst 2016 sind dokumentiert. Der BKA-Verbindungsbeamte berichtete aber, die marokkanische Seite habe ihrerseits nach Telefonnummern und Kontaktpersonen Amris in Deutschland gefragt. Das stützt die geschilderte Lieferung einer entscheidenden aktuellen Telefonnummer nicht. Kahl bestätigte deutsche Ortungs- und Kommunikationsvorgänge; der Stellenwert der verschiedenen Hinweise muss getrennt betrachtet werden.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0097; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Irreführend / Kontext fehlt. Frühere Begründung: Noch nicht geprüft – Zeitpunkt, Inhalt und Stellenwert marokkanischer Hinweise im Untersuchungsbericht prüfen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S043",
+          "note": "Zeugenaussage vom 21.03.2019, insbesondere Nachfragen nach Telefonnummern."
+        },
+        {
+          "sourceId": "S044",
+          "note": "Deutsche Mobilfunkortung und Grenzen der Kausalbehauptung."
         }
       ],
       "openQuestions": [
-        "Zeitpunkt, Inhalt und Stellenwert marokkanischer Hinweise im Untersuchungsbericht prüfen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
+        "Eine abweichende konkrete Telefonnummernübermittlung nur anhand eines datierten Vorgangs oder Untersuchungsbefunds nachtragen."
       ],
       "occurrences": [
         {
@@ -6521,6 +7018,26 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "shortReason": "Marokkanische Warnungen sind belegt; bei diesen Hinweisen fragte Marokko selbst nach Telefonnummern in Deutschland.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S043",
+              "S044"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -7515,25 +8032,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Das niedersächsische Innenministerium wird von der SPD-Politikerin Daniela Behrens geführt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Amtliche Ministeriumsseite zum Veröffentlichungstag prüfen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Landtag führt Daniela Behrens als SPD-Mitglied seit 1994 und als niedersächsische Innenministerin seit Januar 2023. Der spätere Organisationsplan vom 23. November 2026 bestätigt sie an der Ministeriumsspitze. Die institutionelle Angabe ist belegt; eine parteipolitisch motivierte Weisung in einem konkreten Wahlfall folgt daraus nicht.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0115; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Amtliche Ministeriumsseite zum Veröffentlichungstag prüfen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S060",
+          "note": "Datierte Amtsbiografie und Parteizugehörigkeit."
+        },
+        {
+          "sourceId": "S059",
+          "note": "Späterer organisatorischer Kontrollbeleg."
         }
       ],
-      "openQuestions": [
-        "Amtliche Ministeriumsseite zum Veröffentlichungstag prüfen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0120",
@@ -7562,6 +8084,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S060",
+              "S059"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -7571,25 +8112,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Ein ministerieller Leitfaden konkretisiert die Verfassungstreueprüfung kommunaler Bewerber.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Tatsächlichen Erlass oder Leitfaden mit Datum lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Leitfaden konkretisiert das Verfahren für kommunale Hauptverwaltungsämter. Die amtliche Erläuterung des Landkreises bestätigt seinen Einsatz neben Gesetz und Rechtsprechung. Er ist eine Verwaltungshilfe; er ersetzt keine eigenständige gesetzliche Zulassungsvoraussetzung.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0116; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Tatsächlichen Erlass oder Leitfaden mit Datum lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S062",
+          "note": "Dokumentkopie, Titel und Zweck."
+        },
+        {
+          "sourceId": "S061",
+          "note": "Amtliche Bestätigung des verwendeten Leitfadens."
         }
       ],
-      "openQuestions": [
-        "Tatsächlichen Erlass oder Leitfaden mit Datum lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0121",
@@ -7618,6 +8164,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S062",
+              "S061"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -7627,25 +8192,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "AfD-Mitgliedschaft wird als gewichtiges Indiz, für sich allein aber als nicht ausreichend für fehlende Verfassungstreue behandelt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Leitfaden und Grundsätze individueller Prüfung direkt vergleichen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Abschnitt III.4 behandelt Mitgliedschaft in einer entsprechend eingestuften Partei als erhebliches Indiz und verlangt zusätzliche individuelle Aktivitäten sowie eine sorgfältige Gesamtwürdigung. Die im Gespräch mitgenannte Begrenzung ist wesentlich. Eine automatische Nichtzulassung allein wegen des Parteibuchs folgt daraus nicht.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0117; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Leitfaden und Grundsätze individueller Prüfung direkt vergleichen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S062",
+          "note": "Abschnitt III.4, gedruckte Seiten 10–12."
+        },
+        {
+          "sourceId": "S061",
+          "note": "Amtliche Erklärung zur notwendigen Einzelfallprüfung."
         }
       ],
-      "openQuestions": [
-        "Leitfaden und Grundsätze individueller Prüfung direkt vergleichen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0122",
@@ -7674,6 +8244,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S062",
+              "S061"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -7683,25 +8272,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Frühere AfD-Parlamentskandidaturen oder herausgehobene Parteiämter können eine Ausschlussempfehlung begründen.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Empfehlung von bindendem Ausschluss und erforderlichem Einzelfallbezug trennen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Leitfaden nennt herausgehobene Funktionen sowie Landes-, Bundes- und Europakandidaturen als relevante zusätzliche Aktivitäten. Sie können zusammen mit den übrigen Umständen eine negative Empfehlung tragen. Eine schematische Ausschlusspflicht wird daraus nicht; die Entscheidung liegt beim Wahlausschuss.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0118; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Empfehlung von bindendem Ausschluss und erforderlichem Einzelfallbezug trennen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S062",
+          "note": "Abschnitt III.4 und V, Kandidaturen, Funktionen und Entscheidung."
+        },
+        {
+          "sourceId": "S061",
+          "note": "Gesamtwürdigung und Zuständigkeit des Wahlausschusses."
         }
       ],
-      "openQuestions": [
-        "Empfehlung von bindendem Ausschluss und erforderlichem Einzelfallbezug trennen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0123",
@@ -7730,6 +8324,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S062",
+              "S061"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -8121,25 +8734,26 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Alischer Usmanow wurde in der Vergangenheit in der EU mit Sanktionen belegt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Historischen EU-Rechtsakt lesen; von der ungesicherten Behauptung aktueller Listung A0013 trennen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der historische EU-Rechtsakt nahm Usmanow am 28. Februar 2022 unter Eintrag 673 in die Sanktionsliste auf. Damit ist die frühere Listung unmittelbar belegt. Die Aussage enthält keine Behauptung, dass die Listung bis zum Veröffentlichungstag 2026 unverändert fortbestand.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0126; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Historischen EU-Rechtsakt lesen; von der ungesicherten Behauptung aktueller Listung A0013 trennen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S063",
+          "note": "Originalrechtsakt mit individuellem Eintrag und Datum."
         }
       ],
-      "openQuestions": [
-        "Historischen EU-Rechtsakt lesen; von der ungesicherten Behauptung aktueller Listung A0013 trennen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0131",
@@ -8168,6 +8782,24 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S063"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -8177,25 +8809,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Eine Forbes-Darstellung über Usmanows Verhältnis zu Putin floss in die EU-Listungsbegründung ein.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das EuG führt den Forbes-Beitrag vom 2. Februar 2022 in Rn. 100 als Teil der ersten Belegakte auf. Rn. 174 bestätigt diesen Zusammenhang. Damit ist die Verwendung als Listungsbeleg dokumentiert; daraus folgt keine Bestätigung sämtlicher Artikelbehauptungen.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0127; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S072",
+          "note": "EuG-Urteil über Drittanbieter gelesen; begrenzte Aussage zur Belegakte beziehungsweise zum Verbreitungsverbot."
+        },
+        {
+          "sourceId": "S073",
+          "note": "Erfolgloser Abrufversuch – kein Sachbeleg. Tatsächlich gelesen: Entscheidungswiedergabe S072."
         }
       ],
-      "openQuestions": [
-        "Historischen EU-Rechtsakt und zugrunde liegende Belege vergleichen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0132",
@@ -8224,6 +8861,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gerichtliche Beschreibung der Belegakten und des späteren Hamburger Verfahrens gelesen; erfolglosen amtlichen Abruf getrennt dokumentiert.",
+            "sourceIds": [
+              "S024",
+              "S072",
+              "S073"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -8233,25 +8889,30 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Das Landgericht Hamburg untersagte Forbes eine bestimmte Tatsachenbehauptung über Usmanow.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Rn. 155 und 180 des EuG-Urteils bestätigen ein Hamburger Verbreitungsverbot vom 19. Januar 2024 zur behaupteten geschäftlichen Vertretung Putins. Festgestellt wird hier das Verbot, keine umfassende Entlastung Usmanows. Das EuG dokumentiert zugleich den damaligen Berufungsstand. Vollständige Hamburger Urteilsgründe und spätere Rechtskraft wurden nicht eingesehen.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Ergänzende Sachrecherche durch Codex am 29.11.2026 auf Grundlage der erneut vollständig gelesenen Originalplayer-Textanzeige; kein Originalton gehört, Sprecher und Zeitmarken bleiben unbestätigt beziehungsweise ungefähr.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0128; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Belegt. Frühere Begründung: Noch nicht geprüft – Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Erneut im Zusammenhang gelesene Originalplayer-Textfundstelle; kein externer Sachbeleg."
+        },
+        {
+          "sourceId": "S072",
+          "note": "EuG-Urteil über Drittanbieter gelesen; begrenzte Aussage zur Belegakte beziehungsweise zum Verbreitungsverbot."
+        },
+        {
+          "sourceId": "S073",
+          "note": "Erfolgloser Abrufversuch – kein Sachbeleg. Tatsächlich gelesen: Entscheidungswiedergabe S072."
         }
       ],
-      "openQuestions": [
-        "Gerichtsentscheidung oder belastbare amtliche Mitteilung mit Aktenzeichen und Tenor lesen.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "2YKo9Y53UnI-O0133",
@@ -8280,6 +8941,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "research": {
+        "gap": null,
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gerichtliche Erwähnung und Bestätigung des Verbreitungsverbots gelesen; Reichweite gegenüber einer pauschalen Wahrheits- oder Entlastungsfeststellung begrenzt.",
+            "sourceIds": [
+              "S024",
+              "S072",
+              "S073"
+            ],
+            "result": "Erfassten Sachkern mit den ausdrücklich genannten Grenzen bewertet; keine audiovisuelle Gesamtverifikation."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {
@@ -8513,24 +9193,27 @@
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
       "description": "Hamburger Justizverwaltung und Bundesministerien hätten die Zustellung einer Klage gegen die EU blockiert.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Noch nicht geprüft – BGH-Beschluss vollständig lesen; Beteiligung und Rechtsgründe jedes Organs differenzieren.",
-      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Die veröffentlichten BGH-Gründe bestätigen eine verweigerte Zustellung. Verantwortlich war der Landgerichtspräsident als Justizverwaltung; nach Rücksprache verwies das Bundesamt für Justiz auf Bedenken des Auswärtigen Amts. Der BGH hielt die Ablehnung für rechtswidrig. Eine Weisung des Bundesjustizministeriums oder ein gemeinsames politisches Motiv ist damit nicht nachgewiesen. Verfahrensgegenstand war die Klage gegen den Rat, nicht bloß die Übermittlung eines Forbes-Urteils.",
+      "assessmentBasis": "Codex, 24.11.2026: erneute chronologische Erfassung im vollständig gelesenen Originalplayertext; Sachrecherche nur im einzeln dokumentierten Umfang. Keine gehörte Originaltonspur, keine bestätigten Sprecher und keine durchgehende Bildprüfung. Nachrecherche 29.11.2026 durch Codex: deutsche Originalplayertext-Fundstelle erneut im Zusammenhang gelesen und zugeordnete Sachquellen geöffnet. Kein Originalton gehört; Sprecher und Zeitpräzision bleiben unverändert.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Chronologischer Erfassungsdurchgang nach der am 24.11.2026 ergänzten Methode, Kandidat K0133; keine Migration eines Altprüfpunkts.",
-        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen."
+        "assessmentChange": "Codex, 24.11.2026: bisher nicht einzeln erfasster Prüfgegenstand; keine frühere Sachbewertung übernommen. Nachrecherche 29.11.2026 (Codex): vorher Offen ohne Urteil, jetzt Teilweise belegt. Frühere Begründung: Noch nicht geprüft – BGH-Beschluss vollständig lesen; Beteiligung und Rechtsgründe jedes Organs differenzieren."
       },
       "sourceRefs": [
         {
           "sourceId": "S024",
-          "note": "Erneut gelesener Originalplayertext: Herkunft und Kontext, kein unabhängiger Sachbeleg."
+          "note": "Am 29.11.2026 erneut gelesene Originalplayertext-Fundstelle; kein Sachbeleg."
+        },
+        {
+          "sourceId": "S027",
+          "note": "Randnummern 1–10 und Zuständigkeitsgründe erneut gelesen."
         }
       ],
       "openQuestions": [
-        "BGH-Beschluss vollständig lesen; Beteiligung und Rechtsgründe jedes Organs differenzieren.",
-        "Originalton und konkrete Sprecherzuordnung an dieser Stelle kontrollieren."
+        "Eine behauptete unmittelbare Beteiligung des Bundesjustizministeriums und politische Motive müssten gesondert belegt werden."
       ],
       "occurrences": [
         {
@@ -8560,6 +9243,25 @@
         "assessedOn": "2026-11-24",
         "assessedBeforeVerdict": true,
         "reviews": []
+      },
+      "shortReason": "Die Zustellungsverweigerung ist belegt; das Bundesamt für Justiz ist vom Bundesjustizministerium zu unterscheiden.",
+      "research": {
+        "gap": null,
+        "confidence": "Mittel",
+        "rounds": [
+          {
+            "date": "2026-11-29",
+            "agent": "Codex",
+            "strategy": "Gezielte Suche in der Projekt-Wissensdatenbank und eigener Abgleich der Originalfundstelle mit den genannten Sachquellen.",
+            "sourceIds": [
+              "S024",
+              "S027"
+            ],
+            "result": "Sachprüfung des erfassten Gegenstands abgeschlossen; verbleibende Grenzen stehen in Begründung und offenen Fragen."
+          }
+        ],
+        "missingInformation": null,
+        "conflicts": null
       }
     },
     {

@@ -1,0 +1,2363 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "BcNmM1FpkUI",
+    "videoUrl": "https://www.youtube.com/watch?v=BcNmM1FpkUI",
+    "durationSeconds": 1230,
+    "asOf": "2026-11-29",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "Kai sichtete das deutschsprachige YouTube-Transkript über die gesamte Laufzeit und verglich die zentralen Einspieler mit der offiziellen Langfassung. Keine Übernahme von Volltranskript oder Medien.",
+    "coverageNote": "Gesamtes Player-Transkript gesichtet; erfasste Aussagen einzeln belegt oder mit Prüfgrenze markiert. Keine lückenlose manuelle Bild-, Ton- und Sprecherprüfung. Aussagen der Einspieler sind vom WELT-Index getrennt."
+  },
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "WELT-Studiomoderation",
+      "videoRole": "Moderation",
+      "identityBasis": "Einleitung, Anreden und klar abgegrenzte Fragen im Originalplayer-Transkript; Name nicht sicher abgelesen."
+    },
+    {
+      "id": "SP02",
+      "name": "WELT-Podcast-Hosts",
+      "videoRole": "Redaktionelle Einordnung",
+      "identityBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel."
+    },
+    {
+      "id": "SP03",
+      "name": "Alice Weidel",
+      "videoRole": "Zitierte Interviewperson",
+      "identityBasis": "Als Weidel-Ausschnitte angekündigte Einspieler, mit der offiziellen Langfassung verglichen."
+    },
+    {
+      "id": "SP04",
+      "name": "Philipp Peyman Engel",
+      "videoRole": "Zitierter Chefredakteur der Jüdischen Allgemeinen",
+      "identityBasis": "Im Beitrag redaktionell angekündigter Einspieler; keine unabhängige Behauptung des Senders."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "WELT Nachrichtensender: Nachgespräch mit den Podcast-Hosts",
+      "url": "https://www.youtube.com/watch?v=BcNmM1FpkUI",
+      "details": "Titel, Kanal, Datum, 20:30 Laufzeit und deutsches Player-Transkript.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "YouTube-Originalplayer und durchgängig laufende deutsche automatische Untertitel."
+    },
+    {
+      "id": "S002",
+      "title": "WELT/Podigee: vollständiges Weidel-Interview",
+      "url": "https://zur-wahrheit-gehoert.podigee.io/1-alice-weidel-im-interview-das-weltbild-der-afd-chefin",
+      "details": "Offizielle Podcastfassung mit Transkript. Zeitmarken daraus sind nicht Zeitmarken des Reaktionsvideos.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S003",
+      "title": "ZDF: Politbarometer vom 27. November 2026",
+      "url": "https://presseportal.zdf.de/pressemitteilung/zdf-politbarometer-november-ii-2026",
+      "details": "Bundesweite Wahlprojektion: AfD 28, Union 21 Prozent.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S004",
+      "title": "Bundeswahlleiterin: Bundestagswahl 2025 – Endergebnis",
+      "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html",
+      "details": "Zweitstimmen und Sitze nach Parteien.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S005",
+      "title": "Landtag Sachsen-Anhalt: Einberufung zur Wahl am 8. Dezember",
+      "url": "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026",
+      "details": "Die Nominierungen und der Termin sind belegt, ein Wahlergebnis noch nicht.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S006",
+      "title": "Bundeswahlleiterin: Landtagswahl in Sachsen-Anhalt",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
+      "details": "Amtliches Endergebnis: 43,8 Prozent und 39 von 83 Sitzen für die AfD.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S007",
+      "title": "Die Linke Berlin: Erklärung zum Fraktionsausschluss von Vanessa Emde",
+      "url": "https://dielinke.berlin/aktuelles/news/gemeinsame-erklaerung-des-fraktionsvorstandes-und-der-landesvorsitzenden-der-linken-berlin-zum-ausschluss-von-vanessa-emde/",
+      "details": "Beschluss, Stimmen und offizielle Gründe aus Sicht der Fraktion; keine unabhängige Bewertung Emdes.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S008",
+      "title": "Berliner Zeitung: zeitgenössischer Bericht über Gottschalks gelöschten Post",
+      "url": "https://www.berliner-zeitung.de/article/kein-existenzrecht-afd-mann-gottschalk-wettert-gegen-parteifreund-post-geloescht-10631411",
+      "details": "Der Bericht dokumentiert den gelöschten Beitrag und seine Bezugnahme; der Originalpost war nicht zugänglich.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S009",
+      "title": "Zentralrat der Juden: öffentlich beschriebene Zusammensetzung der Organe",
+      "url": "https://www.zentralratderjuden.de/der-zentralrat/organe/",
+      "details": "Organe mit verlinkten Angaben zu Ratsversammlung, Direktorium und Präsidium.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S010",
+      "title": "WELT: Josef Schusters Stellungnahme zum Vorwurf von Weidel",
+      "url": "https://www.welt.de/politik/deutschland/article6b0964196a4ea151d91c23a0/zentralrat-reagiert-auf-weidel-die-afd-sucht-seit-jahren-nach-einem-feigenblatt-fuer-ihre-ressentimentgeladene-politik.html",
+      "details": "Marc Felix Serrao, 27. November 2026. Direkt eingeholte Stellungnahme des Betroffenen; bestätigt auch die Zuordnung der Interviewaussage.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S011",
+      "title": "Deutscher Bundestag: Ausschussprotokoll zur Berlinale 2024",
+      "url": "https://www.bundestag.de/resource/blob/1011206/PA22_54_Sitzung-10-04-2024_oe-pdf.pdf",
+      "details": "Dokumentiert Roths damaligen Widerspruch, nicht ihre Motive.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S012",
+      "title": "Landesamt für Verfassungsschutz: AfD-Landesverband Sachsen",
+      "url": "https://www.verfassungsschutz.sachsen.de/alternative-fuer-deutschland-afd-landesverband-sachsen-6270.html",
+      "details": "Einstufung des Landesverbands und gerichtliche Einordnung.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S013",
+      "title": "Verfassungsschutz in Sachsen-Anhalt: Landesbericht",
+      "url": "https://mi.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/MI/3._Themen/Verfassungsschutz/Referat_44/VSB_2025_gesamtfassung_Presse.pdf",
+      "details": "Einstufung des dortigen Landesverbands; keine Aussage über ein bundesweites Parteiverbot.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S014",
+      "title": "AfD: Grundsatzprogramm, Abschnitt 13.4",
+      "url": "https://afd-niedersachsen.de/wp-content/uploads/2022/03/afd-grundsatzprogramm_web-version-min.pdf#page=87",
+      "details": "Forderungen zum Schächten, zur Elektrokurzzeitbetäubung und zum Import.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S015",
+      "title": "§ 4a TierSchG",
+      "url": "https://www.gesetze-im-internet.de/tierschg/__4a.html",
+      "details": "Grundsatz der Betäubung und religiöse Ausnahmegenehmigung.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S016",
+      "title": "Landgericht Halle: zwei rechtskräftige Höcke-Urteile",
+      "url": "https://lg-hal.sachsen-anhalt.de/fileadmin/tsa_rssinclude/landgericht-halle_11_09_2025_pressemitteilung_lg-hal-verurteilungen-des-herrn-bjoern-u-hoecke-wegen-verwendens-von-kennzeichen-verfassungswidriger-organisationen-rechtskraeftig.pdf",
+      "details": "Zwei Fälle des Verwendens von Kennzeichen verfassungswidriger Organisationen; Ablauf in beiden Fällen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S017",
+      "title": "BfV-Gutachtentext: Parteiausschlussverfahren",
+      "url": "https://afd-gutachten.de/gutachten/04-teil-1-entwicklung-machtzentren-und-vorfeld-der-alternative-/04-abgrenzungsmassnahmen/01-ordnungsmassnahmen/01-parteiausschlussverfahren/",
+      "details": "Öffentlich zugängliche Abschrift: Frauke Petry als treibende Kraft, Weidel als Unterstützerin.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S018",
+      "title": "Der Freitag / Itidal: Buchpassage und Heideggers Rektoratsrede",
+      "url": "https://itidal.de/tillschneider-afd-unis-umbauen-1933/",
+      "details": "Verweist auf eine Übernahme des Redetitels; kein Ersatz für die konkrete Seite der Buchausgabe.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S019",
+      "title": "Thüringen: INSA-Erhebung vom 6. November 2026",
+      "url": "https://wahlergebnisse.io/en/umfrage/thueringen/insa/2026-11-06",
+      "details": "Archiviert die Erhebung im Auftrag von FUNKE Medien Thüringen. AfD 40, BSW 5 Prozent.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S020",
+      "title": "Bundeswahlleiterin: voraussichtliche Wahltermine",
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html?m=0",
+      "details": "Reguläre Landtagswahlen in Thüringen, Sachsen und Brandenburg im Herbst 2029.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S021",
+      "title": "WELT: Interview mit Maximilian Krah zur Migration",
+      "url": "https://www.welt.de/politik/video6b054b4939a3e8110f0e9b40/streit-um-migrationskurs-wir-muessen-gegenueber-den-scharfmachern-endlich-klare-kante-zeigen.html",
+      "details": "Krahs eigene Kritik an Maximalforderungen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S022",
+      "title": "Deutschlandfunk: Chrupallas Forderung aus einem BILD-Podcast",
+      "url": "https://www.deutschlandfunk.de/afd-chef-chrupalla-fordert-rueckfuehrung-von-bis-zu-2-6-millionen-auslaendern-100.html",
+      "details": "Zeitgenössische Wiedergabe, Höchstzahl und Bedingung für Schutzberechtigte; kein Gesetzesnachweis.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S023",
+      "title": "Bundesverfassungsgerichtsgesetz § 43",
+      "url": "https://www.gesetze-im-internet.de/bverfgg/__43.html",
+      "details": "Antragsberechtigung im Parteiverbotsverfahren.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S024",
+      "title": "Hamburgische Bürgerschaft: Beschlussprotokoll vom 30. September 2026",
+      "url": "https://www.hamburgische-buergerschaft.de/resource/blob/1225322/3c2e8e2cd174e63c589c5041e2753892/30-vorl-beschlussprotokoll-30-09-2026-002--data.pdf#page=4",
+      "details": "Vorläufiges Beschlussprotokoll, Blatt 4, TOP 44, Drucksache 23/5399, mehrheitlich angenommen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S025",
+      "title": "Grundgesetz: Artikel 52 Absatz 3",
+      "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+      "details": "Abstimmung des Bundesrates grundsätzlich mit mindestens der Mehrheit seiner Stimmen.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S026",
+      "title": "Bundestag: Reform des Nachrichtendienstrechts",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530",
+      "details": "Abstimmung am Freitag, 13. November 2026.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S027",
+      "title": "Bundesrat: Gesetzesbeschluss des Bundestags zur Nachrichtendienstreform",
+      "url": "https://dserver.bundestag.de/brd/2026/0694-26.pdf",
+      "details": "BR-Drs. 694/26: Maßgaben, insbesondere zu §§ 59 und 60 BVerfSchG-E; keine Ausfertigung. Artikel 24 nennt grundsätzlich den 31. Dezember 2026, für Artikel 4 den 1. Januar 2033; das sind Termine im Beschluss, keine bereits erfolgte Verkündung.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S028",
+      "title": "Berliner Senatskanzlei: Vorschau auf die Bundesratssitzung am 18. Dezember 2026",
+      "url": "https://www.berlin.de/rbmskzl/politik/senatskanzlei/bundesangelegenheiten/der-bundesrat/vorschau-auf-die-bundesratssitzung-1616077.php",
+      "details": "Vorschau für die zweite Beratung der Nachrichtendienstreform (BR-Drs. 694/26); kein Beschluss.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S029",
+      "title": "§ 2 BVerfSchG: Aufbau des Verfassungsschutzes",
+      "url": "https://www.gesetze-im-internet.de/bverfschg/__2.html",
+      "details": "Das Bundesamt untersteht dem Bundesinnenministerium.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S030",
+      "title": "Bundestagsdrucksache 20/7650: Regierungsantwort zum Haldenwang-Zitat",
+      "url": "https://dserver.bundestag.de/btd/20/076/2007650.pdf",
+      "details": "Schriftliche Frage 55 dokumentiert Wortlaut und ZDF-Fundstelle; die Antwort beschreibt die gesetzlichen Aufgaben.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S031",
+      "title": "bpb: Einordnung des Eilverfahrens zur Bundes-AfD",
+      "url": "https://www.bpb.de/themen/rechtsextremismus/dossier-rechtsextremismus/581268/rechtsextremismus-in-deutschland-seit-1945/",
+      "details": "Unterscheidet Landesverbände und den Kölner Eilbeschluss zur Bundespartei.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S032",
+      "title": "Universität Bayreuth: Dissertation Alice Weidel",
+      "url": "https://www.eref.uni-bayreuth.de/id/eprint/24627/",
+      "details": "Universität Bayreuth: Dissertation Alice Weidel",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S033",
+      "title": "AfD: Wahlprogramm zur Bundestagswahl 2025",
+      "url": "https://www.bundeswahlleiterin.de/dam/jcr/e7f3790a-e688-47fa-b1b5-3a28166a55dd/afd.pdf",
+      "details": "Partei beschreibt ihr familienpolitisches Leitbild; kein Tatsachenurteil über konkrete Familien.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S034",
+      "title": "Deutscher Bundestag: Vertrag mit dem Zentralrat der Juden",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2023/kw42-de-zentralrat-971400",
+      "details": "Einstimmige Annahme des Vertragsgesetzes am 19. Oktober 2023; Anhebung der jährlichen Staatsleistung auf 22 Mio. Euro.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Quelle aus dem Originalcheck; für die jeweils genannte Sachfrage herangezogen."
+    },
+    {
+      "id": "S035",
+      "title": "AfD-Bundestagsfraktion: öffentliche Biografie von Alice Weidel",
+      "url": "https://afdbundestag.de/abgeordnete/dr-alice-weidel/",
+      "details": "Nennt das wirtschaftswissenschaftliche Studium an der Universität Bayreuth.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den beschriebenen Prüfpunkt."
+    },
+    {
+      "id": "S036",
+      "title": "Bundestag: namentliche Abstimmung über die Reform",
+      "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung/?id=1045",
+      "details": "308 Ja-Stimmen, 190 Nein-Stimmen, 71 Enthaltungen; Einzelergebnisse nach Fraktion.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den genannten Prüfpunkt."
+    },
+    {
+      "id": "S037",
+      "title": "BILD: Bericht zum eigenen Gespräch mit Tino Chrupalla",
+      "url": "https://m.bild.de/politik/inland/syrer-afghanen-ukrainer-afd-chef-macht-brisante-abschiebe-rechnung-auf-6afed32c4d1895cf2a8f1045",
+      "details": "Belegt den Gesprächsursprung und die Zahl in der Berichterstattung des Podcast-Herausgebers; frei sichtbarer Teil enthält nicht das vollständige Gespräch.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Veröffentlichte Quelle für den genannten Prüfpunkt."
+    },
+    {
+      "id": "S038",
+      "title": "BILD: öffentlich abgebildeter Screenshot des gelöschten Gottschalk-Posts",
+      "url": "https://m.bild.de/politik/inland/geloeschter-israel-post-jetzt-hat-auch-die-afd-einen-emde-streit-6b054b5a6c27b799309d011d",
+      "details": "Der Artikel vom 24. November 2026 zeigt den Wortlaut in einer Abbildung des gelöschten X-Beitrags mit sichtbarem Accountnamen und eingebettetem Beitrag von Robert Lambrou. Die Abbildung wurde direkt geprüft, der Live-Originalpost war nicht zugänglich.",
+      "accessedOn": "2026-11-29",
+      "accessBasis": "Öffentlich dokumentierte Abbildung des Posts; keine eigene Kopie im Repository."
+    }
+  ],
+  "legacyPoints": [],
+  "claims": [
+    {
+      "id": "BcNmM1FpkUI-A0001",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Der WELT-Podcast startete am Veröffentlichungstag mit Alice Weidel; die Hosts sind Marc Felix Serrao und Andreas Rosenfelder.",
+      "verdict": "Belegt",
+      "reason": "Der offizielle Episodeneintrag nennt den 27. November, Folge 1, den Gast und beide Hosts.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0001",
+          "startSeconds": 9,
+          "endSeconds": 39,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einleitung, Anreden und klar abgegrenzte Fragen im Originalplayer-Transkript; Name nicht sicher abgelesen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0002",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Die AfD liegt in aktuellen bundesweiten Wahlprojektionen vorne.",
+      "verdict": "Belegt",
+      "reason": "Die Projektion vom 27. November weist 28 Prozent für die AfD und 21 Prozent für CDU/CSU aus. Das ist keine Wahl und keine Mehrheitsgarantie.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0002",
+          "startSeconds": 43,
+          "endSeconds": 50,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0003",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Die AfD sei nach jüngsten Wahlergebnissen die erfolgreichste deutsche Partei.",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Ohne Ebene, Region oder Maßstab ist das zu pauschal. Die Aussage passt zum jüngsten Beispiel Sachsen-Anhalt (43,8 Prozent), nicht zur letzten Bundestagswahl (AfD 20,8 Prozent, CDU/CSU zusammen 28,6 Prozent). Als Beurteilung aktueller Projektionen ist der Befund gesondert erfasst.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0003",
+          "startSeconds": 43,
+          "endSeconds": 51,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Ein Spitzenwert in Sachsen-Anhalt und ein Umfragevorsprung sind kein bundesweiter Wahlsieg."
+    },
+    {
+      "id": "BcNmM1FpkUI-A0004",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "In Sachsen-Anhalt steht eine Wahl an, bei der erstmals ein AfD-Ministerpräsident gewählt werden könnte.",
+      "verdict": "Belegt",
+      "reason": "Der Landtag kündigte die Wahl für den 8. Dezember an und nennt einen AfD-Wahlvorschlag. Die AfD verfügt allein nicht über die nötige Mehrheit; der Ausgang ist offen.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0004",
+          "startSeconds": 50,
+          "endSeconds": 58,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0005",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Weidel antwortet im gezeigten Austausch auf die Frage nach Israels Existenzrecht nicht mit einem ausdrücklichen Ja.",
+      "verdict": "Belegt",
+      "reason": "In der offiziellen Langfassung bei ca. 50:28–51:48 und im Einspieler verweist Weidel auf Souveränität, Anträge und die Haltung ihrer Partei. Auch auf die daran anschließende Frage nach Staatsräson folgt kein ausdrückliches Ja. Das ist keine ausdrückliche Verneinung und keine Aussage über alle anderen Interviews.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0005",
+          "startSeconds": 179,
+          "endSeconds": 252,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einleitung, Anreden und klar abgegrenzte Fragen im Originalplayer-Transkript; Name nicht sicher abgelesen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0006",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Weidel erklärt die AfD im Einspieler zur einzigen Partei, die jüdisches Leben in Deutschland schütze.",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Das ist eine politische Selbstbeschreibung. Ihr ausschließlicher Tatsachenkern blendet Schutzmaßnahmen staatlicher und zivilgesellschaftlicher Akteure und den parteiübergreifenden Bundestagsbeschluss zum Staatsvertrag mit dem Zentralrat aus.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S034",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0006",
+          "startSeconds": 141,
+          "endSeconds": 153,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Als Weidel-Ausschnitte angekündigte Einspieler, mit der offiziellen Langfassung verglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Alleinvertretungsanspruch lässt dokumentierten Schutz und Förderung durch andere Akteure außer Acht.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Distanziert",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0007",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Weidel behauptet im Einspieler, die CDU steuere den Zentralrat der Juden in Deutschland.",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Ein steuernder Vorgang, eine Weisung oder eine CDU-Ernennungsrolle sind nicht belegt. Der Zentralrat beschreibt eigene Wahlorgane. Schusters Widerspruch dokumentiert seine Position, kann aber allein nicht jede informelle Einflussnahme ausschließen.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0007",
+          "startSeconds": 157,
+          "endSeconds": 176,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Als Weidel-Ausschnitte angekündigte Einspieler, mit der offiziellen Langfassung verglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Weder eine konkrete Weisung noch ein Mechanismus der behaupteten Steuerung ist belegt.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Distanziert",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0008",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Kay Gottschalk bestritt in einem später gelöschten Beitrag ein allgemeines Existenzrecht von Nationen.",
+      "verdict": "Belegt",
+      "reason": "Die von BILD am 24. November veröffentlichte Abbildung zeigt den Account @gottschalkmdb und den vollständigen Wortlaut des Kommentars. Darin bestreitet Gottschalk ein allgemeines Existenzrecht von Nationen und zitiert Lambrous Beitrag zur Israel-Reise. Die Berliner Zeitung berichtet am selben Tag über dieselbe Äußerung und die Löschung. Die Prüfung bezieht sich auf die dokumentierte Äußerung, nicht auf eine offizielle AfD-Position. Der Live-Originalpost war nicht zugänglich.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung und Nachprüfung durch Kai am 2026-11-29: von Nicht ausreichend belegbar zu Belegt nach Sichtung der öffentlich dokumentierten Abbildung des Posts."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S038",
+          "note": "Wortlaut und Accountname in der öffentlich gezeigten Abbildung kontrolliert."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0008",
+          "startSeconds": 208,
+          "endSeconds": 231,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die veröffentlichte Abbildung des gelöschten Posts dokumentiert Gottschalks Wortlaut und den Bezug zu Lambrou."
+    },
+    {
+      "id": "BcNmM1FpkUI-A0009",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Vanessa Emde wurde aus der Berliner Linksfraktion ausgeschlossen.",
+      "verdict": "Belegt",
+      "reason": "Die Fraktion dokumentiert ihren Beschluss vom 24. November mit 33 Ja-Stimmen.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0009",
+          "startSeconds": 219,
+          "endSeconds": 226,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0010",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Emdes Aussage zum Existenzrecht sei der Grund ihres Fraktionsausschlusses gewesen.",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die Aussage gehört zum öffentlichen Streit. Die Erklärung der Fraktion nennt jedoch außerdem den Umgang mit gemeinsamen Beschlüssen und eine aus ihrer Sicht verweigerte Zusammenarbeit. Sie begründet den Ausschluss nicht mit einem einzelnen Satz allein.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0010",
+          "startSeconds": 219,
+          "endSeconds": 227,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Fraktion nennt mehrere Gründe; der Streit um Israel allein erklärt den Beschluss nicht."
+    },
+    {
+      "id": "BcNmM1FpkUI-A0011",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Zentralratspräsident Josef Schuster widersprach Weidel und verband das mit Kritik an der AfD.",
+      "verdict": "Belegt",
+      "reason": "Die veröffentlichte Stellungnahme bestätigt die im Studio als sinngemäß markierte Wiedergabe. Sie ist eine direkte Quelle für Schusters Reaktion, keine unabhängige Bestätigung jedes darin bewerteten Vorgangs.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0011",
+          "startSeconds": 260,
+          "endSeconds": 347,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0012",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Claudia Roth widersprach 2024 dem Genozidvorwurf bei der Berlinale und berichtete später von Druck in der Debatte.",
+      "verdict": "Belegt",
+      "reason": "Das Bundestagsprotokoll dokumentiert Roths damalige Haltung; WELT dokumentiert ihre spätere Äußerung und den Widerspruch des Zentralrats. Die Ursachen oder das tatsächliche Ausmaß von Druck sind nicht damit nachgewiesen.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0012",
+          "startSeconds": 285,
+          "endSeconds": 320,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0013",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Der von Roth geschilderte Druck des Zentralrats sei tatsächlich ausgeübt worden.",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Der Beitrag referiert Roths Darstellung und nennt die Zurückweisung. Die Quellen belegen deren öffentlichen Widerspruch, nicht den tatsächlichen Druckvorgang. Dieser Punkt wird WELT nicht als eigener Vorwurf zugerechnet.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0013",
+          "startSeconds": 308,
+          "endSeconds": 322,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Dokumentiert sind Roths Darstellung und der Widerspruch des Zentralrats, nicht der behauptete Vorgang.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Claudia Roth",
+        "presentation": "Sinngemäße Wiedergabe",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Die Hosts kennzeichnen die Darstellung als Aussage Roths und nennen den Widerspruch.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0014",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Engel spricht von einer großen Mehrheit der jüdischen Gemeinschaft, die seine Sorge vor der AfD teile.",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Der Chefredakteur beschreibt eine Wahrnehmung aus seiner Arbeit. Der Beitrag nennt keine methodisch einschlägige repräsentative Erhebung für diese Mehrheitsbehauptung; eine Stellungnahme des Zentralrats ist keine solche Erhebung.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0014",
+          "startSeconds": 363,
+          "endSeconds": 375,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Im Beitrag redaktionell angekündigter Einspieler; keine unabhängige Behauptung des Senders.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Quelle belegt eine institutionelle Stellungnahme, aber keine repräsentative Mehrheit.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Philipp Peyman Engel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0015",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "In mehreren Bundesländern stufen Verfassungsschutzbehörden AfD-Landesverbände als gesichert oder erwiesen rechtsextremistisch ein.",
+      "verdict": "Belegt",
+      "reason": "Die Einstufungen sind beispielsweise für Sachsen und Sachsen-Anhalt behördlich dokumentiert. Zwischen Verdachtsfall, erwiesener Bestrebung, gerichtlicher Kontrolle und Parteiverbot ist zu unterscheiden.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S031",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0015",
+          "startSeconds": 370,
+          "endSeconds": 400,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Im Beitrag redaktionell angekündigter Einspieler; keine unabhängige Behauptung des Senders.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Philipp Peyman Engel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0016",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Engel sagt, die AfD wolle koscheres Fleisch verbieten.",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Das AfD-Programm richtet sich gegen bestimmte Schlachtverfahren, darunter betäubungsloses Schächten, und verlangt Beschränkungen für nicht glaubhaft zertifizierte Importe. § 4a TierSchG kennt derzeit religiöse Ausnahmen. Das kann die Versorgung mit koscherem Fleisch betreffen, ist aber kein pauschales Verbot sämtlicher koscherer Fleischprodukte.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0016",
+          "startSeconds": 426,
+          "endSeconds": 442,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Im Beitrag redaktionell angekündigter Einspieler; keine unabhängige Behauptung des Senders.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Gefordert werden Schlacht- und Importbeschränkungen, kein pauschales Verbot jedes koscheren Fleisches.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Philipp Peyman Engel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0017",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Björn Höcke wurde mehrfach wegen der Verwendung einer verbotenen SA-Parole verurteilt.",
+      "verdict": "Belegt",
+      "reason": "Das Landgericht Halle dokumentiert zwei rechtskräftige Verurteilungen. In einem Fall sprach Höcke die Losung vollständig; im zweiten ließ er das Publikum den Rest ergänzen.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0017",
+          "startSeconds": 475,
+          "endSeconds": 494,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einleitung, Anreden und klar abgegrenzte Fragen im Originalplayer-Transkript; Name nicht sicher abgelesen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0018",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Weidel unterstützte 2017 einen Parteiausschlussversuch gegen Höcke.",
+      "verdict": "Belegt",
+      "reason": "Die veröffentlichte Dokumentation nennt den AfD-Bundesvorstand als Verfahrensinitiator, Frauke Petry als treibende Kraft und Weidel als Unterstützerin. Sie betrieb keinen erfolgreichen persönlichen Ausschluss.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0018",
+          "startSeconds": 501,
+          "endSeconds": 532,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0019",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Tillschneider zitierte in seinem Buch zur Kulturpolitik Heideggers Rektoratsrede von 1933.",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Eine spätere Analyse dokumentiert eine Bezugnahme auf den Redetitel. Die konkrete Buchseite und der Umfang eines wörtlichen Zitats konnten nicht unmittelbar kontrolliert werden.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0019",
+          "startSeconds": 534,
+          "endSeconds": 552,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Hinweise auf die Bezugnahme liegen vor; der genaue Buchwortlaut blieb ungeprüft."
+    },
+    {
+      "id": "BcNmM1FpkUI-A0020",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Eine aktuelle Thüringen-Umfrage ließe rechnerisch eine AfD-BSW-Mehrheit im Landtag zu.",
+      "verdict": "Belegt",
+      "reason": "INSA meldete 40 Prozent für die AfD und 5 für das BSW. Legt man nur die im Umfragetableau mit mindestens 5 Prozent einzeln ausgewiesenen Parteien zugrunde, ergibt sich 45 von 88 Punkten. Das ist ein Rechenbeispiel, kein Sitz- oder Koalitionsergebnis; Rundung, Einzelparteien und Mandatsregeln können es ändern.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0020",
+          "startSeconds": 584,
+          "endSeconds": 595,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0021",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Die nächsten regulären Landtagswahlen in Thüringen, Sachsen und Brandenburg liegen im selben Wahljahr.",
+      "verdict": "Belegt",
+      "reason": "Die Bundeswahlleiterin nennt Herbst 2029 für alle drei. Die Jahreszahl ist im automatischen Untertitel des WELT-Beitrags unvollständig; aus dem Fragment wird kein Zahlendreher konstruiert.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0021",
+          "startSeconds": 594,
+          "endSeconds": 609,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0022",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Maximilian Krah wandte sich öffentlich gegen Maximalforderungen zur Remigration.",
+      "verdict": "Belegt",
+      "reason": "Krah kritisiert die Maximalforderungen im veröffentlichten Interview selbst. Damit ist ein öffentlich erkennbarer Richtungsstreit dokumentiert; Weidels Darstellung von Einigkeit hebt diese Differenz nicht auf.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S021",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0022",
+          "startSeconds": 702,
+          "endSeconds": 729,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0023",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Chrupalla habe gesagt, 2,6 Millionen Menschen müssten das Land verlassen.",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die wiedergegebene politische Forderung nennt bis zu 2,6 Millionen und umfasst Gruppen nur unter der Annahme eines späteren Wegfalls von Schutzgründen. Die Zahl ist keine Bestandszahl aktuell Ausreisepflichtiger. Die Zusammenfassung lässt sowohl die Obergrenze als auch die Bedingungen weg.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S037",
+          "note": "Bericht aus dem Medienhaus des Originalpodcasts; Bedingungen in der zugänglichen Wiedergabe des Deutschlandfunks."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0023",
+          "startSeconds": 756,
+          "endSeconds": 777,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Chrupallas Zahl ist eine Obergrenze unter Bedingungen und keine Zahl aktuell Ausreisepflichtiger."
+    },
+    {
+      "id": "BcNmM1FpkUI-A0024",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Prognose",
+      "status": "Abgeschlossen",
+      "description": "Weidel erwartet 2027 den Versuch eines AfD-Verbotsverfahrens.",
+      "verdict": "Meinung / Prognose",
+      "reason": "Im Original spricht sie über ein erwartetes Vorgehen. Ein Verbotsantrag wäre von einem berechtigten Verfassungsorgan zu stellen; entscheiden würde das Bundesverfassungsgericht. Keine Feststellung, dass es schon ein Verfahren gibt.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0024",
+          "startSeconds": 791,
+          "endSeconds": 801,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Als Weidel-Ausschnitte angekündigte Einspieler, mit der offiziellen Langfassung verglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0025",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Weidel sagt, im Bundesrat seien die Mehrheiten für einen AfD-Verbotsantrag bereits vorhanden.",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Keine belastbare Liste verbindlicher Landeszusagen für mindestens 35 von 69 Stimmen liegt in den geprüften Quellen vor. Die Hamburger Entscheidung betrifft einen Prüfauftrag und koppelt Unterstützung an dessen Ergebnis.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S024",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S025",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0025",
+          "startSeconds": 799,
+          "endSeconds": 813,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Als Weidel-Ausschnitte angekündigte Einspieler, mit der offiziellen Langfassung verglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Ein Prüfauftrag ist keine verbindliche Stimmzusage für einen späteren Antrag.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0026",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Weidel behauptet, für ein AfD-Verbotsverfahren würden Daten verfälscht.",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Die Behauptung eines tatsächlichen oder beabsichtigten Vorgangs ist von der Frage nach gesetzlichen Befugnissen zu trennen. Weidel benennt keine überprüfbare Fälschung; der Gesetzesbeschluss liefert dafür keinen Beleg und schließt etwa Maßnahmen zur Diskreditierung durch Falschinformation ausdrücklich aus.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S027",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0026",
+          "startSeconds": 820,
+          "endSeconds": 837,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Als Weidel-Ausschnitte angekündigte Einspieler, mit der offiziellen Langfassung verglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Es fehlt ein überprüfbarer Beleg für die behauptete Fälschung; technische Befugnisse sind kein solcher Beleg.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Distanziert",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0027",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "AfD und Linke lehnten den Gesetzentwurf zur Reform des Nachrichtendienstrechts als einzige Fraktionen ab.",
+      "verdict": "Belegt",
+      "reason": "Der Bundestag nennt für die zweite Beratung Ja von Union und SPD, Nein von AfD und Linken und Enthaltung der Grünen. Die Abstimmung über eine separate Entschließung lief anders; sie ist nicht das Reformgesetz. Die namentliche Schlussabstimmung ergab 308 Ja, 190 Nein und 71 Enthaltungen.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S026",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S036",
+          "note": "Namensliste und 308 Ja, 190 Nein, 71 Enthaltungen zur Schlussabstimmung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0027",
+          "startSeconds": 850,
+          "endSeconds": 866,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einleitung, Anreden und klar abgegrenzte Fragen im Originalplayer-Transkript; Name nicht sicher abgelesen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0028",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Operative Befugnisse des Verfassungsschutzes wurden von Juristen kritisiert.",
+      "verdict": "Belegt",
+      "reason": "Der Bundestag dokumentiert die Anhörung mit juristischen Stellungnahmen. Die damit belegte Kritik ist kein Urteil, dass das gesamte Gesetz verfassungswidrig sei.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S026",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0028",
+          "startSeconds": 898,
+          "endSeconds": 913,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0029",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Das Bundesamt für Verfassungsschutz ist dem Bundesinnenministerium unterstellt.",
+      "verdict": "Belegt",
+      "reason": "§ 2 BVerfSchG regelt die Unterstellung. Daraus folgt weder eine parteipolitische Bindung noch die Befugnis, rechtswidrige Weisungen zu erteilen.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S029",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0029",
+          "startSeconds": 910,
+          "endSeconds": 920,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0030",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Thomas Haldenwang äußerte sich 2023 im ZDF dazu, wer für sinkende AfD-Umfragewerte zuständig sei.",
+      "verdict": "Belegt",
+      "reason": "Die Regierungsantwort dokumentiert das verkürzt wiedergegebene Zitat und ordnet es ein. Die Senkung von Umfragewerten ist keine gesetzliche Aufgabe des Verfassungsschutzes.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S030",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S029",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0030",
+          "startSeconds": 914,
+          "endSeconds": 929,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0031",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Die Nachrichtendienstreform ermöglicht verdeckte Wohnungseingriffe.",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Der Bundestagsbeschluss enthält eng begrenzte Eingriffe, keine voraussetzungslose Erlaubnis. Es gelten Anlass- und Kontrollvoraussetzungen. Am Sendetag war der Bundestagsbeschluss noch kein Inkrafttreten; der Bundesrat sollte am 18. Dezember beraten. Artikel 24 des Bundestagsbeschlusses sah grundsätzlich den 31. Dezember 2026 vor, sofern das Verfahren abgeschlossen und das Gesetz verkündet wird.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S026",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S027",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S028",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0031",
+          "startSeconds": 926,
+          "endSeconds": 942,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Wohnungseingriffe sind im Beschluss begrenzt; am Sendetag galt die Neuregelung noch nicht allein kraft Beschlusses."
+    },
+    {
+      "id": "BcNmM1FpkUI-A0032",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Der Reformbeschluss sieht vor, dass Dienste in bestimmten Einsätzen auf IT-Systeme und Daten einwirken dürfen.",
+      "verdict": "Belegt",
+      "reason": "Bedingte technische Einwirkungen sind im Beschluss vorgesehen. Sie sind weder eine allgemeine Eingriffserlaubnis noch eine gesetzliche Erlaubnis, Beweise für ein Parteiverbot zu erfinden.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S026",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S027",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0032",
+          "startSeconds": 928,
+          "endSeconds": 943,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0033",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Das Bundesamt für Verfassungsschutz sei eine parteipolitisch gebundene Behörde.",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Die gesetzliche Unterstellung unter ein Ministerium ist nicht dasselbe wie Bindung an eine Partei. Behördliche Einstufungen haben nachvollziehbare Maßstäbe und können gerichtlich überprüft werden. Der separate politische Meinungsanteil wird nicht als Tatsache bewertet.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S029",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S031",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0033",
+          "startSeconds": 960,
+          "endSeconds": 977,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Ministerielle Unterstellung ist nicht Parteibindung; Einstufungen unterliegen gerichtlicher Kontrolle."
+    },
+    {
+      "id": "BcNmM1FpkUI-A0034",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Weidel studierte in Bayreuth.",
+      "verdict": "Belegt",
+      "reason": "Ihre Partei nennt das Studium an der Universität Bayreuth ausdrücklich; der Hochschulkatalog belegt dort zusätzlich die spätere Dissertation, nicht die privaten Schilderungen.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S032",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        },
+        {
+          "sourceId": "S035",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0034",
+          "startSeconds": 1016,
+          "endSeconds": 1028,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Als Weidel-Ausschnitte angekündigte Einspieler, mit der offiziellen Langfassung verglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0035",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Nicht überprüfbar",
+      "description": "Weidel berichtet von einer zweijährigen früheren Beziehung.",
+      "verdict": null,
+      "reason": "Nicht überprüfbar – Die Länge einer von Weidel geschilderten privaten Beziehung ist öffentlich nicht unabhängig prüfbar. Belegt ist die Wiedergabe ihrer eigenen Aussage, nicht die Dauer.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [
+        "Keine unabhängige öffentliche Grundlage für die Dauer; keine private Nachforschung."
+      ],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0035",
+          "startSeconds": 1044,
+          "endSeconds": 1059,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Als Weidel-Ausschnitte angekündigte Einspieler, mit der offiziellen Langfassung verglichen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Als Aussage der Person eingeführt; keine Übernahme als eigene Tatsachenbehauptung durch WELT.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-11-29"
+      }
+    },
+    {
+      "id": "BcNmM1FpkUI-A0036",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Meinung",
+      "status": "Abgeschlossen",
+      "description": "Weidels Familienleben stehe in einem diametralen Gegensatz zum Bild der AfD.",
+      "verdict": "Meinung / Prognose",
+      "reason": "Das Wahlprogramm betont ein bestimmtes familiäres Leitbild. Wie groß der Gegensatz zur persönlichen Lebensweise ist, ist redaktionelle Wertung; daraus folgt kein Tatsachenbefund über eine Familie.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S033",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0036",
+          "startSeconds": 1143,
+          "endSeconds": 1160,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einleitung, Anreden und klar abgegrenzte Fragen im Originalplayer-Transkript; Name nicht sicher abgelesen.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "BcNmM1FpkUI-A0037",
+      "videoId": "BcNmM1FpkUI",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "status": "Abgeschlossen",
+      "description": "Der Beitrag gibt die Befürchtung möglicher Repressalien an einer deutschen Schule als Weidels eigene Vorhersage wieder.",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "In der Langfassung bei etwa 18:48–19:15 ordnet Weidel die erwarteten Repressalien primär ihrer Partnerin zu. Sie unterstützt den Wunsch, die Kinder aus der politischen Debatte herauszuhalten. Das ist weder ein dokumentierter Vorfall noch eine sichere Vorhersage.",
+      "assessmentBasis": "Kai: deutsche automatische Untertitel des Originalplayers, mit Originalinterview und dokumentierten Quellen abgeglichen; keine durchgehende manuelle Bild- oder Tonkontrolle.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigene Aussage, Wiedergabe oder Fremdzitat getrennt erfasst.",
+        "assessmentChange": "Erstprüfung durch Kai am 2026-11-29"
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalplayer: Fundstelle und Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Prüfquelle für den in der Begründung genannten Teilaspekt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "BcNmM1FpkUI-O0037",
+          "startSeconds": 1170,
+          "endSeconds": 1189,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Marc Felix Serrao und Andreas Rosenfelder sind gemeinsam vorgestellt. Automatische Untertitel trennen sie nicht sicher je Sprecherwechsel.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Aussage im redaktionellen Gespräch oder eindeutig angekündigten Einspieler; Indexzuordnung getrennt vom Sachurteil.",
+          "note": "Suchfenster, keine sekundengenaue Schnittmarke.",
+          "timeBasis": "Zeitmarken des YouTube-Originaltranskripts.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die vermuteten Repressalien sind laut Langfassung die Befürchtung der Partnerin, kein festgestelltes Mobbing."
+    }
+  ]
+}
