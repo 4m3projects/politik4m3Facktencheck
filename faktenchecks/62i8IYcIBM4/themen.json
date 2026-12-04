@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "videoId": "62i8IYcIBM4",
+  "basis": "Zuordnung aus der zeitlich segmentierten Textsichtung. Vorhandene Themen des Hauptportals, keine neuen öffentlichen Kategorien.",
+  "topics": [
+    {
+      "topic": "rundfunk",
+      "relevance": "Schwerpunkt",
+      "basis": "Gesetzlicher Auftrag, Finanzierung, journalistische Standards, Reichweite, Aufsicht und Barrierefreiheit.",
+      "segments": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 3611,
+          "note": "Debatte über Auftrag und tatsächliche Leistungen des öffentlich-rechtlichen Rundfunks."
+        }
+      ]
+    },
+    {
+      "topic": "migration",
+      "relevance": "Behandelt",
+      "basis": "Darstellung von Migration in der Berichterstattung und Anteil junger Menschen mit Einwanderungsgeschichte.",
+      "segments": [
+        {
+          "startSeconds": 814,
+          "endSeconds": 915,
+          "note": "Herkunftsnennung in der Kriminalberichterstattung."
+        },
+        {
+          "startSeconds": 3090,
+          "endSeconds": 3185,
+          "note": "Demografie und mediale Repräsentation."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "62i8IYcIBM4-A0001",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0002",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0003",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0004",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0005",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0006",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0007",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0008",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0009",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0010",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0011",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0012",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0013",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0014",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0015",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0016",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0017",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0018",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0019",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0020",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0021",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0022",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0023",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0024",
+      "topics": [
+        "rundfunk",
+        "migration"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0025",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0026",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0027",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0028",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0029",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0030",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0031",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0032",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0033",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0034",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0035",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0036",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0037",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0038",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0039",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0040",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0041",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0042",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0043",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0044",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0045",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0046",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0047",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0048",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0049",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0050",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0051",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0052",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0053",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0054",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0055",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0056",
+      "topics": [
+        "rundfunk",
+        "migration"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0057",
+      "topics": [
+        "rundfunk",
+        "migration"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0058",
+      "topics": [
+        "rundfunk",
+        "migration"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0059",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0060",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0061",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0062",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0063",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0064",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0065",
+      "topics": [
+        "rundfunk"
+      ]
+    },
+    {
+      "claimId": "62i8IYcIBM4-A0066",
+      "topics": [
+        "rundfunk"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-04",
+      "agent": "Andy",
+      "change": "Erstzuordnung: Rundfunk und Einwanderung in der Berichterstattung."
+    }
+  ]
+}

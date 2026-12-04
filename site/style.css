@@ -160,10 +160,13 @@ p { margin: 0 0 1em; }
 .mainnav a { color: var(--text-2); text-decoration: none; padding: 6px 10px; border-radius: 8px; font-size: .95rem; }
 .mainnav a:hover { background: var(--surface-2); color: var(--text); }
 .mainnav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-ink); }
+@media (min-width: 900px) { .topbar-inner > .mainnav { margin-inline-start: auto; } }
 /* Schmale Bildschirme: Die Kopfzeile bleibt oben stehen. Die Navigation steht deshalb in einer einzigen, waagerecht
    wischbaren Zeile statt in zwei Zeilen, damit die Kopfzeile nicht ein Fünftel des Bildschirms belegt. */
-@media (max-width: 719px) {
+@media (max-width: 899px) {
   .topbar-inner { min-height: 52px; row-gap: 0; }
+  .topbar-inner > .brand-menu { flex: 1 1 0; }
+  .topbar-inner > .mainnav { order: 1; }
   .mainnav {
     flex-wrap: nowrap; width: calc(100% + 32px); margin: 0 -16px; padding: 0 28px 6px 16px;
     overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;

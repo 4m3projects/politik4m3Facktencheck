@@ -111,7 +111,9 @@ function vcRhetFlags(list) {
 }
 
 async function pageVideoSync(id, opts = {}) {
+  const hash = location.hash;
   const v = await loadVideo(id);
+  if (hash !== location.hash) return;
   const d = v.data;
   const ytId = d ? FactSync.youtubeId(d.scope.videoUrl) : null;
   if (!d || !ytId || (d.scope.videoId && d.scope.videoId !== ytId)) { location.replace(`#/video/${id}`); return; }
@@ -125,6 +127,7 @@ async function pageVideoSync(id, opts = {}) {
     /* Belegte Gegenaussagen aus anderen geprüften Videos (nur bei kritischen Aussagen). */
     counterOf: await counterContext(v)
   };
+  if (hash !== location.hash) return;
   const rhetFlags = id => vcRhetFlags(ctx.rhet.get(id) || []);
   const timeline = FactSync.buildTimeline(d.claims, { durationSeconds: d.scope.durationSeconds });
   const occOf = e => (byClaim[e.claimId].occurrences || [])[e.index - 1];
@@ -142,6 +145,7 @@ async function pageVideoSync(id, opts = {}) {
     ${d.scope.kind === 'Teilbestand' && !researchDone(d.scope) ? `<p class="notice warn"><strong>Teilbestand:</strong> Nur ein Teil der Aussagen dieses Videos ist strukturiert geprüft. Stellen ohne Eintrag sind nicht automatisch unproblematisch.</p>` : ''}
   </div>
   <section class="vc" id="vc" data-layout="${prefs.layout === 'stack' ? 'stack' : 'side'}" data-format="${FactRelations.isShort(v.video, d.scope.videoUrl) ? 'short' : 'video'}" aria-label="Video mit Faktencheck">
+    <div class="portal-dialog-head vc-expanded-head"><h2>Video mit Faktencheck</h2><button type="button" class="portal-tool-button vc-close" id="vc-close" aria-label="Schließen" title="Großansicht schließen" data-portal-close>×</button></div>
     <div class="vc-shell">
       <div class="vc-toolbar">
         <div class="seg" role="group" aria-label="Anordnung von Video und Aussagen">
@@ -151,14 +155,13 @@ async function pageVideoSync(id, opts = {}) {
         <label class="vc-check"><input type="checkbox" id="vc-auto"${prefs.autoscroll ? ' checked' : ''}> Liste automatisch mitscrollen</label>
         <button type="button" class="btn ghost" id="vc-hold" aria-pressed="false" disabled title="Hält die Hervorhebung an, z. B. während einer Werbung">⏸ Synchronisierung anhalten</button>
         <button type="button" class="btn ghost vc-expand" id="vc-expand" aria-haspopup="dialog">⛶ Großansicht</button>
-        <button type="button" class="btn ghost vc-close" id="vc-close">✕ Großansicht schließen</button>
       </div>
       <div class="vc-grid">
         <div class="vc-player-col">
           <div class="vc-frame" id="vc-frame">
             <div class="vc-consent" id="vc-consent">
               <h2>Originalvideo einbetten?</h2>
-              <p>Erst nach deinem Klick wird der Player von YouTube geladen. Dabei stellt dein Browser eine Verbindung zu YouTube (Google) her; übertragen werden mindestens deine IP-Adresse und technische Gerätedaten, und YouTube kann Cookies oder ähnliche Speicher nutzen. Wir verwenden den erweiterten Datenschutzmodus (youtube-nocookie.com), der das nach Angaben von YouTube einschränkt, aber nicht ausschließt. Bis dahin lädt diese Seite nichts von YouTube.</p>
+              <p>Erst nach deinem Klick wird der Player von YouTube geladen. Dabei stellt dein Browser eine Verbindung zu YouTube (Google) her; übertragen werden mindestens deine IP-Adresse und technische Gerätedaten, und YouTube kann Cookies oder ähnliche Speicher nutzen. Wir verwenden den erweiterten Datenschutzmodus (youtube-nocookie.com), der das nach Angaben von YouTube einschränkt, aber nicht ausschließt. Die Einstellung für YouTube-Vorschaubilder gilt unabhängig davon.</p>
               <p id="vc-pending" class="vc-pending" hidden></p>
               <div class="btn-row">
                 <button type="button" class="btn" id="vc-load">▶ Video laden</button>
@@ -258,7 +261,7 @@ async function pageVideoSync(id, opts = {}) {
     }
   };
   // Alles außerhalb des Dialogs ist während der Großansicht nicht erreichbar (auch nicht per Tab aus dem Player heraus).
-  const outside = () => [document.querySelector('.topbar'), document.querySelector('.footer'), document.querySelector('.skip'),
+  const outside = () => [document.querySelector('.topbar'), document.querySelector('.footer'), document.querySelector('.portal-tools'), document.querySelector('.skip'),
     ...[...vc.parentElement.children].filter(el => el !== vc)].filter(Boolean);
   const setOutsideInert = on => outside().forEach(el => { if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert'); });
   const setExpanded = on => {
@@ -389,16 +392,22 @@ async function pageVideoSync(id, opts = {}) {
     if (controller) { controller.destroy(); controller = null; }
     if (player && typeof player.destroy === 'function') { try { player.destroy(); } catch (e) { /* bereits entfernt */ } }
     player = null; ready = false;
+    setYouTubeEmbedActive(false);
     const h = $('vc-hold'); if (h) h.disabled = true;
   }
 
   async function startPlayer() {
+    if (destroyed || playerAttempt) return;
+    const attempt = {};
+    playerAttempt = attempt;
+    const isCurrent = () => !destroyed && playerAttempt === attempt && frame.isConnected;
+    setYouTubeEmbedActive(true);
     frame.innerHTML = '<div class="vc-loading" id="vc-yt" role="status">YouTube-Player wird geladen …</div>';
     timeEl.textContent = 'Player wird geladen …';
     let YT;
     try { YT = await loadYouTubeApi(); }
-    catch (err) { if (!destroyed) showFallback(err.message); return; }
-    if (destroyed) return;
+    catch (err) { if (isCurrent()) showFallback(err.message); return; }
+    if (!isCurrent()) return;
     const host = document.createElement('div');
     host.id = 'vc-yt';
     frame.replaceChildren(host);
@@ -409,9 +418,6 @@ async function pageVideoSync(id, opts = {}) {
       expectedDuration: d.scope.durationSeconds,
       onUpdate: render
     });
-    const attempt = {};
-    playerAttempt = attempt;
-    const isCurrent = () => !destroyed && playerAttempt === attempt;
     // Die IFrame-API kann geladen sein, obwohl die eingebettete Instanz nie antwortet.
     playerReadyTimer = setTimeout(() => {
       if (isCurrent()) showFallback('Der eingebettete YouTube-Player antwortet nicht.');
