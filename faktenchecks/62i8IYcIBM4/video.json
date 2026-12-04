@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "videoId": "62i8IYcIBM4",
+  "role": "original",
+  "reactionType": null,
+  "channel": "tagesschau",
+  "title": "Brauchen wir den ÖRR noch? Hart aber fair 360 mit Kai Gniffke",
+  "videoUrl": "https://www.youtube.com/watch?v=62i8IYcIBM4",
+  "publishedAt": "2026-12-03",
+  "durationSeconds": 3611,
+  "workStatus": "Teilbestand geprüft",
+  "identification": {
+    "basis": "Kanal, Video-ID, Laufzeit und Veröffentlichungsdatum aus YouTube-Originalplayer und Metadaten; WDR-Sendungsdatum separat belegt.",
+    "certainty": "Belegt",
+    "checkedOn": "2026-12-04"
+  }
+}
