@@ -43,6 +43,13 @@ Bei **jeder** Aussage wird festgehalten, wer sie macht: das Video selbst (Erstel
 
 Neue oder redaktionell überarbeitete Prüfberichte erhalten im Metadatenblock der Video-README einen eigenen `- Kurzüberblick: …` (maximal 380 Zeichen, 2–3 Sätze, worum es geht). `- Moderation: …` und `- Gast: …` ergänzen, wenn nachweislich vorhanden; keine Rollen raten. Mit `- Kernaussagen: A0001, A0002, A0003` bis zu drei bestehende, zentrale Aussage-IDs auswählen. Der Kurzüberblick ist keine neue Bewertung: Prüfungen, Belege und Fundstellen kommen aus den bereits vorhandenen Aussagen. Bei Teilprüfungen keine Vollständigkeit behaupten. Zeitlinks im Bericht sollen im Seitenplayer und alternativ auf YouTube nutzbar sein; interne Zeitlinks laden nichts von YouTube, solange niemand dem Player-Laden zustimmt.
 
+## Veröffentlichungspflicht: Prüfeinträge und sichtbare Verteilungsleiste
+
+- Für jede öffentliche Erstveröffentlichung eines Faktenchecks, auch für Zwischenstände und Reaktionsvideos, muss im selben Stand mindestens eine tatsächlich identifizierte, eigenständig prüfbare Aussage strukturiert erfasst sein. Die Aussagen und die daraus erzeugte Statistik müssen gemeinsam mit dem Bericht ausgeliefert werden. Ein reiner Textbericht ohne strukturierte Einträge ist kein veröffentlichungsfähiger Faktencheck. Wenn noch keine Aussage belastbar identifiziert werden kann, bleibt der Bericht Entwurf; nichts erfinden oder doppelt zählen.
+- Jeden Eintrag mit Fundstelle und seinem tatsächlichen Prüfstatus erfassen. Abgeschlossene Urteile durch nachvollziehbare Begründungen und passende Belege stützen. Offene Prüfpunkte bleiben offen. Prozent- und Kategorieanzeigen dürfen sich nur auf den tatsächlich erfassten Teilbestand beziehen und keine Vollprüfung suggerieren.
+- Vor der Freigabe am gebauten Stand und nach dem Deployment an der **öffentlichen Videoseite** prüfen: Die farbige, beschriftete Verteilungsleiste, die korrekten Anzahlen und die Aussagenliste erscheinen in „Aussagen“ und „Video mit Faktencheck“ auf Mobilgerät und Desktop. Vorhandene Filter mitprüfen. Die Startseitenkarte, ein erfolgreicher Build oder bloß abrufbare JSON-Dateien genügen nicht. Wenn etwas fehlt, korrigieren und erneut verifizieren; nicht als erfolgreich veröffentlicht melden.
+- Die Verteilungsleiste zeigt den Prüfstand unabhängig von der Gesamtampel. Die Ampel bleibt bei nicht erfüllten Kriterien grau; für Farbe weder Schwellen noch Einzelurteile ändern.
+
 ## Pflichtansichten je Video: Filter und farbige Aussagenverteilung
 
 Bei jedem veröffentlichten Video mit strukturierten Aussagen (Original **und** Reaktion) müssen sowohl „Aussagen“ als auch „Video mit Faktencheck“ eine farbige Verteilung mit beschrifteten Anzahlen pro Bewertung beziehungsweise Prüfstatus und Filter für Textsuche, Bewertung und Kapitel anbieten. Die Startseitenkarte allein reicht nicht. Die Verteilung wird aus den strukturierten Aussagen berechnet, zählt jede Aussage einmal und zeigt auch offene bzw. laufende Prüfungen; die chronologische Player-Liste darf alle Fundstellen einer Aussage enthalten. Nicht erfasste Daten oder fehlende Statistiken werden nicht durch erfundene Werte ersetzt. Keine getrennten, manuell gepflegten Zähler. Der Filter der Fundstellen darf weder den Player laden noch Zeitposition oder Synchronisierung verändern. Änderungen an beiden Ansichten auf Desktop und Mobil prüfen; den Browsertest in `site/browser-test.js` mitpflegen.
@@ -153,6 +160,10 @@ Die Darstellung muss die Argumentation verständlich machen, ohne den Wortlaut o
 ## 5. Faktencheck je Kapitel
 
 Für JEDE eigenständige überprüfbare Tatsachenbehauptung einen Prüfpunkt oder eine ausdrücklich erkennbare Unterbehauptung erfassen. Wiederholungen mit Querverweis zusammenführen. Keine unmarkierte Auswahl und keine pauschale Wahr/Falsch-Note für ein gesamtes Video.
+
+**Nachweislich falsche Teilbehauptungen immer einzeln als `Widerlegt` erfassen.** Enthält ein Satz oder ein gemeinsamer Prüfblock mehrere eigenständig überprüfbare Tatsachenbehauptungen, bekommt jede nachweislich falsche Teilbehauptung einen eigenen Prüfpunkt mit `Widerlegt`, eigenem Sachbeleg und der passenden Fundstelle. Richtige Teile werden separat bewertet; ein gemeinsames Zeitfenster ist zulässig. Weder `Teilweise belegt` noch ein Urteil wie „im Kern richtig“ darf eine widerlegte Teilbehauptung ersetzen. Den ursprünglichen Kontext erhalten und dieselbe Behauptung bei Wiederholungen nicht doppelt zählen. Fehlende Belege oder ein unklarer Wortlaut sind kein Gegenbeweis.
+
+Beispiel: Wenn behauptet wird, eine indische Sonde sei 2023 am geografischen Südpol des Mondes gelandet, sind die Mondlandung 2023 (`Belegt`) und die Landung am geografischen Südpol (`Widerlegt`: Landung in der Südpolregion) getrennte Prüfpunkte.
 
 Jeder Prüfpunkt enthält:
 
