@@ -1,0 +1,3027 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "jnmFdSYPBeo",
+    "videoUrl": "https://www.youtube.com/watch?v=jnmFdSYPBeo",
+    "durationSeconds": 3650,
+    "asOf": "2026-12-09",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.",
+    "coverageNote": "Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet."
+  },
+  "legacyPoints": [],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "BILD LIVE: Pressekonferenz nach der Siegmund-Wahl",
+      "url": "https://www.youtube.com/watch?v=jnmFdSYPBeo",
+      "details": "Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S002",
+      "title": "Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident",
+      "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+      "details": "Landtag Sachsen-Anhalt, 08.12.2026, amtlicher Ablauf, Stimmen und Kabinett.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S003",
+      "title": "Bundeswahlleiterin: Landtagswahl Sachsen-Anhalt 2026",
+      "url": "https://bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
+      "details": "Endgültiges Ergebnis der Landtagswahl vom 6. September 2026, amtliche Stimmen- und Sitzverteilung.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S004",
+      "title": "Landesverfassung Sachsen-Anhalt",
+      "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Broschueren/Verfassung_Grundgesetz_barrierefrei_261125.pdf",
+      "details": "Landtag, aktuelle amtliche Broschüre; Art. 42, 45, 65 und 69.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S005",
+      "title": "Landtag: Haseloff gelingt zweite Wiederwahl",
+      "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Zwischenruf/ZR03_2021_web.pdf#page=6",
+      "details": "Landtagsmagazin 03/2021, Wahl vom 16.09.2021.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S006",
+      "title": "Bundespressekonferenz: Termine",
+      "url": "https://www.bundespressekonferenz.de/pressekonferenzen/termine?adb_sid=f7421e57-7cc5-4fdd-ab67-2a562653e0ac",
+      "details": "Offizielle Ankündigung der Pressekonferenz vom 09.12.2026.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S007",
+      "title": "MDR-Staatsvertrag, § 42",
+      "url": "https://www.mdr.de/unternehmen/informationen/dokumente/mdr-staatsvertrag-mdr-100.pdf#page=24",
+      "details": "Vertragstext; Kündigung zum Jahresende mit zwei Jahren Frist.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S008",
+      "title": "Asylgesetz, § 61",
+      "url": "https://www.gesetze-im-internet.de/asylvfg_1992/__61.html",
+      "details": "Geltender Bundesgesetzestext zur Erwerbstätigkeit.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S009",
+      "title": "Asylbewerberleistungsgesetz, § 3",
+      "url": "https://www.gesetze-im-internet.de/asylblg/__3.html",
+      "details": "Geltender Bundesgesetzestext; Unterkunft und Formen der Leistungen nach Unterbringung.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S010",
+      "title": "OECD: PISA 2025, Ländernotiz Deutschland",
+      "url": "https://www.oecd.org/de/publications/pisa-2025-ergebnisse-band-i_eade94cd/de/deutschland_8a1ce578-de.html",
+      "details": "Primärbericht zur Erhebungsrunde 2025 und Vergleich mit 2022.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S011",
+      "title": "OECD: PISA 2025, Zeitreihen",
+      "url": "https://www.oecd.org/content/dam/oecd/de/publications/reports/2026/09/pisa-2025-results-volume-i_5265bfb1/1562a447-de.pdf#page=46",
+      "details": "Primärbericht, ausgewiesene Erhebungsjahre.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S012",
+      "title": "ARD: Sicherheitskonferenz, Liveberichterstattung vom 14.02.2025",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-sicherheitskonferenz-muenchen-102.html",
+      "details": "Zeitgenössische Berichterstattung zum Treffen in München; kein Beleg für Regierungsunterstützung.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S013",
+      "title": "Bundeswahlleiterin: Endgültiges Ergebnis der Bundestagswahl 2025",
+      "url": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html",
+      "details": "Bundesweite Zweitstimmenanteile und Mandate, keine aktuelle Wahlumfrage.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S014",
+      "title": "EU-Kommission: Personal",
+      "url": "https://commission.europa.eu/about/organisation/commission-staff_en",
+      "details": "Rund 33.000 dauerhaft und vertraglich Beschäftigte; kein Voranschlag einer bestimmten Ausgabe.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S015",
+      "title": "EUR-Lex: Artikel 17 des EU-Vertrags",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A12016M017",
+      "details": "Art. 17 Abs. 2: EU-Gesetzgebungsinitiative grundsätzlich bei der Kommission.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S016",
+      "title": "EUR-Lex: Artikel 225 AEUV",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A12016E225",
+      "details": "Aufforderungsrecht des Europäischen Parlaments gegenüber der Kommission.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S017",
+      "title": "Bankgesellschaft Berlin: Geschäftsbericht 2000, Aufsichtsrat",
+      "url": "https://cdn0.scrvt.com/e07c34c5527d0f24bcd27c648605aec1/00000000083d8074/243d77035729/016_BGB_Jahresbericht_2000.pdf#page=175",
+      "details": "Zeitgenössische Unternehmensunterlagen: Finanzsenator Kurth gehörte dem Aufsichtsrat an.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S018",
+      "title": "Le Monde: Originalartikel zur Wahl von Ulrich Siegmund",
+      "url": "https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html",
+      "details": "Überschrift und sichtbarer Artikeltext vom 08.12.2026; zeitlicher Bezug 1949.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S019",
+      "title": "The Guardian: Europa-Liveblog am Wahltag",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "details": "Eigenständige englischsprachige Überschrift; nicht mit der französischen gleichsetzen.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S020",
+      "title": "Landtag: Sachsen-Anhalt hat neuen Doppelhaushalt",
+      "url": "https://www.landtag.sachsen-anhalt.de/haushalt-25-26",
+      "details": "Beschlossener Haushaltsrahmen 2025/26, beide Jahre mehr als 15,1 Milliarden Euro laut Landtag.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S021",
+      "title": "Finanzministerium Sachsen-Anhalt: Entwurf 2025/26",
+      "url": "https://mf.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MF/Dokumente/Haushalt/HHPL_E_2025_2026/Entwurf_Haushaltsplan_2025_2026.pdf#page=5",
+      "details": "Regierungsentwurf mit 15,619 Milliarden Euro für 2026; Entwurf nicht mit beschlossenem Ist gleichsetzen.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S022",
+      "title": "Destatis: Öffentliche Verschuldung 2025",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_267_713.html",
+      "details": "Länderebene und kommunale Ebene methodisch getrennt, Stichtag 31.12.2025.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S023",
+      "title": "Destatis: Schulden des öffentlichen Gesamthaushalts 2025",
+      "url": "https://www.destatis.de/DE/Themen/Staat/Oeffentliche-Finanzen/Schulden-Finanzvermoegen/Publikationen/Downloads-Schulden/statistischer-bericht-schulden-2140500257005.html?nn=212856",
+      "details": "Amtliches Arbeitsblatt 71321-03, Zeile 23, Stichtag 31.12.2025; Gegenprüfung mit Tabelle 71321-13. Im weiteren öffentlichen Bereich Tabelle 71321-22.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S024",
+      "title": "Statistisches Landesamt: integrierte Kommunalschulden 2025",
+      "url": "https://statistik.sachsen-anhalt.de/daten-und-veroeffentlichungen/pressemitteilungen/2026/10/228/2026-integrierte-kommunale-verschuldung-in-sachsen-anhalt-zum-jahresende-2025-bei-9-434-mio-eur",
+      "details": "Integrierte Modellrechnung 9,434 Milliarden Euro einschließlich zugerechneter Beteiligungen.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S025",
+      "title": "Statistisches Landesamt: kommunale Kernhaushalte 2025",
+      "url": "https://statistik.sachsen-anhalt.de/daten-und-veroeffentlichungen/pressemitteilungen/2026/07/178/2026-2025-anstieg-kommunaler-schulden-in-sachsen-anhalt-um-2643-mio-eur",
+      "details": "Kommunale Kernhaushalte 3,711 Milliarden Euro, anderer Umfang als integrierte Rechnung.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S026",
+      "title": "Grundgesetz, Artikel 94",
+      "url": "https://www.gesetze-im-internet.de/gg/art_94.html",
+      "details": "Abs. 1 Nr. 2 zur abstrakten Normenkontrolle.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S027",
+      "title": "Bundestag: Bundeshaushalt 2027 beschlossen",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238868",
+      "details": "Amtlicher Bericht zur Schlussabstimmung am 27.11.2026, knapp 210 Milliarden Euro Kredite einschließlich Sondervermögen.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S028",
+      "title": "Bundestag: Höhere Neuverschuldung, geringere Zinskosten",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233506",
+      "details": "Ausschussstand: 122,97 Milliarden Euro Kernhaushalt, 210,46 Milliarden insgesamt.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S029",
+      "title": "Abgeordnetengesetz, § 14",
+      "url": "https://www.gesetze-im-internet.de/abgg/__14.html",
+      "details": "Veröffentlichter Normtext zum Einbehalt aus der Kostenpauschale bei fehlendem Anwesenheitsnachweis.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S030",
+      "title": "CDU: Statutenbroschüre",
+      "url": "https://www.cdu.de/app/uploads/2026/03/Statutenbroschuere-der-CDU-Deutschlands.pdf",
+      "details": "Parteiausschlussrecht und Zuständigkeit der Parteigerichte.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S031",
+      "title": "ARD: CDU leitet Verfahren gegen Mohring ein",
+      "url": "https://www.tagesschau.de/inland/regional/thueringen/staatssekretaer-sachsen-anhalt-parteiausschluss%2Cmike-mohring-206.html",
+      "details": "Bericht mit Bezug auf Merz’ Bekanntgabe; Stand am Morgen des 9. Dezember.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S032",
+      "title": "Wissenschaftliche Dienste: Verbotene Jugendorganisationen",
+      "url": "https://www.bundestag.de/resource/blob/411686/WD-1-022-09-pdf.pdf#page=9",
+      "details": "Abschnitt 3.2.1: Einordnung der HDJ und Verbot im März 2009.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S033",
+      "title": "ZDF frontal: Das Netzwerk hinter Ulrich Siegmund",
+      "url": "https://www.zdfheute.de/politik/deutschland/afd-ulrich-siegmund-rechtsextrem-identitaere-bewegung-100.html",
+      "details": "Eigene Recherche zu den früheren HDJ-Funktionen Nothdurfts, 02.09.2026.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S034",
+      "title": "WELT/dpa: Reaktionen auf die Ministerpräsidentenwahl",
+      "url": "https://www.welt.de/article6b1936bac5abb272d628eb0e",
+      "details": "Zeitgenössischer Abgleich der Äußerungen in der Pressekonferenz; Pressedarstellung, kein Originalton.",
+      "accessedOn": "2026-12-09",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    }
+  ],
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": "Alice Weidel",
+      "videoRole": "Sprecherin der extern übertragenen Pressekonferenz",
+      "identityBasis": "Titel, Ankündigung und Untertitelkontext; keine eigenständige akustische Identifizierung."
+    },
+    {
+      "id": "SP02",
+      "name": "Tino Chrupalla",
+      "videoRole": "Sprecher der extern übertragenen Pressekonferenz",
+      "identityBasis": "Titel, Ankündigung und Untertitelkontext; keine eigenständige akustische Identifizierung."
+    },
+    {
+      "id": "SP03",
+      "name": null,
+      "videoRole": "BILD-Moderation oder Kommentierung (Thomas Kausch und Peter Tiede laut Sender, einzeln nicht zugeordnet)",
+      "identityBasis": "Titel, Ankündigung und Untertitelkontext; keine eigenständige akustische Identifizierung."
+    },
+    {
+      "id": "SP04",
+      "name": null,
+      "videoRole": "Pressepublikum; Frage, keine Aussage der Redaktion",
+      "identityBasis": "Titel, Ankündigung und Untertitelkontext; keine eigenständige akustische Identifizierung."
+    }
+  ],
+  "claims": [
+    {
+      "id": "jnmFdSYPBeo-A0001",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Siegmund ist der erste Ministerpräsident aus der AfD.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Landtag dokumentiert die Wahl am 8. Dezember 2026. Dass die AfD damit erstmals einen Landesregierungschef stellt, wird auch in der Pressekonferenz und in zeitgenössischer Berichterstattung bestätigt.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0001",
+          "startSeconds": 108,
+          "endSeconds": 119,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        },
+        {
+          "id": "jnmFdSYPBeo-O0002",
+          "startSeconds": 308,
+          "endSeconds": 324,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        },
+        {
+          "id": "jnmFdSYPBeo-O0003",
+          "startSeconds": 466,
+          "endSeconds": 490,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jnmFdSYPBeo-A0002",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Landtag habe es mehr als einen Feueralarm gegeben.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Der Alarm vor der Vereidigung ist amtlich bestätigt. Für die genaue Zahl und zeitliche Abfolge der Alarme fehlt hier der Abgleich mit Sitzungsaufzeichnung oder Einsatzprotokoll.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Der Alarm vor der Vereidigung ist amtlich bestätigt. Für die genaue Zahl und zeitliche Abfolge der Alarme fehlt hier der Abgleich mit Sitzungsaufzeichnung oder Einsatzprotokoll."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0004",
+          "startSeconds": 173,
+          "endSeconds": 178,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jnmFdSYPBeo-A0003",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Gastgeber der Berliner Pressekonferenz ist die Bundespressekonferenz.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Veranstalter führt das Gespräch mit Weidel und Chrupalla im Terminplan als Pressekonferenz zur Bundeswirkung der Wahl.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0005",
+          "startSeconds": 185,
+          "endSeconds": 194,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jnmFdSYPBeo-A0004",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Am Wahltag wurden acht von Siegmund ernannte Minister vereidigt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Landtag nennt acht Minister. Den Eid nahm Landtagspräsident Tobias Rausch ab, nicht Siegmund. Das Kabinett bestand aus Männern.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0006",
+          "startSeconds": 342,
+          "endSeconds": 357,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        },
+        {
+          "id": "jnmFdSYPBeo-O0007",
+          "startSeconds": 3545,
+          "endSeconds": 3553,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0005",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Siegmund habe durch den Zuschnitt seines Kabinetts einen Ministerposten eingespart.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Acht vereidigte Minister sind bestätigt. Zahl der Ministerposten unmittelbar zuvor und Vergleich etwaiger Doppelzuständigkeiten getrennt absichern; aus der bloßen Anzahl folgt kein konkreter Einsparbetrag.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Acht vereidigte Minister sind bestätigt. Zahl der Ministerposten unmittelbar zuvor und Vergleich etwaiger Doppelzuständigkeiten getrennt absichern; aus der bloßen Anzahl folgt kein konkreter Einsparbetrag."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0008",
+          "startSeconds": 342,
+          "endSeconds": 351,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0006",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Das Kabinett habe schon am Wahlabend erstmals getagt.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die Vereidigung belegt keine Kabinettssitzung. Es fehlt hierfür eine eigenständige Sitzungsmitteilung oder andere direkte Dokumentation.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Die Vereidigung belegt keine Kabinettssitzung. Es fehlt hierfür eine eigenständige Sitzungsmitteilung oder andere direkte Dokumentation."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0009",
+          "startSeconds": 351,
+          "endSeconds": 362,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0007",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bei der Ministerpräsidentenwahl stimmt der Landtag geheim und ohne Aussprache ab.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Art. 65 Abs. 1 sieht geheime Wahl ohne Aussprache vor. Das heißt nicht, dass es keine getrennte Debatte über andere Tagesordnungspunkte geben darf.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0010",
+          "startSeconds": 368,
+          "endSeconds": 381,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0008",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der bisherige Ministerpräsident Sven Schulze soll sich öffentlich scharf über mögliche Unterstützer Siegmunds geäußert haben.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Zu prüfen ist der vollständige Wortlaut der konkreten Äußerung; politische Kritik an möglichen Abweichlern ist von einer nachgewiesenen Verletzung des Wahlgeheimnisses zu unterscheiden.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Zu prüfen ist der vollständige Wortlaut der konkreten Äußerung; politische Kritik an möglichen Abweichlern ist von einer nachgewiesenen Verletzung des Wahlgeheimnisses zu unterscheiden."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0011",
+          "startSeconds": 390,
+          "endSeconds": 406,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0009",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Unmittelbar vor Siegmunds Vereidigung gab es Feueralarm.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Landtag bestätigt Alarm und Räumung; der Landtagspräsident nahm den Eid während der Räumung ab. Das belegt keine Täterschaft oder Absicht.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0012",
+          "startSeconds": 427,
+          "endSeconds": 441,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0010",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ein Feueralarm sei absichtlich eingesetzt worden, um den Wahlablauf zu stören.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die amtliche Darstellung belegt den Alarm, nicht Absicht oder Verursacher. Für eine Bewertung fehlt die unabhängige Ermittlung der Ursache.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Die amtliche Darstellung belegt den Alarm, nicht Absicht oder Verursacher. Für eine Bewertung fehlt die unabhängige Ermittlung der Ursache."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0013",
+          "startSeconds": 432,
+          "endSeconds": 442,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0011",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Weidel erwartet fünf Jahre Zeit zur Umsetzung der AfD-Landespolitik.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Politische Erwartung, keine garantierte Amtsdauer. Die Wahl des Ministerpräsidenten ersetzt keine künftigen parlamentarischen Mehrheiten.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0014",
+          "startSeconds": 499,
+          "endSeconds": 511,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0012",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel erklärt Siegmunds Ergebnis zum besten bei einer Ministerpräsidentenwahl; als Aussage über die Zahl der Landtagsstimmen.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Siegmund erhielt 44 von 83 Stimmen (53,0 %). Haseloff erhielt 2021 im zweiten Wahlgang 53 von 97 abgegebenen Stimmen (54,6 %). Auch relativ lag dieses dokumentierte Ergebnis höher. Ein Vergleich von Parteiergebnissen bei Landtagswahlen wäre eine andere Frage.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0015",
+          "startSeconds": 526,
+          "endSeconds": 546,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Haseloff erzielte 2021 mit 53 von 97 Stimmen auch anteilig mehr als Siegmund mit 44 von 83.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0013",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Weidel zieht einen persönlichen historischen Vergleich zwischen Störungen im Landtag und der NS-Machtübernahme.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Die historische Analogie ist eine Wertung. Der Landtag dokumentiert eine durchgeführte Wahl mit zwei Wahlgängen und den Feueralarm; daraus folgt keine historische Gleichsetzung. Die einzelnen behaupteten Störungen und ihr Ursprung sind getrennte Prüffragen.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S034",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0016",
+          "startSeconds": 557,
+          "endSeconds": 595,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0014",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Die AfD strebt eine Beteiligung an der Bundesregierung an.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Das ist eine politische Zielsetzung, weder ein Koalitionsbeschluss noch eine Prognose mit feststehendem Ausgang.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0017",
+          "startSeconds": 628,
+          "endSeconds": 646,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0015",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Die AfD will als frühe Maßnahme aus Rundfunkverträgen aussteigen.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Ankündigung, kein vollzogener Austritt. Für die Kündigung eines Staatsvertrags verlangt Art. 69 Abs. 2 die Zustimmung des Landtags. Beim MDR gelten außerdem zwei Jahre Frist zum Jahresende; die Regeln anderer Verträge sind gesondert zu prüfen.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0018",
+          "startSeconds": 671,
+          "endSeconds": 694,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0016",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Weidel kündigt für die Landespolitik mehr Erwerbstätigkeit, weniger dezentrale Unterbringung und mehr Sachleistungen für Asylsuchende an.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Politische Vorhaben. Bundesrecht regelt schon heute Zugang zur Erwerbstätigkeit und kennt mehrere Leistungsformen einschließlich Sachleistungen. Die Landesregierung kann bundesrechtliche Voraussetzungen nicht eigenständig ändern.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S008",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0019",
+          "startSeconds": 693,
+          "endSeconds": 711,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0017",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Die AfD will ein Begrüßungsgeld für Babys und eine kostenlose Kita.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Die Äußerung beschreibt Ziele. Anspruch, Höhe, Finanzierung und ein wirksamer Beschluss ergeben sich daraus nicht.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0020",
+          "startSeconds": 715,
+          "endSeconds": 728,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0018",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Sachsen-Anhalt habe überhaupt keinen finanzpolitischen Spielraum.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Für die absolute Aussage fehlen ein Maßstab sowie ein aktueller Haushalts-, Rücklagen- und Finanzplanungsausgleich. Schuldenstand allein entscheidet nicht über verfügbare Mittel.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Für die absolute Aussage fehlen ein Maßstab sowie ein aktueller Haushalts-, Rücklagen- und Finanzplanungsausgleich. Schuldenstand allein entscheidet nicht über verfügbare Mittel."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0021",
+          "startSeconds": 745,
+          "endSeconds": 765,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0019",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "PISA liefere jährlich neue Erhebungsstatistiken.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Die OECD-Zeitreihe nennt unter anderem 2015, 2018, 2022 und 2025 als Erhebungsjahre. PISA ist keine jährliche Leistungsmessung.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0022",
+          "startSeconds": 806,
+          "endSeconds": 819,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die letzten OECD-Erhebungen fanden 2018, 2022 und 2025 statt, nicht jährlich.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0020",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Deutschlands PISA-Ergebnisse fallen im internationalen Vergleich weiter zurück.",
+      "status": "Abgeschlossen",
+      "verdict": "Teilweise belegt",
+      "reason": "Mathematik und Lesen lagen 2025 unter 2022, Naturwissenschaften etwa auf gleichem Niveau. Ein Sinken eigener Punkte ist nicht in jedem Fach ein entsprechend großer relativer Abstieg: Beim Lesen sanken deutsche und OECD-Mittelwerte ähnlich. Die Daten isolieren keine parteipolitische Ursache.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0023",
+          "startSeconds": 807,
+          "endSeconds": 819,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Mathematik und Lesen verschlechterten sich, Naturwissenschaften blieben etwa stabil; ein Rangabstieg ist damit nicht automatisch belegt.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0021",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel weist die in einer Pressefrage angedeutete Verfolgung von Journalisten zurück.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Die Frage nennt keine präzisen Einzelfälle. Zu prüfen sind konkrete dokumentierte Vorfälle und ihr Zusammenhang mit Zugang, Sicherheit oder Behinderung; weder Frage noch Dementi reichen als Sachbeleg.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        }
+      ],
+      "openQuestions": [
+        "Die Frage nennt keine präzisen Einzelfälle. Zu prüfen sind konkrete dokumentierte Vorfälle und ihr Zusammenhang mit Zugang, Sicherheit oder Behinderung; weder Frage noch Dementi reichen als Sachbeleg."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0024",
+          "startSeconds": 1028,
+          "endSeconds": 1047,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0022",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel traf im Februar 2025 den US-Vizepräsidenten J. D. Vance am Rande der Münchner Sicherheitskonferenz.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Zeitgenössische Berichte dokumentieren das Treffen am 14. Februar. Daraus folgt keine Unterstützung der gesamten AfD-Politik durch die US-Regierung.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0025",
+          "startSeconds": 1131,
+          "endSeconds": 1148,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0023",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel bezeichnet die AfD ohne Nennung eines Maßstabs als stärkste Kraft Deutschlands.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Bei der letzten Bundestagswahl lag die AfD mit 20,8 % hinter der CDU (22,6 %) und erst recht hinter CDU und CSU zusammen. Dagegen war die AfD bei der Landtagswahl in Sachsen-Anhalt mit 43,8 % stärkste Partei. Eine konkrete aktuelle bundesweite Umfrage nennt Weidel an dieser Stelle nicht; deren Rang wäre ein anderer Maßstab.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0026",
+          "startSeconds": 1148,
+          "endSeconds": 1165,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Bei der letzten Bundestagswahl lag die AfD hinter der Union; eine Momentaufnahme aus einer Umfrage wäre ein anderer Maßstab.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0024",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die EU-Kommission beschäftigt mehr als 30.000 Menschen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Kommission nennt rund 33.000 dauerhaft und vertraglich Beschäftigte. Dazu zählen unterschiedliche Berufsgruppen; die Zahl bedeutet nicht, dass es 33.000 Beamte im engeren deutschen Sinne gibt oder Deutschland diese allein bezahlt.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0027",
+          "startSeconds": 1188,
+          "endSeconds": 1204,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0025",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im geltenden EU-System liegt die allgemeine Gesetzgebungsinitiative grundsätzlich bei der Kommission.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Art. 17 Abs. 2 EUV sieht grundsätzlich einen Kommissionsvorschlag vor, sofern die Verträge nichts anderes bestimmen. Art. 225 AEUV gibt dem Europäischen Parlament ein Aufforderungsrecht. Das ist von der Beschlussfassung durch Parlament und Rat zu unterscheiden. Weidels anschließender Wunsch nach nationaler Zuständigkeit ist keine Behauptung über geltendes Recht.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0028",
+          "startSeconds": 1257,
+          "endSeconds": 1284,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0026",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Peter Kurth gehörte als Berliner Finanzsenator während der Krise der Bankgesellschaft deren Aufsichtsrat an.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der damalige Geschäftsbericht dokumentiert beide Rollen. Die Ämter allein beweisen weder persönliche Verursachung der Krise noch fehlende Eignung für ein heutiges Amt.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0029",
+          "startSeconds": 1415,
+          "endSeconds": 1431,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Rückfrage",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Frage aus dem Pressepublikum",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0027",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Siegmunds acht Minister waren bei der Vereidigung ausschließlich Männer.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die offizielle Liste und der Landtagsbericht bestätigen die Zusammensetzung. Die Frage ist von der Bewertung dieser Auswahl zu unterscheiden.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0030",
+          "startSeconds": 1605,
+          "endSeconds": 1619,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Rückfrage",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Frage aus dem Pressepublikum",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0028",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Unterschied in der Zustimmung zur AfD zwischen Frauen und Männern habe sich wesentlich verkleinert.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Dafür muss erst die gemeinte Bezugsgröße feststehen: unter allen Wählenden nach Geschlecht oder Anteil von Frauen innerhalb der AfD-Wählerschaft, Land oder Bund, und welche Wahljahre.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        }
+      ],
+      "openQuestions": [
+        "Dafür muss erst die gemeinte Bezugsgröße feststehen: unter allen Wählenden nach Geschlecht oder Anteil von Frauen innerhalb der AfD-Wählerschaft, Land oder Bund, und welche Wahljahre."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0031",
+          "startSeconds": 1644,
+          "endSeconds": 1666,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0029",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Angst vor Repressalien, auch gegen die Kinder, sei ein verbreiteter Grund für die geringe Zahl von Frauen in AfD-Führungspositionen.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Einzelne Bedrohungen wären von der allgemeinen Häufigkeit und der behaupteten Hauptursache zu trennen. Die Passage nennt keine belastbare Erhebung zu dieser Ursache.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        }
+      ],
+      "openQuestions": [
+        "Einzelne Bedrohungen wären von der allgemeinen Häufigkeit und der behaupteten Hauptursache zu trennen. Die Passage nennt keine belastbare Erhebung zu dieser Ursache."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0032",
+          "startSeconds": 1705,
+          "endSeconds": 1745,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0030",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel gibt die Überschrift von Le Monde mit dem Bezugsjahr 1945 wieder.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "Die sichtbare Überschrift und der Text von Le Monde beziehen sich auf die Gründung der Bundesrepublik im Jahr 1949. Der Guardian wählte eine andere Formulierung, die nicht als Wortlaut der französischen Zeitung gelten kann. Es bleibt möglich, dass eine andere Fassung kursierte; für diese liegt hier kein Beleg vor.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0033",
+          "startSeconds": 1778,
+          "endSeconds": 1811,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die eingesehene Überschrift von Le Monde nennt die Gründung der Bundesrepublik 1949, nicht 1945.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0031",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Vorgängerregierung habe bis zur Pressekonferenz keinen Landeshaushaltsentwurf für 2027 vorgelegt.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Der beschlossene Doppelhaushalt 2025/26 beantwortet das nicht. Zu prüfen sind das amtliche Drucksachenregister und der Unterschied zwischen einem internen Entwurf und einer förmlichen Vorlage an den Landtag.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Der beschlossene Doppelhaushalt 2025/26 beantwortet das nicht. Zu prüfen sind das amtliche Drucksachenregister und der Unterschied zwischen einem internen Entwurf und einer förmlichen Vorlage an den Landtag."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0034",
+          "startSeconds": 1941,
+          "endSeconds": 1956,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0032",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel beziffert die Größenordnung eines sachsen-anhaltischen Landeshaushalts auf rund 15 Milliarden Euro.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Landtag beschreibt den verabschiedeten Doppelhaushalt 2025/26 mit jeweils mehr als 15,1 Milliarden Euro. Die gerundete Größenordnung passt; das ist kein Haushaltsentwurf für 2027.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S021",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0035",
+          "startSeconds": 1973,
+          "endSeconds": 1985,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0033",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Land und Kommunen zusammen seien mit etwa 35 Milliarden Euro verschuldet.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Destatis weist zum 31.12.2025 für Land und Kommunen zusammen 27,590 Milliarden Euro Schulden beim nichtöffentlichen Bereich aus, einschließlich Kern- und Extrahaushalten (Tabelle 71321-03). Der weiter gefasste öffentliche Bereich erfasst zusätzlich sonstige öffentliche Fonds, Einrichtungen und Unternehmen (71321-22). In dieser Tabelle ergeben die getrennten Zeilen 23,835 Milliarden für das Land und 9,533 Milliarden für die Kommunen, rechnerisch rund 33,4 Milliarden, nicht der Wert der Haushalte allein. Weidel nennt weder Stichtag noch Abgrenzung.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S024",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S025",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0036",
+          "startSeconds": 1983,
+          "endSeconds": 1994,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der vergleichbare Destatis-Wert für Land und Kommunen liegt bei 27,6 Milliarden Euro; eine weitere Abgrenzung ergibt rund 33,4 Milliarden.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0034",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Weidel vermutet für Sachsen-Anhalt bundesweit die höchste Pro-Kopf-Verschuldung.",
+      "status": "Abgeschlossen",
+      "verdict": "Widerlegt",
+      "reason": "In der einheitlichen Destatis-Reihe für Länder und Kommunen zusammen (71321-03, Schulden beim nichtöffentlichen Bereich, 31.12.2025) liegt Sachsen-Anhalt bei 12.981 Euro pro Kopf und auf Rang sieben von 16. Höher liegen Bremen, Hamburg, Berlin, Saarland, Nordrhein-Westfalen und Schleswig-Holstein. Auch unter den Flächenländern liegt Sachsen-Anhalt damit nicht an der Spitze. Die BILD-Nachbesprechung unterscheidet die Abgrenzungen, ist aber nicht der Beleg für die Rangfolge.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0037",
+          "startSeconds": 1993,
+          "endSeconds": 2005,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Sachsen-Anhalt lag Ende 2025 bei 12.981 Euro je Einwohner auf Rang sieben; auch unter den Flächenländern lag es nicht vorn.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Distanziert",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. BILD korrigiert die Behauptung in der Übertragung.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0035",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Landesregierung Sachsen-Anhalts kann grundsätzlich eine Normenkontrolle zum Bundeshaushalt beantragen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Art. 94 Abs. 1 Nr. 2 GG nennt Landesregierungen als Antragsberechtigte. Dafür braucht die Landesregierung nicht den Bundesrat; die Antragsmöglichkeit sagt nichts über Zulässigkeit im Einzelfall oder Erfolg.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S026",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0038",
+          "startSeconds": 2076,
+          "endSeconds": 2099,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0036",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Im Bundeshaushalt 2027 sind rund 210 Milliarden Euro neue Kredite vorgesehen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bundestag berichtet nach dem Beschluss von knapp 210 Milliarden Euro für Kernhaushalt und Sondervermögen zusammen. Der Ausschussstand betrug 210,46 Milliarden insgesamt, davon 122,97 im Kernhaushalt. Es geht um geplante Aufnahme, nicht bereits aufgelaufene Schulden oder eine festgestellte Verfassungswidrigkeit.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S027",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S028",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0039",
+          "startSeconds": 2083,
+          "endSeconds": 2096,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0037",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Weidel schreibt der AfD eine einzigartige Schutzrolle für jüdisches Leben zu.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Politische Selbstdarstellung ohne prüfbaren Maßstab für die behauptete Einzigartigkeit. Sie ersetzt nicht die Prüfung konkreter Maßnahmen oder Positionen anderer Akteure.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S034",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0040",
+          "startSeconds": 2274,
+          "endSeconds": 2294,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Alice Weidel",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0038",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Chrupalla behauptet, Bundestagsabgeordnete der SPD seien nach Eintragung in die Anwesenheitsliste zur Protestaktion im Landtag gefahren.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Busfahrt, Teilnahme und zeitliche Reihenfolge sind gesondert zu belegen. Die allgemeine Abgeordnetenregel dokumentiert nicht, welche Personen sich tatsächlich wo eingetragen oder aufgehalten haben.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S029",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Busfahrt, Teilnahme und zeitliche Reihenfolge sind gesondert zu belegen. Die allgemeine Abgeordnetenregel dokumentiert nicht, welche Personen sich tatsächlich wo eingetragen oder aufgehalten haben."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0041",
+          "startSeconds": 2439,
+          "endSeconds": 2463,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0039",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Chrupalla stellt die 200 Euro als Geld dar, das Abgeordnete durch die Eintragung erhalten hätten.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "§ 14 Abs. 2 AbgG regelt einen Einbehalt bei fehlendem Anwesenheitsnachweis. Ein Eintrag löst keine zusätzliche Auszahlung in dieser Höhe aus. Ob sich bestimmte Personen eingetragen haben, ist davon unabhängig.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S029",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0042",
+          "startSeconds": 2444,
+          "endSeconds": 2456,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "200 Euro sind der vorgesehene Abzug bei fehlendem Nachweis, kein zusätzliches Sitzungsgeld für eine Unterschrift.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0040",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die CDU hat gegen den für Sachsen-Anhalt vorgesehenen Staatssekretär Mike Mohring ein Ausschlussverfahren eingeleitet.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der CDU-Bundesvorstand beschloss das Vorgehen einstimmig laut öffentlicher Bekanntgabe des Parteivorsitzenden, über die die ARD berichtet. Staatssekretär ist kein Minister, und die Einleitung ist noch kein rechtskräftiger Ausschluss.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S031",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S030",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0043",
+          "startSeconds": 2683,
+          "endSeconds": 2704,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Rückfrage",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Frage aus dem Pressepublikum",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0041",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die CDU-Spitze müsse laut Parteistatut zwingend einen Parteiausschluss anstreben.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Unvereinbarkeit und Voraussetzungen für einen Parteiausschluss sind nicht mit einem automatischen Verfahrensausgang oder einer ausnahmslosen persönlichen Pflicht des Vorsitzenden gleichzusetzen. Der Bundesvorstand hat einen Antrag beschlossen; die Entscheidung liegt beim Parteigericht.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S030",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S031",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0044",
+          "startSeconds": 2765,
+          "endSeconds": 2779,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das Statut regelt Voraussetzungen und Zuständigkeiten; die Einleitung und ein Ausschluss sind zwei verschiedene Schritte."
+    },
+    {
+      "id": "jnmFdSYPBeo-A0042",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "In der BILD-Einordnung wird vermutet, dass CDU-Abgeordnete Siegmund gewählt haben und ihm womöglich eine Mehrheit sichern.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Der Landtag zählt 44 Stimmen; die AfD hat 39 Mandate. Rechnerisch müssen mindestens fünf Stimmen von außerhalb der AfD gekommen sein, im ersten Wahlgang mindestens zwei. Welche Fraktionen sie abgaben, lässt sich an der geheimen Wahl nicht ablesen. Ein späterer Fraktionswechsel ist keine feststehende Folge.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0045",
+          "startSeconds": 2782,
+          "endSeconds": 2797,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "jnmFdSYPBeo-A0043",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Aus dem geheimen Wahlergebnis lässt sich die genaue Herkunft zusätzlicher Stimmen nicht ermitteln.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Stimmzettel sind nicht Personen zugeordnet. 44 zu 39 erlaubt eine Untergrenze von fünf Stimmen außerhalb der AfD, nicht die Identifizierung ihrer Herkunft. Eine angedeutete SPD-Beteiligung ist ebenso wenig bewiesen wie eine CDU-Beteiligung.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S004",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0046",
+          "startSeconds": 3042,
+          "endSeconds": 3068,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0044",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der neue Staatskanzleichef Laurens Nothdurft hatte früher eine leitende Funktion bei der HDJ.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "ZDF frontal recherchierte Nothdurfts Funktion als zweiter Bundesführer ab 1999 und zeitweilige Leitung 2002. Der Landtag dokumentiert sein heutiges Amt. Die HDJ wurde 2009 verboten. Frühere Funktion, Austrittszeitpunkt, heutige Einstellungen und Strafregister sind unterschiedliche Fragen.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S033",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S032",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0047",
+          "startSeconds": 3204,
+          "endSeconds": 3241,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Rückfrage",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Frage aus dem Pressepublikum",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0045",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Nothdurft sei vor dem HDJ-Verbot ausgetreten und habe ein einwandfreies Führungszeugnis.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Das Verbot im März 2009 ist dokumentiert. Das persönliche Austrittsdatum und der Inhalt eines Führungszeugnisses sind damit nicht belegt; beide Details müssten getrennt nachgeprüft werden, und der Registerinhalt ist regelmäßig nicht öffentlich.",
+      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-09."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+        },
+        {
+          "sourceId": "S033",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        },
+        {
+          "sourceId": "S032",
+          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+        }
+      ],
+      "openQuestions": [
+        "Das Verbot im März 2009 ist dokumentiert. Das persönliche Austrittsdatum und der Inhalt eines Führungszeugnisses sind damit nicht belegt; beide Details müssten getrennt nachgeprüft werden, und der Registerinhalt ist regelmäßig nicht öffentlich."
+      ],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0048",
+          "startSeconds": 3250,
+          "endSeconds": 3297,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Tino Chrupalla",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-09"
+      }
+    }
+  ]
+}

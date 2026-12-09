@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "videoId": "jnmFdSYPBeo",
+  "basis": "Manuelle Zuordnung zu vorhandenen Themen nach den tatsächlich erfassten Aussagen.",
+  "topics": [
+    {
+      "topic": "sachsen-anhalt",
+      "relevance": "Schwerpunkt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 108,
+          "endSeconds": 3553,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "wahlen",
+      "relevance": "Schwerpunkt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 108,
+          "endSeconds": 3068,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "staatsfinanzen",
+      "relevance": "Behandelt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 342,
+          "endSeconds": 1985,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "staatsfinanzen/schulden",
+      "relevance": "Behandelt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 1415,
+          "endSeconds": 2096,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "rechtsstaat",
+      "relevance": "Behandelt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 368,
+          "endSeconds": 3297,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "rundfunk",
+      "relevance": "Behandelt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 671,
+          "endSeconds": 694,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "migration",
+      "relevance": "Behandelt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 693,
+          "endSeconds": 711,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "internationale-politik",
+      "relevance": "Behandelt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 1131,
+          "endSeconds": 1811,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "extremismus",
+      "relevance": "Behandelt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 557,
+          "endSeconds": 3297,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "geschlecht",
+      "relevance": "Behandelt",
+      "basis": "Manuelle Themenzuordnung nach den erfassten Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 1605,
+          "endSeconds": 1745,
+          "note": "Rahmen der Fundstellen, nicht durchgängige Behandlung."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "jnmFdSYPBeo-A0001",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0002",
+      "topics": [
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0003",
+      "topics": [
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0004",
+      "topics": [
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0005",
+      "topics": [
+        "sachsen-anhalt",
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0006",
+      "topics": [
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0007",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0008",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0009",
+      "topics": [
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0010",
+      "topics": [
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0011",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0012",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0013",
+      "topics": [
+        "sachsen-anhalt",
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0014",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0015",
+      "topics": [
+        "sachsen-anhalt",
+        "rundfunk",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0016",
+      "topics": [
+        "migration",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0017",
+      "topics": [
+        "sachsen-anhalt",
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0018",
+      "topics": [
+        "staatsfinanzen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0019",
+      "topics": [
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0020",
+      "topics": [
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0021",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0022",
+      "topics": [
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0023",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0024",
+      "topics": [
+        "internationale-politik",
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0025",
+      "topics": [
+        "internationale-politik",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0026",
+      "topics": [
+        "staatsfinanzen/schulden"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0027",
+      "topics": [
+        "geschlecht",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0028",
+      "topics": [
+        "geschlecht",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0029",
+      "topics": [
+        "geschlecht",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0030",
+      "topics": [
+        "extremismus",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0031",
+      "topics": [
+        "sachsen-anhalt",
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0032",
+      "topics": [
+        "sachsen-anhalt",
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0033",
+      "topics": [
+        "sachsen-anhalt",
+        "staatsfinanzen/schulden"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0034",
+      "topics": [
+        "sachsen-anhalt",
+        "staatsfinanzen/schulden"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0035",
+      "topics": [
+        "sachsen-anhalt",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0036",
+      "topics": [
+        "staatsfinanzen/schulden"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0037",
+      "topics": [
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0038",
+      "topics": [
+        "sachsen-anhalt",
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0039",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0040",
+      "topics": [
+        "sachsen-anhalt",
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0041",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0042",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0043",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0044",
+      "topics": [
+        "extremismus",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "jnmFdSYPBeo-A0045",
+      "topics": [
+        "extremismus",
+        "rechtsstaat"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-09",
+      "agent": "Kai",
+      "change": "Erstzuordnung aus der strukturierten Teilprüfung."
+    }
+  ]
+}
