@@ -5,13 +5,13 @@
     "videoId": "jnmFdSYPBeo",
     "videoUrl": "https://www.youtube.com/watch?v=jnmFdSYPBeo",
     "durationSeconds": 3650,
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "baselineCommit": null,
     "selectedLegacyIds": [],
     "totalLegacyPoints": 0,
     "unmigratedLegacyPoints": 0,
-    "researchNote": "Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.",
-    "coverageNote": "Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet."
+    "researchNote": "Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.",
+    "coverageNote": "Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel."
   },
   "legacyPoints": [],
   "sources": [
@@ -286,6 +286,126 @@
       "details": "Zeitgenössischer Abgleich der Äußerungen in der Pressekonferenz; Pressedarstellung, kein Originalton.",
       "accessedOn": "2026-12-09",
       "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S035",
+      "title": "Statistisches Landesamt Sachsen-Anhalt: Endergebnis der Landtagswahl 2026",
+      "url": "https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/erg_land.html?v=1790004769779",
+      "details": "Landesebene, endgültige Zweitstimmenanteile.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S036",
+      "title": "Bayerischer Landtag: Wahlergebnis 2003",
+      "url": "https://www.bayern.landtag.de/fileadmin/Internet_Dokumente/Dokumente_Taetigkeitsberichte/Taetigkeitsbericht_15WP_Berichtigt_20251023.pdf#page=7",
+      "details": "Bayernweit 60,7 Prozent für die CSU; die Gesamtstimmen sind Erst- und Zweitstimmen zusammen.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S037",
+      "title": "Apollo News: Livebericht aus dem Magdeburger Landtag",
+      "url": "https://apollo-news.net/nach-siegmund-wahl-hakenkreuze-auf-fassade-projiziert-baerbock-warnt-vor-zasur/",
+      "details": "Eintrag vom 08.12.2026 um 15:38 Uhr: Reporter vor Ort berichten über einen erneuten Feueralarm.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S038",
+      "title": "Deutschlandfunk: Siegmund ernennt Kabinett",
+      "url": "https://www.deutschlandfunk.de/sachsen-anhalts-ministerpraesident-siegmund-ernennt-kabinett-und-nennt-politische-ziele-demos-gegen--100.html",
+      "details": "Berichtet über die erste Kabinettssitzung nach Ernennung.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S039",
+      "title": "WELT/dpa: Siegmund nach der ersten Kabinettssitzung",
+      "url": "https://www.welt.de/article6b186262e1dfb4489f2d9c45",
+      "details": "Dpa-Meldung vom Abend des 08.12.2026; gibt Siegmunds anschließendes Video und die Ankündigung zum Ressortzuschnitt wieder.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S040",
+      "title": "WELT: Sven Schulzes Rede nach der Ministerpräsidentenwahl",
+      "url": "https://www.welt.de/politik/deutschland/article6b17f54365acc5264b6b9091/siegmund-wahl-ich-wuensche-mir-dass-diese-menschen-das-ihr-leben-lang-bereuen-sagt-schulze-mit-zittriger-stimme.html",
+      "details": "Wörtlicher Auszug und Berichterstattung vom Wahltag.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S041",
+      "title": "Deutscher Bundestag: Regierungsbefragung mit Friedrich Merz am 9. Dezember",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-regierungsbefragung-1154862",
+      "details": "Amtlicher Sitzungsbericht zur tatsächlich stattgefundenen Befragung.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S042",
+      "title": "Deutscher Bundestag: Ablaufplan der 114. Sitzung",
+      "url": "https://www.bundestag.de/resource/blob/473454/16b2e1d484830a934984178a42962b71/ablaufplan-kommende-woche-data.pdf#page=1",
+      "details": "Befragung der Bundesregierung mit dem Bundeskanzler ab 14 Uhr am 9. Dezember.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S043",
+      "title": "ZDF: Was nun, Herr Merz?",
+      "url": "https://www.zdf.de/video/interviews/was-nun-102/was-nun-herr-merz-122",
+      "details": "Originalinterview vom 8. Dezember 2026; belegt den Auftritt, nicht pauschal jede Paraphrase.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S044",
+      "title": "Bundesregierung: Regierungspressekonferenz vom 7. Dezember 2026",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-7-dezember-2026-2463998",
+      "details": "Regierungssprecher zum Treffen im Bundeskanzleramt und zur möglichen Teilnahme nach der Wahl.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S045",
+      "title": "ZDF: Ankündigung des Merz-Interviews und des Treffens der Regierungschefs",
+      "url": "https://presseportal.zdf.de/pressemitteilung/nach-der-ministerpraesidentenwahl-in-sachsen-anhalt-was-nun-herr-merz-im-zdf",
+      "details": "Ankündigung des Treffens am Donnerstag, 10. Dezember 2026.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S046",
+      "title": "MDR: Kommunalgipfel und der Haushalt 2027",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/zerbst-staedte-gemeinden-kritik-siegmund,kommunalgipfel-haushalt-finanzen-100.html",
+      "details": "Bericht vom 3. November zur Erwartung eines erst noch vorzulegenden Entwurfs.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S047",
+      "title": "MDR: Soziale Angebote und Stand des Landeshaushalts 2027",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/soziale-angebote-finanzierung-paritaetischer,soziale-projekte-foerderung-haushalt-100.html",
+      "details": "Bericht vom 24. November: Haushaltsentwurf für Januar 2027 angekündigt.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S048",
+      "title": "Sächsischer Landtag: Wahlergebnisse und Sitzverteilung seit 1990",
+      "url": "https://www.landtag.sachsen.de/de/mitgestalten/wahlen/wahlergebnisse-9124.cshtml",
+      "details": "Historisches CDU-Landtagswahlergebnis 1999: 56,9 Prozent.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Amtliche historische Landesergebnisse eingesehen."
+    },
+    {
+      "id": "S049",
+      "title": "Statistisches Landesamt Rheinland-Pfalz: Historische Landtagswahlergebnisse",
+      "url": "https://www.statistik.rlp.de/fileadmin/dokumente/jahrbuch/jahrbuch2006.pdf#page=131",
+      "details": "Landtagswahl 1983: 51,9 Prozent für die CDU.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Amtliche historische Landesergebnisse eingesehen."
     }
   ],
   "speakers": [
@@ -407,29 +527,31 @@
       "chapter": 1,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Im Landtag habe es mehr als einen Feueralarm gegeben.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Der Alarm vor der Vereidigung ist amtlich bestätigt. Für die genaue Zahl und zeitliche Abfolge der Alarme fehlt hier der Abgleich mit Sitzungsaufzeichnung oder Einsatzprotokoll.",
-      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "description": "Die BILD-Moderation berichtet von mehr als einem Feueralarm im Magdeburger Landtag am Wahltag.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Landtag dokumentiert einen Alarm vor Siegmunds Vereidigung. Apollo News berichtet mit eigenen Reportern vor Ort um 15:38 Uhr von einem erneuten Alarm, noch vor der Vereidigung des Kabinetts. Das belegt mehr als einen Alarm, keine konkrete Ursache und keinen absichtlichen Störversuch.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
-        "assessmentChange": "Kai, 2026-12-09."
+        "assessmentChange": "Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert."
       },
       "sourceRefs": [
         {
           "sourceId": "S001",
-          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+          "note": "Fundstelle und Bezug im Transkript."
         },
         {
           "sourceId": "S002",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "note": "Alarm vor Siegmunds Vereidigung."
+        },
+        {
+          "sourceId": "S037",
+          "note": "Erneuter Alarm am Nachmittag, direkte Beobachtung vor Ort."
         }
       ],
-      "openQuestions": [
-        "Der Alarm vor der Vereidigung ist amtlich bestätigt. Für die genaue Zahl und zeitliche Abfolge der Alarme fehlt hier der Abgleich mit Sitzungsaufzeichnung oder Einsatzprotokoll."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "jnmFdSYPBeo-O0004",
@@ -449,7 +571,8 @@
           "timeHistory": []
         }
       ],
-      "relations": []
+      "relations": [],
+      "shortReason": "Zwei getrennte Alarme sind dokumentiert beziehungsweise vor Ort berichtet. Ihre Ursache ist damit nicht geklärt."
     },
     {
       "id": "jnmFdSYPBeo-A0003",
@@ -579,32 +702,32 @@
       "chapter": 2,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Siegmund habe durch den Zuschnitt seines Kabinetts einen Ministerposten eingespart.",
+      "description": "Chrupalla stellt den neuen Ressortzuschnitt als bereits vollzogene Einsparung eines Ministerpostens dar.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Acht vereidigte Minister sind bestätigt. Zahl der Ministerposten unmittelbar zuvor und Vergleich etwaiger Doppelzuständigkeiten getrennt absichern; aus der bloßen Anzahl folgt kein konkreter Einsparbetrag.",
-      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "reason": "Noch nicht geprüft – amtlicher Vorher-nachher-Vergleich der Ressortzuschnitte fehlt. Die amtliche Vereidigungsliste nennt acht Minister. Nach der ersten Sitzung erklärte Siegmund, dass die Regierung ein Ministerium einsparen und Ressorts neu zuschneiden wolle beziehungsweise entsprechende Beschlüsse gefasst habe. Ein angekündigtes Organisationsvorhaben ist nicht dasselbe wie der bereits vollzogene Wegfall eines bestimmten Postens. Einen belastbaren gleichartigen Vorher-nachher-Vergleich samt wirksamer Geschäftsverteilung enthält die Quelle nicht.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
-        "assessmentChange": "Kai, 2026-12-09."
+        "assessmentChange": "Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert."
       },
       "sourceRefs": [
         {
           "sourceId": "S001",
-          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+          "note": "Fundstelle und Bezug im Transkript."
         },
         {
           "sourceId": "S002",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "note": "Zahl der neu vereidigten Minister."
         },
         {
-          "sourceId": "S005",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "sourceId": "S039",
+          "note": "Siegmunds Darstellung zu den Beschlüssen der ersten Sitzung."
         }
       ],
       "openQuestions": [
-        "Acht vereidigte Minister sind bestätigt. Zahl der Ministerposten unmittelbar zuvor und Vergleich etwaiger Doppelzuständigkeiten getrennt absichern; aus der bloßen Anzahl folgt kein konkreter Einsparbetrag."
+        "Amtlichen Geschäftsverteilungsplan zum Stichtag mit dem unmittelbar vorherigen Kabinett vergleichen."
       ],
       "occurrences": [
         {
@@ -642,29 +765,31 @@
       "chapter": 2,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Das Kabinett habe schon am Wahlabend erstmals getagt.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Die Vereidigung belegt keine Kabinettssitzung. Es fehlt hierfür eine eigenständige Sitzungsmitteilung oder andere direkte Dokumentation.",
-      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "description": "Das neue Kabinett tagte bereits am Abend des 8. Dezember 2026.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Deutschlandfunk berichtet über die erste Sitzung der neu ernannten Minister. Eine dpa-Meldung vom Wahlabend berichtet von der bereits beendeten Sitzung und gibt Siegmunds anschließende Äußerung aus der Staatskanzlei wieder.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
-        "assessmentChange": "Kai, 2026-12-09."
+        "assessmentChange": "Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert."
       },
       "sourceRefs": [
         {
           "sourceId": "S001",
-          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+          "note": "Fundstelle und Bezug im Transkript."
         },
         {
-          "sourceId": "S002",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "sourceId": "S038",
+          "note": "Erste Sitzung nach der Ernennung."
+        },
+        {
+          "sourceId": "S039",
+          "note": "Bericht vom Wahlabend über die beendete Sitzung."
         }
       ],
-      "openQuestions": [
-        "Die Vereidigung belegt keine Kabinettssitzung. Es fehlt hierfür eine eigenständige Sitzungsmitteilung oder andere direkte Dokumentation."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "jnmFdSYPBeo-O0009",
@@ -693,7 +818,8 @@
         "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
         "assessedBy": "Kai",
         "assessedOn": "2026-12-09"
-      }
+      },
+      "shortReason": "Die erste Kabinettssitzung fand nach zeitnahen Berichten noch am Wahlabend statt."
     },
     {
       "id": "jnmFdSYPBeo-A0007",
@@ -762,29 +888,27 @@
       "chapter": 2,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Der bisherige Ministerpräsident Sven Schulze soll sich öffentlich scharf über mögliche Unterstützer Siegmunds geäußert haben.",
-      "status": "Offen",
-      "verdict": null,
-      "reason": "Zu prüfen ist der vollständige Wortlaut der konkreten Äußerung; politische Kritik an möglichen Abweichlern ist von einer nachgewiesenen Verletzung des Wahlgeheimnisses zu unterscheiden.",
-      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "description": "Der bisherige Ministerpräsident Sven Schulze sagte nach der Wahl, er wünsche, dass diejenigen, die anders gestimmt als zuvor angekündigt hätten, dies ihr Leben lang bereuten.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der veröffentlichte Auszug aus Schulzes Rede stützt den Kern der Wiedergabe. Er formulierte ausdrücklich unabhängig davon, wer es gewesen sei. Das ist keine Identifizierung einzelner Abgeordneter oder einer Fraktion und belegt keinen Bruch des Wahlgeheimnisses.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
-        "assessmentChange": "Kai, 2026-12-09."
+        "assessmentChange": "Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert."
       },
       "sourceRefs": [
         {
           "sourceId": "S001",
-          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+          "note": "Fundstelle und Bezug im Transkript."
         },
         {
-          "sourceId": "S004",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "sourceId": "S040",
+          "note": "Direktes Zitat in der Berichterstattung über die Rede."
         }
       ],
-      "openQuestions": [
-        "Zu prüfen ist der vollständige Wortlaut der konkreten Äußerung; politische Kritik an möglichen Abweichlern ist von einer nachgewiesenen Verletzung des Wahlgeheimnisses zu unterscheiden."
-      ],
+      "openQuestions": [],
       "occurrences": [
         {
           "id": "jnmFdSYPBeo-O0011",
@@ -813,7 +937,8 @@
         "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
         "assessedBy": "Kai",
         "assessedOn": "2026-12-09"
-      }
+      },
+      "shortReason": "Die Äußerung ist überliefert. Schulze legte sich dabei nicht darauf fest, wer anders gestimmt hatte."
     },
     {
       "id": "jnmFdSYPBeo-A0009",
@@ -998,32 +1123,36 @@
       "chapter": 2,
       "legacyId": null,
       "kind": "Tatsachenbehauptung",
-      "description": "Weidel erklärt Siegmunds Ergebnis zum besten bei einer Ministerpräsidentenwahl; als Aussage über die Zahl der Landtagsstimmen.",
+      "description": "Weidel spricht Siegmund den größten Wählerauftrag der Geschichte zu. Im Zusammenhang mit der Entscheidung der Bevölkerung ist das Ergebnis der vorausgegangenen Landtagswahl der passende Vergleich.",
       "status": "Abgeschlossen",
       "verdict": "Widerlegt",
-      "reason": "Siegmund erhielt 44 von 83 Stimmen (53,0 %). Haseloff erhielt 2021 im zweiten Wahlgang 53 von 97 abgegebenen Stimmen (54,6 %). Auch relativ lag dieses dokumentierte Ergebnis höher. Ein Vergleich von Parteiergebnissen bei Landtagswahlen wäre eine andere Frage.",
-      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "reason": "Weidel knüpft zunächst daran an, was die Menschen in Sachsen-Anhalt gewählt haben. Gleich danach spricht sie vom Ergebnis als Ministerpräsident; die Formulierung ist deshalb nicht trennscharf. Für den Wählerauftrag ist die Landtagswahl am 6. September 2026 maßgeblich: Die AfD erhielt 43,8 % der Zweitstimmen. Bei der bayerischen Landtagswahl 2003 erhielt die CSU landesweit 60,7 % der gültigen Gesamtstimmen (Erst- und Zweitstimmen zusammen). Auch außerhalb Bayerns gab es höhere Parteiergebnisse: Die CDU erzielte 1999 in Sachsen 56,9 % und 1983 in Rheinland-Pfalz 51,9 %. Die Wahlverfahren unterscheiden sich; verglichen werden jeweils die amtlichen landesweiten Parteistimmenanteile. Die 43,8 % sind ein starkes Ergebnis, aber kein bundesweiter historischer Höchstwert. Einen politischen Auftrag kann man unterschiedlich bewerten; dieses Urteil prüft nur den behaupteten Rekord am messbaren Wahlergebnis.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
-        "assessmentChange": "Kai, 2026-12-09."
+        "assessmentChange": "Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Widerlegt; Begründung und Quellen präzisiert. Korrektur des Bezugs: Die Vorfassung verglich parlamentarische Ministerpräsidentenwahlen mit Haseloff 2021; das beantwortete nicht die Aussage über den Wählerauftrag. Bayern, Sachsen und Rheinland-Pfalz als amtlich dokumentierte Beispiele ergänzt."
       },
       "sourceRefs": [
         {
           "sourceId": "S001",
-          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+          "note": "Fundstelle und Bezug im Transkript."
         },
         {
-          "sourceId": "S002",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "sourceId": "S035",
+          "note": "Amtliches Zweitstimmenergebnis der vorausgegangenen Landtagswahl."
         },
         {
-          "sourceId": "S005",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "sourceId": "S036",
+          "note": "Amtlich dokumentiertes Gegenbeispiel auf Landesebene."
         },
         {
-          "sourceId": "S003",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "sourceId": "S048",
+          "note": "Historisches CDU-Landtagswahlergebnis 1999: 56,9 Prozent."
+        },
+        {
+          "sourceId": "S049",
+          "note": "Landtagswahl 1983: 51,9 Prozent für die CDU."
         }
       ],
       "openQuestions": [],
@@ -1031,7 +1160,7 @@
         {
           "id": "jnmFdSYPBeo-O0015",
           "startSeconds": 526,
-          "endSeconds": 546,
+          "endSeconds": 549,
           "precision": "Ungefähr",
           "speakerId": null,
           "candidateSpeakerId": "SP01",
@@ -1041,13 +1170,20 @@
           "role": "Behauptung",
           "roleStatus": "Plausibel",
           "roleBasis": "Frage oder eigenständiger Aussagebezug nach Untertitelkontext.",
-          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "note": "Anschluss beider aufeinanderfolgender Formulierungen im Originalplayer-Transkript berücksichtigt.",
           "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
-          "timeHistory": []
+          "timeHistory": [
+            {
+              "startSeconds": 526,
+              "endSeconds": 546,
+              "precision": "Ungefähr",
+              "basis": "Erste Eingrenzung; die nachfolgende Formulierung war nicht vollständig enthalten."
+            }
+          ]
         }
       ],
       "relations": [],
-      "shortReason": "Haseloff erzielte 2021 mit 53 von 97 Stimmen auch anteilig mehr als Siegmund mit 44 von 83.",
+      "shortReason": "43,8 % für die AfD sind kein bundesweiter Landtagswahlrekord: CSU in Bayern 2003 60,7 %, CDU in Sachsen 1999 56,9 %, CDU in Rheinland-Pfalz 1983 51,9 %.",
       "attribution": {
         "statementBy": "Zitierte Person",
         "person": "Alice Weidel",
@@ -1897,7 +2033,7 @@
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
-        "assessmentChange": "Kai, 2026-12-09."
+        "assessmentChange": "Kai, 2026-12-09. 2026-12-10, Kai: Eigenständige Wiederholung in der BILD-Nachbesprechung ergänzt."
       },
       "sourceRefs": [
         {
@@ -1927,6 +2063,23 @@
           "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
           "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
           "timeHistory": []
+        },
+        {
+          "id": "jnmFdSYPBeo-O0049",
+          "startSeconds": 3546,
+          "endSeconds": 3554,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Rolle und Einbettung in der Abfolge der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener sachlicher Aussagebezug im Transkriptkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
         }
       ],
       "relations": [],
@@ -1934,10 +2087,10 @@
         "statementBy": "Zitierte Person",
         "person": "Frage aus dem Pressepublikum",
         "presentation": "Einspieler",
-        "creatorStance": "Nur wiedergegeben",
-        "basis": "Externe Pressekonferenz mit redaktioneller Übertragung, keine Aussage im eigenen Interviewformat von BILD. Keine eindeutige inhaltliche Übernahme dieser konkreten Aussage im gesichteten Untertitelkontext.",
+        "creatorStance": "Übernommen",
+        "basis": "Das BILD-Team benennt die acht Männer bei der Nachbesprechung selbst als Tatsache (ca. 59:06), nicht nur als Wiedergabe einer Frage. Ein Prüfpunkt, keine Doppelzählung.",
         "assessedBy": "Kai",
-        "assessedOn": "2026-12-09"
+        "assessedOn": "2026-12-10"
       }
     },
     {
@@ -2121,25 +2274,29 @@
       "description": "Die Vorgängerregierung habe bis zur Pressekonferenz keinen Landeshaushaltsentwurf für 2027 vorgelegt.",
       "status": "Offen",
       "verdict": null,
-      "reason": "Der beschlossene Doppelhaushalt 2025/26 beantwortet das nicht. Zu prüfen sind das amtliche Drucksachenregister und der Unterschied zwischen einem internen Entwurf und einer förmlichen Vorlage an den Landtag.",
-      "assessmentBasis": "Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.",
+      "reason": "Noch nicht geprüft – der förmliche Stand am 9. Dezember ist nicht vollständig bestätigt. Der MDR berichtete Anfang November noch über einen ausstehenden Entwurf und am 24. November über Schulzes Ankündigung für Januar 2027. Das spricht für die zeitliche Einordnung, belegt aber nicht lückenlos den Stand am 9. Dezember oder ob es bereits eine interne Vorlage gab.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
-        "assessmentChange": "Kai, 2026-12-09."
+        "assessmentChange": "Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert."
       },
       "sourceRefs": [
         {
           "sourceId": "S001",
-          "note": "Nur Fundstelle, Kontext und plausible Zuordnung."
+          "note": "Fundstelle und Bezug im Transkript."
         },
         {
-          "sourceId": "S020",
-          "note": "Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze."
+          "sourceId": "S046",
+          "note": "Ausstehender Entwurf Anfang November."
+        },
+        {
+          "sourceId": "S047",
+          "note": "Januar-Ankündigung, Stand 24. November."
         }
       ],
       "openQuestions": [
-        "Der beschlossene Doppelhaushalt 2025/26 beantwortet das nicht. Zu prüfen sind das amtliche Drucksachenregister und der Unterschied zwischen einem internen Entwurf und einer förmlichen Vorlage an den Landtag."
+        "Amtliches Drucksachenregister bis 9. Dezember und Mitteilungen der geschäftsführenden Landesregierung zur Vorlage prüfen."
       ],
       "occurrences": [
         {
@@ -3022,6 +3179,161 @@
         "assessedBy": "Kai",
         "assessedOn": "2026-12-09"
       }
+    },
+    {
+      "id": "jnmFdSYPBeo-A0046",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Friedrich Merz gab am Abend nach der Wahl ein Fernsehinterview.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das ZDF veröffentlichte das Interview mit Merz am 8. Dezember. Das belegt Datum und Fernsehauftritt, nicht automatisch jede Wiedergabe seiner Aussagen durch die Moderation.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Tatsachenangabe der BILD-Moderation im Originaltranskript.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Bezug im Transkript."
+        },
+        {
+          "sourceId": "S043",
+          "note": "Originalinterview mit Datumsangabe."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0050",
+          "startSeconds": 200,
+          "endSeconds": 217,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Rolle und Einbettung in der Abfolge der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener sachlicher Aussagebezug im Transkriptkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das ZDF-Interview ist auf den Abend des 8. Dezember datiert."
+    },
+    {
+      "id": "jnmFdSYPBeo-A0047",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für den 10. Dezember war ein Treffen der Länderregierungschefs mit dem Bundeskanzler im Kanzleramt angesetzt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Regierungssprecher nennt das Treffen im Bundeskanzleramt und seine teilnehmenden Ämter, das ZDF benennt Donnerstag als Termin. Geprüft ist die Ankündigung, keine Aussage über ein Handyverbot oder über den tatsächlichen Verlauf.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Tatsachenangabe der BILD-Moderation im Originaltranskript.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Bezug im Transkript."
+        },
+        {
+          "sourceId": "S044",
+          "note": "Ort und Format."
+        },
+        {
+          "sourceId": "S045",
+          "note": "Termin am Donnerstag."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0051",
+          "startSeconds": 272,
+          "endSeconds": 283,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Rolle und Einbettung in der Abfolge der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener sachlicher Aussagebezug im Transkriptkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das Treffen im Bundeskanzleramt war für Donnerstag angekündigt."
+    },
+    {
+      "id": "jnmFdSYPBeo-A0048",
+      "videoId": "jnmFdSYPBeo",
+      "chapter": 7,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Für 14 Uhr am 9. Dezember war eine Regierungsbefragung im Bundestag mit Friedrich Merz angesetzt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Ablaufplan der 114. Sitzung nennt 14 Uhr und den Bundeskanzler. Der Bundestag dokumentiert die anschließende Befragung mit Merz. Die angekündigte eigene Liveübertragung von BILD ist nicht Teil dieser Aussage.",
+      "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Eigenständige Tatsachenangabe der BILD-Moderation im Originaltranskript.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Fundstelle und Bezug im Transkript."
+        },
+        {
+          "sourceId": "S041",
+          "note": "Sitzungsbericht."
+        },
+        {
+          "sourceId": "S042",
+          "note": "Angesetzte Uhrzeit."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "jnmFdSYPBeo-O0052",
+          "startSeconds": 3626,
+          "endSeconds": 3633,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Rolle und Einbettung in der Abfolge der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Eigener sachlicher Aussagebezug im Transkriptkontext.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Ablaufplan und amtlicher Sitzungsbericht bestätigen Termin und Teilnehmer."
     }
   ]
 }

@@ -18,21 +18,21 @@ Der Landtag nennt acht Minister. Den Eid nahm Landtagspräsident Tobias Rausch a
 
 [00:05:42](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=342s) · Tino Chrupalla (plausible Zuordnung)
 
-Siegmund habe durch den Zuschnitt seines Kabinetts einen Ministerposten eingespart.
+Chrupalla stellt den neuen Ressortzuschnitt als bereits vollzogene Einsparung eines Ministerpostens dar.
 
-Acht vereidigte Minister sind bestätigt. Zahl der Ministerposten unmittelbar zuvor und Vergleich etwaiger Doppelzuständigkeiten getrennt absichern; aus der bloßen Anzahl folgt kein konkreter Einsparbetrag.
+Noch nicht geprüft – amtlicher Vorher-nachher-Vergleich der Ressortzuschnitte fehlt. Die amtliche Vereidigungsliste nennt acht Minister. Nach der ersten Sitzung erklärte Siegmund, dass die Regierung ein Ministerium einsparen und Ressorts neu zuschneiden wolle beziehungsweise entsprechende Beschlüsse gefasst habe. Ein angekündigtes Organisationsvorhaben ist nicht dasselbe wie der bereits vollzogene Wegfall eines bestimmten Postens. Einen belastbaren gleichartigen Vorher-nachher-Vergleich samt wirksamer Geschäftsverteilung enthält die Quelle nicht.
 
-[Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · [Landtag: Haseloff gelingt zweite Wiederwahl](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Zwischenruf/ZR03_2021_web.pdf#page=6)
+[Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · [WELT/dpa: Siegmund nach der ersten Kabinettssitzung](https://www.welt.de/article6b186262e1dfb4489f2d9c45)
 
-## A0006 · Offen
+## A0006 · Belegt
 
 [00:05:51](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=351s) · Tino Chrupalla (plausible Zuordnung)
 
-Das Kabinett habe schon am Wahlabend erstmals getagt.
+Das neue Kabinett tagte bereits am Abend des 8. Dezember 2026.
 
-Die Vereidigung belegt keine Kabinettssitzung. Es fehlt hierfür eine eigenständige Sitzungsmitteilung oder andere direkte Dokumentation.
+Der Deutschlandfunk berichtet über die erste Sitzung der neu ernannten Minister. Eine dpa-Meldung vom Wahlabend berichtet von der bereits beendeten Sitzung und gibt Siegmunds anschließende Äußerung aus der Staatskanzlei wieder.
 
-[Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident)
+[Deutschlandfunk: Siegmund ernennt Kabinett](https://www.deutschlandfunk.de/sachsen-anhalts-ministerpraesident-siegmund-ernennt-kabinett-und-nennt-politische-ziele-demos-gegen--100.html) · [WELT/dpa: Siegmund nach der ersten Kabinettssitzung](https://www.welt.de/article6b186262e1dfb4489f2d9c45)
 
 ## A0007 · Belegt
 
@@ -44,15 +44,15 @@ Art. 65 Abs. 1 sieht geheime Wahl ohne Aussprache vor. Das heißt nicht, dass es
 
 [Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · [Landesverfassung Sachsen-Anhalt](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Broschueren/Verfassung_Grundgesetz_barrierefrei_261125.pdf)
 
-## A0008 · Offen
+## A0008 · Belegt
 
 [00:06:30](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=390s) · Tino Chrupalla (plausible Zuordnung)
 
-Der bisherige Ministerpräsident Sven Schulze soll sich öffentlich scharf über mögliche Unterstützer Siegmunds geäußert haben.
+Der bisherige Ministerpräsident Sven Schulze sagte nach der Wahl, er wünsche, dass diejenigen, die anders gestimmt als zuvor angekündigt hätten, dies ihr Leben lang bereuten.
 
-Zu prüfen ist der vollständige Wortlaut der konkreten Äußerung; politische Kritik an möglichen Abweichlern ist von einer nachgewiesenen Verletzung des Wahlgeheimnisses zu unterscheiden.
+Der veröffentlichte Auszug aus Schulzes Rede stützt den Kern der Wiedergabe. Er formulierte ausdrücklich unabhängig davon, wer es gewesen sei. Das ist keine Identifizierung einzelner Abgeordneter oder einer Fraktion und belegt keinen Bruch des Wahlgeheimnisses.
 
-[Landesverfassung Sachsen-Anhalt](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Broschueren/Verfassung_Grundgesetz_barrierefrei_261125.pdf)
+[WELT: Sven Schulzes Rede nach der Ministerpräsidentenwahl](https://www.welt.de/politik/deutschland/article6b17f54365acc5264b6b9091/siegmund-wahl-ich-wuensche-mir-dass-diese-menschen-das-ihr-leben-lang-bereuen-sagt-schulze-mit-zittriger-stimme.html)
 
 ## A0009 · Belegt
 
@@ -88,11 +88,11 @@ Politische Erwartung, keine garantierte Amtsdauer. Die Wahl des Ministerpräside
 
 [00:08:46](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=526s) · Alice Weidel (plausible Zuordnung)
 
-Weidel erklärt Siegmunds Ergebnis zum besten bei einer Ministerpräsidentenwahl; als Aussage über die Zahl der Landtagsstimmen.
+Weidel spricht Siegmund den größten Wählerauftrag der Geschichte zu. Im Zusammenhang mit der Entscheidung der Bevölkerung ist das Ergebnis der vorausgegangenen Landtagswahl der passende Vergleich.
 
-Siegmund erhielt 44 von 83 Stimmen (53,0 %). Haseloff erhielt 2021 im zweiten Wahlgang 53 von 97 abgegebenen Stimmen (54,6 %). Auch relativ lag dieses dokumentierte Ergebnis höher. Ein Vergleich von Parteiergebnissen bei Landtagswahlen wäre eine andere Frage.
+Weidel knüpft zunächst daran an, was die Menschen in Sachsen-Anhalt gewählt haben. Gleich danach spricht sie vom Ergebnis als Ministerpräsident; die Formulierung ist deshalb nicht trennscharf. Für den Wählerauftrag ist die Landtagswahl am 6. September 2026 maßgeblich: Die AfD erhielt 43,8 % der Zweitstimmen. Bei der bayerischen Landtagswahl 2003 erhielt die CSU landesweit 60,7 % der gültigen Gesamtstimmen (Erst- und Zweitstimmen zusammen). Auch außerhalb Bayerns gab es höhere Parteiergebnisse: Die CDU erzielte 1999 in Sachsen 56,9 % und 1983 in Rheinland-Pfalz 51,9 %. Die Wahlverfahren unterscheiden sich; verglichen werden jeweils die amtlichen landesweiten Parteistimmenanteile. Die 43,8 % sind ein starkes Ergebnis, aber kein bundesweiter historischer Höchstwert. Einen politischen Auftrag kann man unterschiedlich bewerten; dieses Urteil prüft nur den behaupteten Rekord am messbaren Wahlergebnis.
 
-[Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · [Bundeswahlleiterin: Landtagswahl Sachsen-Anhalt 2026](https://bundeswahlleiterin.de/service/landtagswahlen/land-15.html) · [Landtag: Haseloff gelingt zweite Wiederwahl](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Zwischenruf/ZR03_2021_web.pdf#page=6)
+[Statistisches Landesamt Sachsen-Anhalt: Endergebnis der Landtagswahl 2026](https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/erg_land.html?v=1790004769779) · [Bayerischer Landtag: Wahlergebnis 2003](https://www.bayern.landtag.de/fileadmin/Internet_Dokumente/Dokumente_Taetigkeitsberichte/Taetigkeitsbericht_15WP_Berichtigt_20251023.pdf#page=7) · [Sächsischer Landtag: Wahlergebnisse und Sitzverteilung seit 1990](https://www.landtag.sachsen.de/de/mitgestalten/wahlen/wahlergebnisse-9124.cshtml) · [Statistisches Landesamt Rheinland-Pfalz: Historische Landtagswahlergebnisse](https://www.statistik.rlp.de/fileadmin/dokumente/jahrbuch/jahrbuch2006.pdf#page=131)
 
 ## A0013 · Meinung / Prognose
 

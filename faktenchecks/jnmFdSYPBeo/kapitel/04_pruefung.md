@@ -60,9 +60,9 @@ Die sichtbare Überschrift und der Text von Le Monde beziehen sich auf die Grün
 
 Die Vorgängerregierung habe bis zur Pressekonferenz keinen Landeshaushaltsentwurf für 2027 vorgelegt.
 
-Der beschlossene Doppelhaushalt 2025/26 beantwortet das nicht. Zu prüfen sind das amtliche Drucksachenregister und der Unterschied zwischen einem internen Entwurf und einer förmlichen Vorlage an den Landtag.
+Noch nicht geprüft – der förmliche Stand am 9. Dezember ist nicht vollständig bestätigt. Der MDR berichtete Anfang November noch über einen ausstehenden Entwurf und am 24. November über Schulzes Ankündigung für Januar 2027. Das spricht für die zeitliche Einordnung, belegt aber nicht lückenlos den Stand am 9. Dezember oder ob es bereits eine interne Vorlage gab.
 
-[Landtag: Sachsen-Anhalt hat neuen Doppelhaushalt](https://www.landtag.sachsen-anhalt.de/haushalt-25-26)
+[MDR: Kommunalgipfel und der Haushalt 2027](https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/zerbst-staedte-gemeinden-kritik-siegmund,kommunalgipfel-haushalt-finanzen-100.html) · [MDR: Soziale Angebote und Stand des Landeshaushalts 2027](https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/soziale-angebote-finanzierung-paritaetischer,soziale-projekte-foerderung-haushalt-100.html)
 
 ## A0032 · Belegt
 

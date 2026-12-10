@@ -1,8 +1,8 @@
 # Kapitel 02: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
-Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
 ## jnmFdSYPBeo-A0004
 
@@ -66,7 +66,7 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Siegmund habe durch den Zuschnitt seines Kabinetts einen Ministerposten eingespart.
+**Eigene Beschreibung:** Chrupalla stellt den neuen Ressortzuschnitt als bereits vollzogene Einsparung eines Ministerpostens dar.
 
 Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
 
@@ -87,36 +87,36 @@ Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Acht vereidigte Minister sind bestätigt. Zahl der Ministerposten unmittelbar zuvor und Vergleich etwaiger Doppelzuständigkeiten getrennt absichern; aus der bloßen Anzahl folgt kein konkreter Einsparbetrag.
+Noch nicht geprüft – amtlicher Vorher-nachher-Vergleich der Ressortzuschnitte fehlt. Die amtliche Vereidigungsliste nennt acht Minister. Nach der ersten Sitzung erklärte Siegmund, dass die Regierung ein Ministerium einsparen und Ressorts neu zuschneiden wolle beziehungsweise entsprechende Beschlüsse gefasst habe. Ein angekündigtes Organisationsvorhaben ist nicht dasselbe wie der bereits vollzogene Wegfall eines bestimmten Postens. Einen belastbaren gleichartigen Vorher-nachher-Vergleich samt wirksamer Geschäftsverteilung enthält die Quelle nicht.
 
-Grundlage der Bewertung: Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.
+Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-09.
+Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert.
 
 ### Zugeordnete Quellen
 
 - [BILD LIVE: Pressekonferenz nach der Siegmund-Wahl](https://www.youtube.com/watch?v=jnmFdSYPBeo) · Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Nur Fundstelle, Kontext und plausible Zuordnung.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Fundstelle und Bezug im Transkript.
 
 - [Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · Landtag Sachsen-Anhalt, 08.12.2026, amtlicher Ablauf, Stimmen und Kabinett.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Zahl der neu vereidigten Minister.
 
-- [Landtag: Haseloff gelingt zweite Wiederwahl](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Zwischenruf/ZR03_2021_web.pdf#page=6) · Landtagsmagazin 03/2021, Wahl vom 16.09.2021.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+- [WELT/dpa: Siegmund nach der ersten Kabinettssitzung](https://www.welt.de/article6b186262e1dfb4489f2d9c45) · Dpa-Meldung vom Abend des 08.12.2026; gibt Siegmunds anschließendes Video und die Ankündigung zum Ressortzuschnitt wieder.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Siegmunds Darstellung zu den Beschlüssen der ersten Sitzung.
 
 ### Offene Fragen und Unsicherheiten
 
-- Acht vereidigte Minister sind bestätigt. Zahl der Ministerposten unmittelbar zuvor und Vergleich etwaiger Doppelzuständigkeiten getrennt absichern; aus der bloßen Anzahl folgt kein konkreter Einsparbetrag.
+- Amtlichen Geschäftsverteilungsplan zum Stichtag mit dem unmittelbar vorherigen Kabinett vergleichen.
 
 ## jnmFdSYPBeo-A0006
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Das Kabinett habe schon am Wahlabend erstmals getagt.
+**Eigene Beschreibung:** Das neue Kabinett tagte bereits am Abend des 8. Dezember 2026.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -135,25 +135,28 @@ Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Die Vereidigung belegt keine Kabinettssitzung. Es fehlt hierfür eine eigenständige Sitzungsmitteilung oder andere direkte Dokumentation.
+Der Deutschlandfunk berichtet über die erste Sitzung der neu ernannten Minister. Eine dpa-Meldung vom Wahlabend berichtet von der bereits beendeten Sitzung und gibt Siegmunds anschließende Äußerung aus der Staatskanzlei wieder.
 
-Grundlage der Bewertung: Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.
+Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-09.
+Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert.
 
 ### Zugeordnete Quellen
 
 - [BILD LIVE: Pressekonferenz nach der Siegmund-Wahl](https://www.youtube.com/watch?v=jnmFdSYPBeo) · Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Nur Fundstelle, Kontext und plausible Zuordnung.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Fundstelle und Bezug im Transkript.
 
-- [Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · Landtag Sachsen-Anhalt, 08.12.2026, amtlicher Ablauf, Stimmen und Kabinett.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+- [Deutschlandfunk: Siegmund ernennt Kabinett](https://www.deutschlandfunk.de/sachsen-anhalts-ministerpraesident-siegmund-ernennt-kabinett-und-nennt-politische-ziele-demos-gegen--100.html) · Berichtet über die erste Kabinettssitzung nach Ernennung.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Erste Sitzung nach der Ernennung.
+
+- [WELT/dpa: Siegmund nach der ersten Kabinettssitzung](https://www.welt.de/article6b186262e1dfb4489f2d9c45) · Dpa-Meldung vom Abend des 08.12.2026; gibt Siegmunds anschließendes Video und die Ankündigung zum Ressortzuschnitt wieder.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Bericht vom Wahlabend über die beendete Sitzung.
 
 ### Offene Fragen und Unsicherheiten
 
-- Die Vereidigung belegt keine Kabinettssitzung. Es fehlt hierfür eine eigenständige Sitzungsmitteilung oder andere direkte Dokumentation.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ## jnmFdSYPBeo-A0007
 
@@ -207,9 +210,9 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Der bisherige Ministerpräsident Sven Schulze soll sich öffentlich scharf über mögliche Unterstützer Siegmunds geäußert haben.
+**Eigene Beschreibung:** Der bisherige Ministerpräsident Sven Schulze sagte nach der Wahl, er wünsche, dass diejenigen, die anders gestimmt als zuvor angekündigt hätten, dies ihr Leben lang bereuten.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -228,25 +231,25 @@ Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Zu prüfen ist der vollständige Wortlaut der konkreten Äußerung; politische Kritik an möglichen Abweichlern ist von einer nachgewiesenen Verletzung des Wahlgeheimnisses zu unterscheiden.
+Der veröffentlichte Auszug aus Schulzes Rede stützt den Kern der Wiedergabe. Er formulierte ausdrücklich unabhängig davon, wer es gewesen sei. Das ist keine Identifizierung einzelner Abgeordneter oder einer Fraktion und belegt keinen Bruch des Wahlgeheimnisses.
 
-Grundlage der Bewertung: Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.
+Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-09.
+Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert.
 
 ### Zugeordnete Quellen
 
 - [BILD LIVE: Pressekonferenz nach der Siegmund-Wahl](https://www.youtube.com/watch?v=jnmFdSYPBeo) · Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Nur Fundstelle, Kontext und plausible Zuordnung.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Fundstelle und Bezug im Transkript.
 
-- [Landesverfassung Sachsen-Anhalt](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Broschueren/Verfassung_Grundgesetz_barrierefrei_261125.pdf) · Landtag, aktuelle amtliche Broschüre; Art. 42, 45, 65 und 69.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+- [WELT: Sven Schulzes Rede nach der Ministerpräsidentenwahl](https://www.welt.de/politik/deutschland/article6b17f54365acc5264b6b9091/siegmund-wahl-ich-wuensche-mir-dass-diese-menschen-das-ihr-leben-lang-bereuen-sagt-schulze-mit-zittriger-stimme.html) · Wörtlicher Auszug und Berichterstattung vom Wahltag.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Direktes Zitat in der Berichterstattung über die Rede.
 
 ### Offene Fragen und Unsicherheiten
 
-- Zu prüfen ist der vollständige Wortlaut der konkreten Äußerung; politische Kritik an möglichen Abweichlern ist von einer nachgewiesenen Verletzung des Wahlgeheimnisses zu unterscheiden.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ## jnmFdSYPBeo-A0009
 
@@ -390,13 +393,13 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Weidel erklärt Siegmunds Ergebnis zum besten bei einer Ministerpräsidentenwahl; als Aussage über die Zahl der Landtagsstimmen.
+**Eigene Beschreibung:** Weidel spricht Siegmund den größten Wählerauftrag der Geschichte zu. Im Zusammenhang mit der Entscheidung der Bevölkerung ist das Ergebnis der vorausgegangenen Landtagswahl der passende Vergleich.
 
 Status: **Abgeschlossen** · Bewertung: **Widerlegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
-- [00:08:46–00:09:06](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=526s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
+- [00:08:46–00:09:09](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=526s) · nicht bestaetigt; Kandidat: Alice Weidel · Behauptung · Ungefähr
   Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
 
 Grundlage der Sprecherzuordnung: Einführung, Übergaben, Anreden und Zusammenhang der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.
@@ -405,33 +408,38 @@ Grundlage des Aussagebezugs: Frage oder eigenständiger Aussagebezug nach Untert
 
 Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
 
-Fundstellenhinweis: Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.
+Fundstellenhinweis: Anschluss beider aufeinanderfolgender Formulierungen im Originalplayer-Transkript berücksichtigt.
 
 Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
 
+Frueherer Suchbereich: [00:08:46–00:09:06](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=526s), Ungefähr. Erste Eingrenzung; die nachfolgende Formulierung war nicht vollständig enthalten.
+
 ### Eigene Begruendung und Migrationsentscheidung
 
-Siegmund erhielt 44 von 83 Stimmen (53,0 %). Haseloff erhielt 2021 im zweiten Wahlgang 53 von 97 abgegebenen Stimmen (54,6 %). Auch relativ lag dieses dokumentierte Ergebnis höher. Ein Vergleich von Parteiergebnissen bei Landtagswahlen wäre eine andere Frage.
+Weidel knüpft zunächst daran an, was die Menschen in Sachsen-Anhalt gewählt haben. Gleich danach spricht sie vom Ergebnis als Ministerpräsident; die Formulierung ist deshalb nicht trennscharf. Für den Wählerauftrag ist die Landtagswahl am 6. September 2026 maßgeblich: Die AfD erhielt 43,8 % der Zweitstimmen. Bei der bayerischen Landtagswahl 2003 erhielt die CSU landesweit 60,7 % der gültigen Gesamtstimmen (Erst- und Zweitstimmen zusammen). Auch außerhalb Bayerns gab es höhere Parteiergebnisse: Die CDU erzielte 1999 in Sachsen 56,9 % und 1983 in Rheinland-Pfalz 51,9 %. Die Wahlverfahren unterscheiden sich; verglichen werden jeweils die amtlichen landesweiten Parteistimmenanteile. Die 43,8 % sind ein starkes Ergebnis, aber kein bundesweiter historischer Höchstwert. Einen politischen Auftrag kann man unterschiedlich bewerten; dieses Urteil prüft nur den behaupteten Rekord am messbaren Wahlergebnis.
 
-Grundlage der Bewertung: Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.
+Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-09.
+Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Widerlegt; Begründung und Quellen präzisiert. Korrektur des Bezugs: Die Vorfassung verglich parlamentarische Ministerpräsidentenwahlen mit Haseloff 2021; das beantwortete nicht die Aussage über den Wählerauftrag. Bayern, Sachsen und Rheinland-Pfalz als amtlich dokumentierte Beispiele ergänzt.
 
 ### Zugeordnete Quellen
 
 - [BILD LIVE: Pressekonferenz nach der Siegmund-Wahl](https://www.youtube.com/watch?v=jnmFdSYPBeo) · Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Nur Fundstelle, Kontext und plausible Zuordnung.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Fundstelle und Bezug im Transkript.
 
-- [Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · Landtag Sachsen-Anhalt, 08.12.2026, amtlicher Ablauf, Stimmen und Kabinett.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+- [Statistisches Landesamt Sachsen-Anhalt: Endergebnis der Landtagswahl 2026](https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/erg_land.html?v=1790004769779) · Landesebene, endgültige Zweitstimmenanteile.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Amtliches Zweitstimmenergebnis der vorausgegangenen Landtagswahl.
 
-- [Landtag: Haseloff gelingt zweite Wiederwahl](https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Zwischenruf/ZR03_2021_web.pdf#page=6) · Landtagsmagazin 03/2021, Wahl vom 16.09.2021.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+- [Bayerischer Landtag: Wahlergebnis 2003](https://www.bayern.landtag.de/fileadmin/Internet_Dokumente/Dokumente_Taetigkeitsberichte/Taetigkeitsbericht_15WP_Berichtigt_20251023.pdf#page=7) · Bayernweit 60,7 Prozent für die CSU; die Gesamtstimmen sind Erst- und Zweitstimmen zusammen.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Amtlich dokumentiertes Gegenbeispiel auf Landesebene.
 
-- [Bundeswahlleiterin: Landtagswahl Sachsen-Anhalt 2026](https://bundeswahlleiterin.de/service/landtagswahlen/land-15.html) · Endgültiges Ergebnis der Landtagswahl vom 6. September 2026, amtliche Stimmen- und Sitzverteilung.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+- [Sächsischer Landtag: Wahlergebnisse und Sitzverteilung seit 1990](https://www.landtag.sachsen.de/de/mitgestalten/wahlen/wahlergebnisse-9124.cshtml) · Historisches CDU-Landtagswahlergebnis 1999: 56,9 Prozent.
+  Quellenzugriff am 2026-12-10. Amtliche historische Landesergebnisse eingesehen. Historisches CDU-Landtagswahlergebnis 1999: 56,9 Prozent.
+
+- [Statistisches Landesamt Rheinland-Pfalz: Historische Landtagswahlergebnisse](https://www.statistik.rlp.de/fileadmin/dokumente/jahrbuch/jahrbuch2006.pdf#page=131) · Landtagswahl 1983: 51,9 Prozent für die CDU.
+  Quellenzugriff am 2026-12-10. Amtliche historische Landesergebnisse eingesehen. Landtagswahl 1983: 51,9 Prozent für die CDU.
 
 ### Offene Fragen und Unsicherheiten
 
