@@ -390,6 +390,22 @@
       "details": "Bericht vom 24. November: Haushaltsentwurf für Januar 2027 angekündigt.",
       "accessedOn": "2026-12-10",
       "accessBasis": "Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt."
+    },
+    {
+      "id": "S048",
+      "title": "Sächsischer Landtag: Wahlergebnisse und Sitzverteilung seit 1990",
+      "url": "https://www.landtag.sachsen.de/de/mitgestalten/wahlen/wahlergebnisse-9124.cshtml",
+      "details": "Historisches CDU-Landtagswahlergebnis 1999: 56,9 Prozent.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Amtliche historische Landesergebnisse eingesehen."
+    },
+    {
+      "id": "S049",
+      "title": "Statistisches Landesamt Rheinland-Pfalz: Historische Landtagswahlergebnisse",
+      "url": "https://www.statistik.rlp.de/fileadmin/dokumente/jahrbuch/jahrbuch2006.pdf#page=131",
+      "details": "Landtagswahl 1983: 51,9 Prozent für die CDU.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Amtliche historische Landesergebnisse eingesehen."
     }
   ],
   "speakers": [
@@ -1110,12 +1126,12 @@
       "description": "Weidel spricht Siegmund den größten Wählerauftrag der Geschichte zu. Im Zusammenhang mit der Entscheidung der Bevölkerung ist das Ergebnis der vorausgegangenen Landtagswahl der passende Vergleich.",
       "status": "Abgeschlossen",
       "verdict": "Widerlegt",
-      "reason": "Weidel knüpft zunächst daran an, was die Menschen in Sachsen-Anhalt gewählt haben. Gleich danach spricht sie vom Ergebnis als Ministerpräsident; die Formulierung ist deshalb nicht trennscharf. Für den Wählerauftrag ist die Landtagswahl am 6. September 2026 maßgeblich: Die AfD erhielt 43,8 % der Zweitstimmen. Bei der bayerischen Landtagswahl 2003 erhielt die CSU landesweit 60,7 % der gültigen Gesamtstimmen (Erst- und Zweitstimmen zusammen). Die Wahlverfahren unterscheiden sich, beide Werte messen aber den amtlichen Parteistimmenanteil der jeweiligen Landtagswahl. Die 43,8 % sind ein starkes Ergebnis, aber kein bundesweiter historischer Höchstwert. Einen politischen Auftrag kann man unterschiedlich bewerten; dieses Urteil prüft nur den behaupteten Rekord am messbaren Wahlergebnis.",
+      "reason": "Weidel knüpft zunächst daran an, was die Menschen in Sachsen-Anhalt gewählt haben. Gleich danach spricht sie vom Ergebnis als Ministerpräsident; die Formulierung ist deshalb nicht trennscharf. Für den Wählerauftrag ist die Landtagswahl am 6. September 2026 maßgeblich: Die AfD erhielt 43,8 % der Zweitstimmen. Bei der bayerischen Landtagswahl 2003 erhielt die CSU landesweit 60,7 % der gültigen Gesamtstimmen (Erst- und Zweitstimmen zusammen). Auch außerhalb Bayerns gab es höhere Parteiergebnisse: Die CDU erzielte 1999 in Sachsen 56,9 % und 1983 in Rheinland-Pfalz 51,9 %. Die Wahlverfahren unterscheiden sich; verglichen werden jeweils die amtlichen landesweiten Parteistimmenanteile. Die 43,8 % sind ein starkes Ergebnis, aber kein bundesweiter historischer Höchstwert. Einen politischen Auftrag kann man unterschiedlich bewerten; dieses Urteil prüft nur den behaupteten Rekord am messbaren Wahlergebnis.",
       "assessmentBasis": "Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.",
       "migration": {
         "changeType": "Neuerfassung",
         "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
-        "assessmentChange": "Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Widerlegt; Begründung und Quellen präzisiert. Korrektur des Bezugs: Die Vorfassung verglich parlamentarische Ministerpräsidentenwahlen mit Haseloff 2021; das beantwortete nicht die Aussage über den Wählerauftrag."
+        "assessmentChange": "Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Widerlegt; Begründung und Quellen präzisiert. Korrektur des Bezugs: Die Vorfassung verglich parlamentarische Ministerpräsidentenwahlen mit Haseloff 2021; das beantwortete nicht die Aussage über den Wählerauftrag. Bayern, Sachsen und Rheinland-Pfalz als amtlich dokumentierte Beispiele ergänzt."
       },
       "sourceRefs": [
         {
@@ -1129,6 +1145,14 @@
         {
           "sourceId": "S036",
           "note": "Amtlich dokumentiertes Gegenbeispiel auf Landesebene."
+        },
+        {
+          "sourceId": "S048",
+          "note": "Historisches CDU-Landtagswahlergebnis 1999: 56,9 Prozent."
+        },
+        {
+          "sourceId": "S049",
+          "note": "Landtagswahl 1983: 51,9 Prozent für die CDU."
         }
       ],
       "openQuestions": [],
@@ -1159,7 +1183,7 @@
         }
       ],
       "relations": [],
-      "shortReason": "43,8 % für die AfD bei der Landtagswahl in Sachsen-Anhalt sind kein bundesweiter Rekord. Die CSU erreichte in Bayern 2003 60,7 %.",
+      "shortReason": "43,8 % für die AfD sind kein bundesweiter Landtagswahlrekord: CSU in Bayern 2003 60,7 %, CDU in Sachsen 1999 56,9 %, CDU in Rheinland-Pfalz 1983 51,9 %.",
       "attribution": {
         "statementBy": "Zitierte Person",
         "person": "Alice Weidel",

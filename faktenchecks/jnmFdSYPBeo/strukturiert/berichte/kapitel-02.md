@@ -416,13 +416,13 @@ Frueherer Suchbereich: [00:08:46–00:09:06](https://www.youtube.com/watch?v=jnm
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Weidel knüpft zunächst daran an, was die Menschen in Sachsen-Anhalt gewählt haben. Gleich danach spricht sie vom Ergebnis als Ministerpräsident; die Formulierung ist deshalb nicht trennscharf. Für den Wählerauftrag ist die Landtagswahl am 6. September 2026 maßgeblich: Die AfD erhielt 43,8 % der Zweitstimmen. Bei der bayerischen Landtagswahl 2003 erhielt die CSU landesweit 60,7 % der gültigen Gesamtstimmen (Erst- und Zweitstimmen zusammen). Die Wahlverfahren unterscheiden sich, beide Werte messen aber den amtlichen Parteistimmenanteil der jeweiligen Landtagswahl. Die 43,8 % sind ein starkes Ergebnis, aber kein bundesweiter historischer Höchstwert. Einen politischen Auftrag kann man unterschiedlich bewerten; dieses Urteil prüft nur den behaupteten Rekord am messbaren Wahlergebnis.
+Weidel knüpft zunächst daran an, was die Menschen in Sachsen-Anhalt gewählt haben. Gleich danach spricht sie vom Ergebnis als Ministerpräsident; die Formulierung ist deshalb nicht trennscharf. Für den Wählerauftrag ist die Landtagswahl am 6. September 2026 maßgeblich: Die AfD erhielt 43,8 % der Zweitstimmen. Bei der bayerischen Landtagswahl 2003 erhielt die CSU landesweit 60,7 % der gültigen Gesamtstimmen (Erst- und Zweitstimmen zusammen). Auch außerhalb Bayerns gab es höhere Parteiergebnisse: Die CDU erzielte 1999 in Sachsen 56,9 % und 1983 in Rheinland-Pfalz 51,9 %. Die Wahlverfahren unterscheiden sich; verglichen werden jeweils die amtlichen landesweiten Parteistimmenanteile. Die 43,8 % sind ein starkes Ergebnis, aber kein bundesweiter historischer Höchstwert. Einen politischen Auftrag kann man unterschiedlich bewerten; dieses Urteil prüft nur den behaupteten Rekord am messbaren Wahlergebnis.
 
 Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Widerlegt; Begründung und Quellen präzisiert. Korrektur des Bezugs: Die Vorfassung verglich parlamentarische Ministerpräsidentenwahlen mit Haseloff 2021; das beantwortete nicht die Aussage über den Wählerauftrag.
+Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Widerlegt; Begründung und Quellen präzisiert. Korrektur des Bezugs: Die Vorfassung verglich parlamentarische Ministerpräsidentenwahlen mit Haseloff 2021; das beantwortete nicht die Aussage über den Wählerauftrag. Bayern, Sachsen und Rheinland-Pfalz als amtlich dokumentierte Beispiele ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -434,6 +434,12 @@ Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Widerl
 
 - [Bayerischer Landtag: Wahlergebnis 2003](https://www.bayern.landtag.de/fileadmin/Internet_Dokumente/Dokumente_Taetigkeitsberichte/Taetigkeitsbericht_15WP_Berichtigt_20251023.pdf#page=7) · Bayernweit 60,7 Prozent für die CSU; die Gesamtstimmen sind Erst- und Zweitstimmen zusammen.
   Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Amtlich dokumentiertes Gegenbeispiel auf Landesebene.
+
+- [Sächsischer Landtag: Wahlergebnisse und Sitzverteilung seit 1990](https://www.landtag.sachsen.de/de/mitgestalten/wahlen/wahlergebnisse-9124.cshtml) · Historisches CDU-Landtagswahlergebnis 1999: 56,9 Prozent.
+  Quellenzugriff am 2026-12-10. Amtliche historische Landesergebnisse eingesehen. Historisches CDU-Landtagswahlergebnis 1999: 56,9 Prozent.
+
+- [Statistisches Landesamt Rheinland-Pfalz: Historische Landtagswahlergebnisse](https://www.statistik.rlp.de/fileadmin/dokumente/jahrbuch/jahrbuch2006.pdf#page=131) · Landtagswahl 1983: 51,9 Prozent für die CDU.
+  Quellenzugriff am 2026-12-10. Amtliche historische Landesergebnisse eingesehen. Landtagswahl 1983: 51,9 Prozent für die CDU.
 
 ### Offene Fragen und Unsicherheiten
 
