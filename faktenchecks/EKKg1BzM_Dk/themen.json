@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "videoId": "EKKg1BzM_Dk",
+  "basis": "Manuell zugeordnete Sachthemen; keine automatische Übernahme von Bewertungen.",
+  "topics": [
+    {
+      "topic": "energie",
+      "relevance": "Behandelt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 2181,
+          "endSeconds": 3281,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "extremismus",
+      "relevance": "Behandelt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 1372,
+          "endSeconds": 1390,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "internationale-politik",
+      "relevance": "Behandelt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 2181,
+          "endSeconds": 2342,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "migration",
+      "relevance": "Behandelt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 2048,
+          "endSeconds": 2774,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "rechtsstaat",
+      "relevance": "Behandelt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 3827,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "sachsen-anhalt",
+      "relevance": "Schwerpunkt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 100,
+          "endSeconds": 4288,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "staatsfinanzen",
+      "relevance": "Behandelt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 46,
+          "endSeconds": 4064,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "wahlen",
+      "relevance": "Schwerpunkt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 100,
+          "endSeconds": 4288,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    },
+    {
+      "topic": "wirtschaft",
+      "relevance": "Behandelt",
+      "basis": "Bezug zu den ausgewiesenen Prüfpunkten.",
+      "segments": [
+        {
+          "startSeconds": 3383,
+          "endSeconds": 3403,
+          "note": "Rahmen der Fundstellen, keine durchgängige Behandlung."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "EKKg1BzM_Dk-A0001",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0002",
+      "topics": [
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0003",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0004",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0005",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0006",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0007",
+      "topics": [
+        "wahlen"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0008",
+      "topics": [
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0009",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0010",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0011",
+      "topics": [
+        "rechtsstaat",
+        "extremismus"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0012",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0013",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0014",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0015",
+      "topics": [
+        "internationale-politik",
+        "energie"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0016",
+      "topics": [
+        "energie",
+        "internationale-politik"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0017",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0018",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0019",
+      "topics": [
+        "migration"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0020",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0021",
+      "topics": [
+        "energie"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0022",
+      "topics": [
+        "energie"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0023",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0024",
+      "topics": [
+        "wirtschaft"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0025",
+      "topics": [
+        "rechtsstaat"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0026",
+      "topics": [
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0027",
+      "topics": [
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0028",
+      "topics": [
+        "staatsfinanzen"
+      ]
+    },
+    {
+      "claimId": "EKKg1BzM_Dk-A0029",
+      "topics": [
+        "wahlen",
+        "sachsen-anhalt"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-10",
+      "agent": "Kai",
+      "change": "Erstzuordnung aus der strukturierten Teilprüfung."
+    }
+  ]
+}

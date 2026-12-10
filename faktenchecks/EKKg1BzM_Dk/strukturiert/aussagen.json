@@ -1,0 +1,2080 @@
+{
+  "schemaVersion": 2,
+  "scope": {
+    "kind": "Teilbestand",
+    "videoId": "EKKg1BzM_Dk",
+    "videoUrl": "https://www.youtube.com/watch?v=EKKg1BzM_Dk",
+    "durationSeconds": 4360,
+    "asOf": "2026-12-10",
+    "baselineCommit": null,
+    "selectedLegacyIds": [],
+    "totalLegacyPoints": 0,
+    "unmigratedLegacyPoints": 0,
+    "researchNote": "Erste Teilprüfung mit zeitmarkierten deutschen Originalplayer-Untertiteln und Abgleich mit amtlichen Unterlagen. Auswahl über die Laufzeit; keine lückenlose Erfassung und kein Hör- oder Einzelbildabgleich. Sprecherwechsel sind aus dem Kontext eingegrenzt. Übertragene Parlamentsaussagen werden dem jeweiligen Sprecher, nicht pauschal dem ZDF zugerechnet.",
+    "coverageNote": "Erste Teilprüfung mit zeitmarkierten deutschen Originalplayer-Untertiteln und Abgleich mit amtlichen Unterlagen. Auswahl über die Laufzeit; keine lückenlose Erfassung und kein Hör- oder Einzelbildabgleich. Sprecherwechsel sind aus dem Kontext eingegrenzt. Übertragene Parlamentsaussagen werden dem jeweiligen Sprecher, nicht pauschal dem ZDF zugerechnet."
+  },
+  "legacyPoints": [],
+  "sources": [
+    {
+      "id": "S001",
+      "title": "ZDFheute: Originalübertragung",
+      "url": "https://www.youtube.com/watch?v=EKKg1BzM_Dk",
+      "details": "Deutsche automatische Untertitel im Originalplayer; Laufzeit 1:12:40.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S002",
+      "title": "Deutscher Bundestag: Bericht über die Regierungsbefragung vom 9. Dezember",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-regierungsbefragung-1154862",
+      "details": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S003",
+      "title": "Landtag Sachsen-Anhalt: Wahl Ulrich Siegmunds",
+      "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+      "details": "Amtliche Wahlgänge und Vereidigung.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S004",
+      "title": "Statistisches Landesamt Sachsen-Anhalt: Sitzverteilung 2026",
+      "url": "https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/sitze.html?v=1788760574608",
+      "details": "39 Sitze für die AfD, 15 für die CDU und fünf für das BSW.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S005",
+      "title": "Bundeswahlleiterin: Endgültige Ergebnisse der Bundestagswahl 2025",
+      "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html",
+      "details": "Bundesweite Erst- und Zweitstimmen und Mandate pro Partei.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S006",
+      "title": "Bundesverfassungsgerichtsgesetz: § 43",
+      "url": "https://www.gesetze-im-internet.de/bverfgg/__43.html",
+      "details": "Wer ein Parteiverbotsverfahren beantragen kann.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S007",
+      "title": "Bundesregierung: Regierungspressekonferenz vom 27. November",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen/regierungspressekonferenz-vom-27-november-2026-2463076",
+      "details": "Kabinett und getrennte parlamentarische Verfahrensstände bei Steuer und Arbeitsmarkt.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S008",
+      "title": "Deutscher Bundestag: Abgeordnetenentschädigung seit Juli 2025",
+      "url": "https://www.bundestag.de/abgeordnete/mdb_diaeten/mdb_diaeten-214848",
+      "details": "11.833,47 Euro monatlich; keine Anpassung im Jahr 2026.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S009",
+      "title": "Abgeordnetengesetz: § 20",
+      "url": "https://www.gesetze-im-internet.de/abgg/__20.html",
+      "details": "Jährlicher Steigerungssatz 2,5 Prozent, Höchstsatz 65 Prozent.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S010",
+      "title": "Abgeordnetengesetz: § 19",
+      "url": "https://www.gesetze-im-internet.de/abgg/__19.html",
+      "details": "Altersgrenze und Voraussetzungen; Anspruch nicht mit sofortiger Auszahlung verwechseln.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S011",
+      "title": "Aktion Mensch: Inklusionsbarometer Arbeit 2026",
+      "url": "https://www.aktion-mensch.de/inklusion/studien/studie-inklusionsbarometer-arbeit?trk=public_post_comment-text",
+      "details": "Erhebung mit Daten 2024 und 2025, rund 185.000 im Jahresdurchschnitt.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S012",
+      "title": "Europäischer Rat: Tagung vom 23. Oktober 2025",
+      "url": "https://www.consilium.europa.eu/en/meetings/european-council/2025/10/23/",
+      "details": "Schlussfolgerungen und Ukraine-Abschnitt am Tag des 19. Sanktionspakets.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S013",
+      "title": "Rat der EU: 19. Sanktionspaket vom 23. Oktober 2025",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/10/23/19th-package-of-sanctions-against-russia-eu-targets-russian-energy-third-country-banks-and-crypto-providers/",
+      "details": "Weitere Maßnahmen gegen die russische Schattenflotte.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S014",
+      "title": "Rat der EU: Ausstieg aus russischen Energieimporten",
+      "url": "https://www.consilium.europa.eu/en/policies/ending-russian-energy-imports/",
+      "details": "Unterscheidet geltende Gasregeln und Ölsanktionen, Ausnahmen und weitere Vorhaben.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S015",
+      "title": "Deutscher Bundestag: Abstimmung zu Energiegesetzentwürfen",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-energiepolitik-1243970",
+      "details": "Tagesordnung und Beratung in der betreffenden Sitzungswoche.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S016",
+      "title": "Bundesnetzagentur: Netzentwicklungsplan Strom 2037/2045, Entwurf",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NEP/_DL_NEP/NEP_Strom2025_Entwurf.pdf?__blob=publicationFile&v=1",
+      "details": "Entwurf für das Übertragungsnetz; keine pauschale Zahl für alle Netze.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S017",
+      "title": "ZDF: Interview mit Friedrich Merz am Wahlabend",
+      "url": "https://www.zdf.de/video/interviews/was-nun-102/was-nun-herr-merz-122",
+      "details": "Öffentliche Einlassungen nach der Wahl; kein Nachweis einzelner Stimmzettel.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S018",
+      "title": "Bundesregierung: Regierungspressekonferenz vom 2. Dezember",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen/regierungspressekonferenz-vom-2-dezember-2026-2463572",
+      "details": "Zu diesem Zeitpunkt war die Kabinettsbefassung des rentenpolitischen Teils noch vor Weihnachten angekündigt.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S019",
+      "title": "MDR: BSW zum Stimmverhalten vor dem zweiten Wahlgang",
+      "url": "https://www.mdr.de/mdr-aktuell-nachrichtenradio/audio/audio-3643306.html",
+      "details": "Die Ankündigung einer Enthaltung dokumentiert keine individuellen abgegebenen Stimmen.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S020",
+      "title": "Deutscher Bundestag: Sitzungsleitung in der 114. Sitzung",
+      "url": "https://www.bundestag.de/mediathek/video?videoid=7669164",
+      "details": "Amtlicher Mediatheksabschnitt mit Julia Klöckner zur Sitzungsführung.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S021",
+      "title": "Deutscher Bundestag: Ablaufplan der 114. Sitzung",
+      "url": "https://www.bundestag.de/resource/blob/473454/16b2e1d484830a934984178a42962b71/ablaufplan-kommende-woche-data.pdf#page=1",
+      "details": "Einordnung als Regierungsbefragung mit dem Bundeskanzler.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S022",
+      "title": "BAMF: Asylzahlen und Geschäftsstatistik",
+      "url": "https://www.bamf.de/DE/Themen/Statistik/Asylzahlen/asylzahlen-node.html",
+      "details": "Asylanträge sind keine Statistik über alle Zuzüge.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    },
+    {
+      "id": "S023",
+      "title": "Destatis: Wanderungen über die Grenzen Deutschlands",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Wanderungen/_inhalt.html",
+      "details": "Wanderungsstatistik: Zuzüge, Fortzüge und Wanderungssaldo sind verschiedene Messgrößen.",
+      "accessedOn": "2026-12-10",
+      "accessBasis": "Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung."
+    }
+  ],
+  "claims": [
+    {
+      "id": "EKKg1BzM_Dk-A0001",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Der Bundeskanzler stellt sich an diesem Tag den Fragen des Bundestags.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Ablaufplan und die Dokumentation der 114. Sitzung weisen den Tagesordnungspunkt am 9. Dezember 2026 als Regierungsbefragung mit dem Bundeskanzler aus. Die Sendung bezeichnet die Übertragung im Titel als Generaldebatte; das amtliche Sitzungsformat war die Regierungsbefragung.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S021",
+          "note": "Einordnung als Regierungsbefragung mit dem Bundeskanzler."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0001",
+          "startSeconds": 0,
+          "endSeconds": 16,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP01",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Bundestag führt die Sitzung als Regierungsbefragung am 9. Dezember 2026."
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0002",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ein Teil der für 2026 angekündigten Rentenreform sei auf 2027 verschoben worden.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – Zeitpunkt, betroffene Teile und Art der Verschiebung sind nicht abschließend abgeglichen. Der Regierungssprecher nannte am 2. Dezember noch einen Kabinettsbeschluss vor Weihnachten; das bestimmt nicht den Stand nach einem späteren Koalitionsgespräch.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S018",
+          "note": "Zu diesem Zeitpunkt war die Kabinettsbefassung des rentenpolitischen Teils noch vor Weihnachten angekündigt."
+        }
+      ],
+      "openQuestions": [
+        "Den ursprünglichen Termin und den konkreten späteren Koalitionsbeschluss beziehungsweise Kabinettsfahrplan für die einzelnen Reformteile gegenüberstellen."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0002",
+          "startSeconds": 46,
+          "endSeconds": 54,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0003",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 1,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die SPD-Fraktion habe eine Fraktionssitzung in Magdeburg abgehalten und dort demonstriert.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – Ort und Format der Fraktionssitzung sind nicht aus einer Fraktionsquelle bestätigt. Eine Teilnahme einzelner Bundespolitiker am Protest wäre nicht dasselbe wie eine dort abgehaltene Fraktionssitzung.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        }
+      ],
+      "openQuestions": [
+        "Offizielle Mitteilung beziehungsweise Terminkalender der SPD-Bundestagsfraktion zum 8. Dezember prüfen."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0003",
+          "startSeconds": 100,
+          "endSeconds": 116,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0004",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Bundestagspräsidentin unterbrach Merz zu Beginn und drohte nach einer Protestaktion mit Ordnungsgeld.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der amtliche Sitzungsbericht dokumentiert das Transparent von Abgeordneten der Linken und die Unterbrechungen durch Julia Klöckner. Eine Androhung am Anfang ist nicht dasselbe wie das erst später verhängte Ordnungsgeld.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Amtlicher Mediatheksabschnitt mit Julia Klöckner zur Sitzungsführung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0004",
+          "startSeconds": 151,
+          "endSeconds": 275,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Unterbrechungen und die Intervention der Sitzungsleitung sind amtlich dokumentiert.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Julia Klöckner",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0005",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Merz ordnet die Wahl als Zäsur ein und erklärt den Schutz der freiheitlichen Ordnung und von Minderheiten zum politischen Ziel.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Politische Einordnung und Versprechen, kein Befund über die künftigen Handlungen einer Landesregierung.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0005",
+          "startSeconds": 307,
+          "endSeconds": 345,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0006",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Nach der Wahl gab es im Magdeburger Landtag Ansprachen und politische Reaktionen aus der Opposition.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die öffentliche Sitzungsberichterstattung und der Bundestagsbericht dokumentieren die Wahl und die Reaktionen. Die Bezeichnung der Reden als Mahnung oder Ausdruck der Betroffenheit ist eine Einordnung, kein gesondertes Tatsachenurteil über die Emotionen einzelner Personen.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Wahlgänge und Vereidigung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0006",
+          "startSeconds": 371,
+          "endSeconds": 391,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Oppositionsreaktionen sind dokumentiert; die emotionale Einordnung ist politisch.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0007",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 2,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Merz sagt, CDU, CSU und SPD hätten bei der Bundestagswahl 2025 eine Mehrheit der Wählerstimmen auf sich vereint.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Bei den für die proportionale Sitzverteilung maßgeblichen gültigen Zweitstimmen vereinten CDU, CSU und SPD zusammen 22.309.526 von 49.649.512 Stimmen, also rund 44,9 %. Sie erzielten 328 von 630 Sitzen und damit eine Mandatsmehrheit. Addiert man hingegen die gültigen Erststimmen, liegen sie mit rund 52,1 % über der Hälfte; Erststimmen wählen Wahlkreisbewerber. Die Formulierung unterscheidet diese Größen nicht und legt eine Mehrheit der maßgeblichen Parteistimmen nahe.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S005",
+          "note": "Bundesweite Erst- und Zweitstimmen und Mandate pro Partei."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0007",
+          "startSeconds": 718,
+          "endSeconds": 736,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "44,9 % der Zweitstimmen, aber 328 von 630 Sitzen und rund 52,1 % der Erststimmen.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0008",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Einkommensteuerreform und Teile der Arbeitsmarktreform waren bereits im Kabinett behandelt und beschlossen worden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Sprecher der Bundesregierung bestätigten am 27. November Kabinettsbeschlüsse zum Einkommensteuerentwurf und zum Arbeitsmarktpaket. Das war kein bereits verabschiedetes Gesetz und klärt auch nicht, welche weiteren Teile noch ausstanden.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S007",
+          "note": "Kabinett und getrennte parlamentarische Verfahrensstände bei Steuer und Arbeitsmarkt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0008",
+          "startSeconds": 956,
+          "endSeconds": 981,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Kabinettsstand ist belegt; Parlament und vollständiges Reformpaket sind davon zu trennen.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0009",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die CDU-Kandidatin Zieschang erhielt 26 und dann 25 Stimmen; die CDU-Fraktion hatte 15 Sitze.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Landtag dokumentiert beide Stimmenzahlen und das amtliche Ergebnis die Sitzverteilung. Rechnerisch müssen mindestens elf beziehungsweise zehn Stimmen für Zieschang von außerhalb der CDU gekommen sein, sofern alle 15 CDU-Abgeordneten sie gewählt haben; andernfalls mehr. Das verrät nicht die genaue Herkunft.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Wahlgänge und Vereidigung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "39 Sitze für die AfD, 15 für die CDU und fünf für das BSW."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0009",
+          "startSeconds": 1266,
+          "endSeconds": 1293,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "26 und 25 Stimmen für Zieschang bei 15 CDU-Sitzen: Die Zahlen stimmen.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0010",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Meinung",
+      "description": "Merz vermutet, dass Mitglieder von Grünen und SPD im Landtag auch Zieschang gewählt haben.",
+      "status": "Abgeschlossen",
+      "verdict": "Meinung / Prognose",
+      "reason": "Er nennt die Herkunft als Vermutung. Aus dem geheimen Gesamtergebnis ist erkennbar, dass es Stimmen von außerhalb der CDU gab, aber nicht aus welchen Fraktionen.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Wahlgänge und Vereidigung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "39 Sitze für die AfD, 15 für die CDU und fünf für das BSW."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0010",
+          "startSeconds": 1281,
+          "endSeconds": 1297,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0011",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Bundestag, Bundesrat und Bundesregierung sind für einen Parteiverbotsantrag antragsberechtigt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "§ 43 Abs. 1 BVerfGG nennt diese drei Organe ausdrücklich. Landesregierungen können nach Abs. 2 nur gegen Parteien vorgehen, deren Organisation sich auf ihr Landesgebiet beschränkt. Antragsrecht ist nicht automatisch ein Verbot.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S006",
+          "note": "Wer ein Parteiverbotsverfahren beantragen kann."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0011",
+          "startSeconds": 1372,
+          "endSeconds": 1390,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die drei Bundesorgane sind antragsberechtigt; über ein Verbot entscheidet das Gericht.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0012",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Ines Schwerdtner stellt es als Tatsache dar, dass fünf CDU-Abgeordnete Siegmund gewählt hätten.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Der Landtag weist 44 Stimmen für Siegmund aus; bei 39 AfD-Sitzen kamen mindestens fünf Stimmen von außerhalb der AfD. Die geheime Wahl lässt keine Fraktionszuordnung zu. Auch öffentliche Vermutungen und angekündigte Enthaltungen ergeben keinen verifizierten individuellen Stimmennachweis. Die Behauptung ist nicht belegt, aber damit auch nicht widerlegt.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Wahlgänge und Vereidigung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "39 Sitze für die AfD, 15 für die CDU und fünf für das BSW."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Öffentliche Einlassungen nach der Wahl; kein Nachweis einzelner Stimmzettel."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Die Ankündigung einer Enthaltung dokumentiert keine individuellen abgegebenen Stimmen."
+        }
+      ],
+      "openQuestions": [
+        "Nur eine unabhängig überprüfbare spätere Offenlegung der Stimmabgabe könnte die Zuordnung weiter klären."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0012",
+          "startSeconds": 1681,
+          "endSeconds": 1695,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP05",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Mindestens fünf Stimmen kamen nicht aus der AfD. Ob sie von der CDU kamen, ist offen.",
+      "research": {
+        "gap": "Recherche ohne ausreichendes Ergebnis",
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-12-10",
+            "agent": "Kai",
+            "strategy": "Amtliche Wahlniederschrift und Sitzverteilung verglichen.",
+            "sourceIds": [
+              "S001",
+              "S003",
+              "S004"
+            ],
+            "result": "Mindestens fünf Stimmen außerhalb der AfD; keine Stimmzettel-Zuordnung."
+          },
+          {
+            "date": "2026-12-10",
+            "agent": "Kai",
+            "strategy": "Bundestagsbericht, öffentliches Merz-Interview und BSW-Ankündigung gegengeprüft.",
+            "sourceIds": [
+              "S002",
+              "S017",
+              "S019"
+            ],
+            "result": "Öffentliche Aussagen und Vermutungen liefern keinen Beleg dafür, dass es genau fünf CDU-Abgeordnete waren."
+          }
+        ],
+        "missingInformation": "Belastbare Bestätigung für die konkreten individuellen Stimmen; das geheime Ergebnis kann sie nicht liefern.",
+        "conflicts": null
+      },
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Ines Schwerdtner",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0013",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 3,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Merz weist den Vorwurf zurück, fünf CDU-Landtagsabgeordnete hätten Siegmund gewählt.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Die Zurückweisung ist im Untertitelkontext und im Bundestagsbericht dokumentiert. Das Urteil betrifft die Äußerung, nicht die tatsächliche Identität der Abstimmenden.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Wahlgänge und Vereidigung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0013",
+          "startSeconds": 1746,
+          "endSeconds": 1778,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Widerspruch ist dokumentiert; er beweist keine andere Fraktionszuordnung.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0014",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Merz beziffert den Rückgang der Zuwanderung nach Deutschland gegenüber dem Vorjahr auf 40 Prozent.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – die genaue Bezugsgröße und der Monat beziehungsweise Zeitraum müssen zuerst geklärt werden. Der Bundestagsbericht gibt die Zahl als Einwanderungsrückgang wieder. Asylanträge, irreguläre Einreisen und sämtliche Zuzüge sind verschiedene Reihen.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S022",
+          "note": "Asylanträge sind keine Statistik über alle Zuzüge."
+        },
+        {
+          "sourceId": "S023",
+          "note": "Wanderungsstatistik: Zuzüge, Fortzüge und Wanderungssaldo sind verschiedene Messgrößen."
+        }
+      ],
+      "openQuestions": [
+        "Wortlaut und Bezugszeitraum um 34:00 prüfen; anschließend vergleichbare amtliche Zuzugs-, Asyl- oder Einreisedaten heranziehen."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0014",
+          "startSeconds": 2048,
+          "endSeconds": 2075,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0015",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Am 23. Oktober 2025 beschloss die EU weitere Maßnahmen gegen Russlands Schattenflotte.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das 19. Sanktionspaket des Rates vom 23. Oktober erweiterte die Maßnahmen gegen die Schattenflotte; der Europäische Rat tagte am selben Tag. Zu unterscheiden sind die politischen Schlussfolgerungen der Staats- und Regierungschefs und die Rechtsakte des Rates der EU.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S012",
+          "note": "Schlussfolgerungen und Ukraine-Abschnitt am Tag des 19. Sanktionspakets."
+        },
+        {
+          "sourceId": "S013",
+          "note": "Weitere Maßnahmen gegen die russische Schattenflotte."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0015",
+          "startSeconds": 2181,
+          "endSeconds": 2213,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP07",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Das Sanktionspaket vom 23. Oktober enthält zusätzliche Maßnahmen gegen die Schattenflotte.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Siemtje Möller",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0016",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Merz stellt für Ende 2027 einen vollständigen Stopp aller russischen Öl- und Gaslieferungen in die EU als feststehend dar.",
+      "status": "Abgeschlossen",
+      "verdict": "Irreführend / Kontext fehlt",
+      "reason": "Für russisches Gas ist ein stufenweiser Ausstieg nach den EU-Regeln vorgesehen. Für Öl besteht ein Einfuhrverbot mit Ausnahmen für bestimmte Binnenländer; einen vollständigen Ausstieg bis Ende 2027 nennt der Rat als vorgesehenes Ziel eines weiteren Vorhabens. Ein beschlossener Gasfahrplan ist nicht gleichbedeutend mit einer bereits für jedes Ölgeschäft verbindlichen Stoppfrist.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S014",
+          "note": "Unterscheidet geltende Gasregeln und Ölsanktionen, Ausnahmen und weitere Vorhaben."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0016",
+          "startSeconds": 2314,
+          "endSeconds": 2342,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Gasfahrplan und Ölausnahmen unterscheiden: Nicht für alle Lieferungen gilt bereits dieselbe verbindliche Regel.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0017",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 4,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Britta Haßelmann sagt, Siegmund sei nicht nur mit Stimmen aus der AfD-Fraktion gewählt worden.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "44 Stimmen bei 39 AfD-Mandaten sichern mindestens fünf Stimmen von außerhalb der Fraktion. Parteien oder Personen lassen sich damit nicht identifizieren.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Wahlgänge und Vereidigung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "39 Sitze für die AfD, 15 für die CDU und fünf für das BSW."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0017",
+          "startSeconds": 2391,
+          "endSeconds": 2407,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP11",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "44 Stimmen bei 39 AfD-Sitzen stützen die Aussage.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Britta Haßelmann",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0018",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Merz spricht von einer hohen fünfstelligen Zahl von Zurückweisungen an deutschen Grenzen.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – Zeitraum, erfasste Grenzen und Definition der Zurückweisungen sind nicht ausreichend abgeglichen. Einreisekontrollen, Feststellungen unerlaubter Einreisen und rechtlich vollzogene Zurückweisungen sind getrennt zu zählen.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        }
+      ],
+      "openQuestions": [
+        "Bundespolizeistatistik und gegebenenfalls Antworten der Bundesregierung nach Zeitraum und Maßnahmenart prüfen."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0018",
+          "startSeconds": 2758,
+          "endSeconds": 2767,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0019",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Merz berichtet, bei Grenzkontrollen seien mehrere hundert offene Haftbefehle vollstreckt worden.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – die Bezugszeit und bundesweite Summe sind nicht mit einem Bericht der Bundespolizei abgeglichen.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        }
+      ],
+      "openQuestions": [
+        "Einschlägigen Berichtszeitraum identifizieren und veröffentlichte Vollstreckungszahlen prüfen."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0019",
+          "startSeconds": 2766,
+          "endSeconds": 2774,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0020",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Luigi Pantisano schreibt der CDU ebenfalls fünf Stimmen für Siegmund zu.",
+      "status": "Abgeschlossen",
+      "verdict": "Nicht ausreichend belegbar",
+      "reason": "Das öffentliche Ergebnis weist nur eine Untergrenze für Stimmen von außerhalb der AfD nach. Die unabhängige Prüfung derselben Sachthese steht bei A0012. Diese erneute Behauptung wird als weiterer Sprecherbeitrag ausgewiesen, aber nicht ein zweites Mal gewertet.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Wahlgänge und Vereidigung."
+        },
+        {
+          "sourceId": "S004",
+          "note": "39 Sitze für die AfD, 15 für die CDU und fünf für das BSW."
+        },
+        {
+          "sourceId": "S017",
+          "note": "Öffentliche Einlassungen nach der Wahl; kein Nachweis einzelner Stimmzettel."
+        },
+        {
+          "sourceId": "S019",
+          "note": "Die Ankündigung einer Enthaltung dokumentiert keine individuellen abgegebenen Stimmen."
+        }
+      ],
+      "openQuestions": [
+        "Nur eine unabhängig überprüfbare spätere Offenlegung der Stimmabgabe könnte die Zuordnung weiter klären."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0020",
+          "startSeconds": 3008,
+          "endSeconds": 3023,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP06",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die Parteizuschreibung ist nicht nachgewiesen; siehe A0012.",
+      "research": {
+        "gap": "Recherche ohne ausreichendes Ergebnis",
+        "confidence": "Hoch",
+        "rounds": [
+          {
+            "date": "2026-12-10",
+            "agent": "Kai",
+            "strategy": "Landtagsresultat und AfD-Sitzanzahl abgeglichen.",
+            "sourceIds": [
+              "S001",
+              "S003",
+              "S004"
+            ],
+            "result": "Mindestens fünf externe Stimmen, nicht deren Parteizugehörigkeit."
+          },
+          {
+            "date": "2026-12-10",
+            "agent": "Kai",
+            "strategy": "Aussagen der Beteiligten und frühere Ankündigungen getrennt geprüft.",
+            "sourceIds": [
+              "S002",
+              "S017",
+              "S019"
+            ],
+            "result": "Keine öffentlich verifizierte Herkunft aller behaupteten fünf Stimmen."
+          }
+        ],
+        "missingInformation": "Individuelle, belastbare Angabe zu den Stimmen.",
+        "conflicts": null
+      },
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Luigi Pantisano",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      },
+      "factIndex": {
+        "duplicateOf": "EKKg1BzM_Dk-A0012"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0021",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Paul Schmidt beziffert den künftigen Umbau des gesamten Stromnetzes auf mehr als 800 Milliarden Euro.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – Zeitraum, Netzebenen und Quelle der Schätzung sind offen. Der veröffentlichte Entwurf des Netzentwicklungsplans betrifft das Übertragungsnetz, nicht alle Netzkosten oder das gesamte Energiesystem.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S016",
+          "note": "Entwurf für das Übertragungsnetz; keine pauschale Zahl für alle Netze."
+        }
+      ],
+      "openQuestions": [
+        "Zugrundeliegende Studie ermitteln; Kostenrahmen für Übertragungs- plus Verteilnetz von Systemkosten und Ersatzinvestitionen abgrenzen."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0021",
+          "startSeconds": 3177,
+          "endSeconds": 3190,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP08",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Paul Schmidt",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0022",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Merz verweist in der Befragung auf Energiegesetzentwürfe auf der Tagesordnung derselben Sitzungswoche.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bundestag veröffentlicht die Beratung beziehungsweise Abstimmung über mehrere Gesetzentwürfe der Energiepolitik für diese Sitzungswoche. Daraus folgt kein Urteil über den späteren Erfolg beim Netzausbau.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S015",
+          "note": "Tagesordnung und Beratung in der betreffenden Sitzungswoche."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0022",
+          "startSeconds": 3266,
+          "endSeconds": 3281,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP04",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die parlamentarische Beratung des Energiepakets ist dokumentiert.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Friedrich Merz",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0023",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Heike Heubach nennt für 2025 rund 185.000 arbeitslos gemeldete Menschen mit Schwerbehinderung.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Das 2026 veröffentlichte Inklusionsbarometer nennt rund 185.000 arbeitslos gemeldete Personen im Jahresdurchschnitt auf Basis der Daten für 2025. Gemeint sind registrierte Arbeitslose, nicht alle Menschen mit Behinderung ohne Arbeit.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Erhebung mit Daten 2024 und 2025, rund 185.000 im Jahresdurchschnitt."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0023",
+          "startSeconds": 3383,
+          "endSeconds": 3403,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP09",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Rund 185.000 registrierte Arbeitslose im Jahresdurchschnitt 2025 stimmen mit dem Inklusionsbarometer überein.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Heike Heubach",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0024",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 5,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Zahl arbeitsloser Menschen mit Schwerbehinderung sei auf einen bundesweiten Rekordwert gestiegen.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – der konkrete Jahreswert ist belegt. Ein Rekord seit Beginn einer durchgängig vergleichbaren Reihe lässt sich nicht aus einem einzelnen Jahreswert ableiten.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S011",
+          "note": "Erhebung mit Daten 2024 und 2025, rund 185.000 im Jahresdurchschnitt."
+        }
+      ],
+      "openQuestions": [
+        "Zeitreihe der Bundesagentur mit derselben Definition und demselben Berichtszeitraum vergleichen."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0024",
+          "startSeconds": 3383,
+          "endSeconds": 3395,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP09",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Heike Heubach",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0025",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Klöckner nennt Ordnungsrufe und ein Ordnungsgeld gegen Luigi Pantisano.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der offizielle Sitzungsbericht bestätigt vier Ordnungsrufe und ein Ordnungsgeld. In den Untertiteln der späteren Mitteilung nennt Klöckner Pantisano als Adressaten des Ordnungsgelds. Eine Androhung gegenüber anderen Abgeordneten bedeutet nicht, dass auch gegen diese ein Ordnungsgeld verhängt wurde.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S020",
+          "note": "Amtlicher Mediatheksabschnitt mit Julia Klöckner zur Sitzungsführung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0025",
+          "startSeconds": 3805,
+          "endSeconds": 3827,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP03",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Vier Ordnungsrufe und ein Ordnungsgeld sind im Sitzungsbericht vermerkt.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Julia Klöckner",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0026",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Janine Wissler nennt rund 1.200 Euro Altersentschädigung nach vier und rund 2.400 Euro nach acht Mandatsjahren.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Aus der monatlichen Entschädigung von 11.833,47 Euro und 2,5 % pro Jahr folgen rund 1.183,35 Euro nach vier beziehungsweise 2.366,69 Euro nach acht Jahren. Die Rundwerte passen. Die Altersentschädigung wird nicht automatisch unmittelbar beim Ausscheiden gezahlt: § 19 AbgG regelt Altersgrenze und Voraussetzungen.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S008",
+          "note": "11.833,47 Euro monatlich; keine Anpassung im Jahr 2026."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Jährlicher Steigerungssatz 2,5 Prozent, Höchstsatz 65 Prozent."
+        },
+        {
+          "sourceId": "S010",
+          "note": "Altersgrenze und Voraussetzungen; Anspruch nicht mit sofortiger Auszahlung verwechseln."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0026",
+          "startSeconds": 4030,
+          "endSeconds": 4052,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP10",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Die gerundeten Ansprüche stimmen; Auszahlung richtet sich nach der gesetzlichen Altersgrenze.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Janine Wissler",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0027",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Wissler nennt einen Höchstanspruch von rund 7.700 Euro nach 26 Mandatsjahren.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der gesetzliche Höchstsatz von 65 % ist bei 2,5 % Steigerung je Jahr nach 26 Jahren erreicht. 65 % von 11.833,47 Euro ergeben 7.691,76 Euro auf der normalen Bemessungsgrundlage. Sonderregeln für besondere Ämter bleiben davon getrennt.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S008",
+          "note": "11.833,47 Euro monatlich; keine Anpassung im Jahr 2026."
+        },
+        {
+          "sourceId": "S009",
+          "note": "Jährlicher Steigerungssatz 2,5 Prozent, Höchstsatz 65 Prozent."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0027",
+          "startSeconds": 4045,
+          "endSeconds": 4055,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP10",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der normale Höchstsatz ergibt rund 7.692 Euro nach 26 Mandatsjahren.",
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Janine Wissler",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0028",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "Die Durchschnittsrente nach 45 Beitragsjahren liege bei rund 1.600 Euro.",
+      "status": "Offen",
+      "verdict": null,
+      "reason": "Noch nicht geprüft – die Bezugsgruppe ist nicht eindeutig: Standardrente, durchschnittlicher Zahlbetrag für eine bestimmte Rentenart oder alle Personen mit mindestens 45 Versicherungsjahren sind nicht gleich.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        }
+      ],
+      "openQuestions": [
+        "Bezugsjahr sowie Definition und Brutto-/Nettoabgrenzung anhand einer Tabelle der Rentenversicherung prüfen."
+      ],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0028",
+          "startSeconds": 4052,
+          "endSeconds": 4064,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP10",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "attribution": {
+        "statementBy": "Zitierte Person",
+        "person": "Janine Wissler",
+        "presentation": "Einspieler",
+        "creatorStance": "Nur wiedergegeben",
+        "basis": "Übertragung der Bundestagssitzung; keine redaktionelle Übernahme dieser konkreten Sachbehauptung unterstellt.",
+        "assessedBy": "Kai",
+        "assessedOn": "2026-12-10"
+      }
+    },
+    {
+      "id": "EKKg1BzM_Dk-A0029",
+      "videoId": "EKKg1BzM_Dk",
+      "chapter": 6,
+      "legacyId": null,
+      "kind": "Tatsachenbehauptung",
+      "description": "In der ZDF-Nachbesprechung heißt es, Merz habe die Zuschreibung der zusätzlichen Stimmen an die CDU mehrfach zurückgewiesen.",
+      "status": "Abgeschlossen",
+      "verdict": "Belegt",
+      "reason": "Der Bundestagsbericht dokumentiert dies gegenüber Schwerdtner und Dröge. Das ist eine Aussage über seine dokumentierte Reaktion, nicht darüber, wie einzelne Abgeordnete abgestimmt haben.",
+      "assessmentBasis": "Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.",
+      "migration": {
+        "changeType": "Neuerfassung",
+        "mapping": "Direkte Neuerfassung ohne Altprüfpunkt.",
+        "assessmentChange": "Kai, 2026-12-10."
+      },
+      "sourceRefs": [
+        {
+          "sourceId": "S001",
+          "note": "Originalfundstelle, Kontext."
+        },
+        {
+          "sourceId": "S002",
+          "note": "Sachlicher Sitzungsbericht, keine vollständige Mitschrift."
+        },
+        {
+          "sourceId": "S003",
+          "note": "Amtliche Wahlgänge und Vereidigung."
+        }
+      ],
+      "openQuestions": [],
+      "occurrences": [
+        {
+          "id": "EKKg1BzM_Dk-O0029",
+          "startSeconds": 4250,
+          "endSeconds": 4288,
+          "precision": "Ungefähr",
+          "speakerId": null,
+          "candidateSpeakerId": "SP02",
+          "attributionStatus": "Plausibel",
+          "attributionBasis": "Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.",
+          "legacySpeaker": null,
+          "role": "Behauptung",
+          "roleStatus": "Plausibel",
+          "roleBasis": "Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.",
+          "note": "Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.",
+          "timeBasis": "Automatische deutsche Originalplayer-Untertitel.",
+          "timeHistory": []
+        }
+      ],
+      "relations": [],
+      "shortReason": "Der Bundestagsbericht bestätigt die wiederholte Zurückweisung, nicht die Herkunft der Stimmen."
+    }
+  ],
+  "speakers": [
+    {
+      "id": "SP01",
+      "name": null,
+      "videoRole": "ZDF-Moderation oder Bericht als Redaktion",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP02",
+      "name": "Dorte Ferber",
+      "videoRole": "ZDF-Korrespondentin",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP03",
+      "name": "Julia Klöckner",
+      "videoRole": "Bundestagspräsidentin",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP04",
+      "name": "Friedrich Merz",
+      "videoRole": "Bundeskanzler",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP05",
+      "name": "Ines Schwerdtner",
+      "videoRole": "Abgeordnete der Linken",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP06",
+      "name": "Luigi Pantisano",
+      "videoRole": "Abgeordneter der Linken",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP07",
+      "name": "Siemtje Möller",
+      "videoRole": "Abgeordnete der SPD",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP08",
+      "name": "Paul Schmidt",
+      "videoRole": "Abgeordneter der AfD",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP09",
+      "name": "Heike Heubach",
+      "videoRole": "Abgeordnete der SPD",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP10",
+      "name": "Janine Wissler",
+      "videoRole": "Abgeordnete der Linken",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    },
+    {
+      "id": "SP11",
+      "name": "Britta Haßelmann",
+      "videoRole": "Abgeordnete der Grünen",
+      "identityBasis": "Vorstellung, Anrede und Sitzungsdokumentation; keine akustische Sprecheridentifikation."
+    }
+  ]
+}
