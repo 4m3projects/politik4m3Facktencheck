@@ -23,6 +23,7 @@ const ROOT = path.join(__dirname, '..');
 const SITE = path.join(ROOT, 'site');
 const FC = path.join(ROOT, 'faktenchecks');
 const FactIndex = require(path.join(SITE, 'faktenindex.js'));
+const FactConference = require(path.join(SITE, 'pressekonferenz.js'));
 
 /* Ausgeblendete Videos: Faktenchecks zu Interviews der Reihe „{ungeskriptet} by Ben“ stehen auf der Schwesterseite
    politik4m3FaktencheckUngeskriptet. Ihre Daten bleiben im Repository, erscheinen hier aber nicht auf der Webseite.
@@ -102,7 +103,12 @@ function copyVideoData(out, { commit, repository, generated, hidden = AUSGEBLEND
     if (fs.existsSync(rp)) writeJson(path.join(daten, id, 'rhetorik.json'), readJson(rp));
     const vp = path.join(dir, 'video.json');
     const title = (/^# (.+)$/m.exec(fs.readFileSync(path.join(dir, 'README.md'), 'utf8')) || [])[1] || id;
-    videos.push({ id, title, structured: hasClaims, rhetoric: fs.existsSync(rp), files, video: fs.existsSync(vp) ? readJson(vp) : null });
+    const video = fs.existsSync(vp) ? readJson(vp) : null;
+    if (video?.pressConference !== undefined) {
+      const problem = FactConference.validate(video, hasClaims ? readJson(path.join(dir, 'strukturiert', 'aussagen.json')) : null);
+      if (problem) fail(`Video ${id}: ${problem}`);
+    }
+    videos.push({ id, title, structured: hasClaims, rhetoric: fs.existsSync(rp), files, video });
   }
   writeJson(path.join(daten, 'index.json'), { generated, commit, repository, videos });
   return videos;

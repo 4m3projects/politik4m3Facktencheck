@@ -63,6 +63,9 @@ jobs:
           node --test site/faktenindex-test.js
           node scripts/faktenindex.js pruefen
 
+      - name: Getrennte Ampel für Pressekonferenzen prüfen
+        run: node --test site/pressekonferenz-test.js
+
       - name: Gegendarstellungen prüfen (nur belegte Gegenaussagen zu kritischen Aussagen)
         run: node --test site/gegendarstellung-test.js
 

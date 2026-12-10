@@ -1256,7 +1256,9 @@ function videoHeader(v, tab) {
     ${tab !== 'video' ? videoOverview(v) : ''}
     ${roleLine(v)}
     ${typeof videoTopicLine === 'function' ? videoTopicLine(v.id) : ''}
+    ${v.video?.pressConference ? `<p><strong>Faktenampel der Redaktion: ${esc(v.video.channel)}</strong></p>` : ''}
     ${fiHeader(v)}
+    ${tab === 'aussagen' ? FactConference.render(v.video, v.data, v.id) : ''}
     ${v.video?.workStatus === 'Abgeschlossen' ? `<p class="meta"><strong>${esc(reviewLabel(v))}</strong> · Darstellung: ${esc(FactRhetoric.reviewState(v.rhet).status)}</p>` : ''}
     <ul class="facts">${videoFacts(v, true)}</ul>
     ${preview ? `<a class="video-preview" href="${playPath}" aria-label="Video mit Faktencheck hier abspielen" data-tip="${playbackTip}">${preview}<span class="video-preview-play" aria-hidden="true">▶</span></a>` : ''}
@@ -1520,6 +1522,9 @@ async function pageMethod() {
     </section>
 
     <div id="ampel"></div>${fiMethod(ampelDemo)}
+    <section class="section prose-plain" id="pressekonferenz"><h2>Pressekonferenzen und Übertragungen</h2>
+      <p>Bei gekennzeichneten Pressekonferenzen zeigen wir eine eigene Ampel für die erfassten Aussagen der benannten Sprecher im Abschnitt. Überträgt ein Sender nur, gehen diese Aussagen nicht in seine redaktionelle Ampel ein. Eigene Kommentare des Senders und ausdrücklich übernommene Behauptungen werden ihm weiterhin zugerechnet. Fragen aus dem Publikum sind keine Behauptungen des Podiums. Die gleiche Prüfschwelle gilt für beide Auswertungen.</p>
+    </section>
     <section class="section prose-plain" id="ampel-alle">${ampelOverview(all)}</section>
 
     <section class="section prose-plain" id="gegendarstellung"><h2>Gegendarstellung aus einem anderen Video</h2>
