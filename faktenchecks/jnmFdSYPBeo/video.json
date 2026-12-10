@@ -11,5 +11,14 @@
     "basis": "Originalplayer, Ankündigung des Veranstalters und BILD-Metadaten vom 09.12.2026.",
     "certainty": "Belegt",
     "checkedOn": "2026-12-09"
+  },
+  "pressConference": {
+    "label": "AfD mit Alice Weidel und Tino Chrupalla",
+    "startSeconds": 294,
+    "endSeconds": 3358,
+    "speakerIds": [
+      "SP01",
+      "SP02"
+    ]
   }
 }
