@@ -52,7 +52,7 @@
     const r = report(meta, data);
     if (!r) return '';
     const n = r.rating, channel = meta.channel || 'der übertragende Sender';
-    const item = ({ claim, names }) => `<li><strong>${esc(names.join(' / '))}:</strong> <a href="#/video/${esc(videoId)}/aussage/${esc(claim.id)}">${esc(claim.description)}</a> <span class="badge plain">${esc(claim.verdict || (claim.status === 'Offen' ? 'Noch nicht geprüft' : claim.status))}</span></li>`;
+    const item = ({ claim, names, occurrences }) => `<li><strong>${esc(names.join(' / '))}:</strong> <a href="#/video/${esc(videoId)}/aussage/${esc(claim.id)}">${esc(claim.description)}</a> <span class="badge plain">${esc(claim.verdict || (claim.status === 'Offen' ? 'Noch nicht geprüft' : claim.status))}</span>${occurrences.some(o => o.attributionStatus !== 'Bestätigt') ? ' <span class="small muted">(Sprecherzuordnung plausibel)</span>' : ''}</li>`;
     return `<section class="section prose-plain" aria-labelledby="pressekonferenz-auswertung">
       <h2 id="pressekonferenz-auswertung">Pressekonferenz: ${esc(r.label)}</h2>
       <p>Hier werden die Aussagen der am Podium erfassten Sprecher geprüft. Ihre Aussagen zählen nicht gegen ${esc(channel)}, wenn der Sender sie nur überträgt. Fragen aus dem Pressepublikum bleiben davon getrennt.</p>
