@@ -1,8 +1,8 @@
 # Kapitel 04: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
-Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
 ## jnmFdSYPBeo-A0026
 
@@ -75,6 +75,19 @@ Fundstellenhinweis: Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.
 
 Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
 
+- [00:59:06–00:59:14](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=3546s) · nicht bestaetigt; Kandidat: SP03 · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Rolle und Einbettung in der Abfolge der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.
+
+Grundlage des Aussagebezugs: Eigener sachlicher Aussagebezug im Transkriptkontext.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.
+
+Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
+
 ### Eigene Begruendung und Migrationsentscheidung
 
 Die offizielle Liste und der Landtagsbericht bestätigen die Zusammensetzung. Die Frage ist von der Bewertung dieser Auswahl zu unterscheiden.
@@ -83,7 +96,7 @@ Grundlage der Bewertung: Zeitlich eingegrenzte eigene Paraphrase aus den automat
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-09.
+Bewertungsuebergang: Kai, 2026-12-09. 2026-12-10, Kai: Eigenständige Wiederholung in der BILD-Nachbesprechung ergänzt.
 
 ### Zugeordnete Quellen
 
@@ -254,25 +267,28 @@ Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Der beschlossene Doppelhaushalt 2025/26 beantwortet das nicht. Zu prüfen sind das amtliche Drucksachenregister und der Unterschied zwischen einem internen Entwurf und einer förmlichen Vorlage an den Landtag.
+Noch nicht geprüft – der förmliche Stand am 9. Dezember ist nicht vollständig bestätigt. Der MDR berichtete Anfang November noch über einen ausstehenden Entwurf und am 24. November über Schulzes Ankündigung für Januar 2027. Das spricht für die zeitliche Einordnung, belegt aber nicht lückenlos den Stand am 9. Dezember oder ob es bereits eine interne Vorlage gab.
 
-Grundlage der Bewertung: Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.
+Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-09.
+Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert.
 
 ### Zugeordnete Quellen
 
 - [BILD LIVE: Pressekonferenz nach der Siegmund-Wahl](https://www.youtube.com/watch?v=jnmFdSYPBeo) · Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Nur Fundstelle, Kontext und plausible Zuordnung.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Fundstelle und Bezug im Transkript.
 
-- [Landtag: Sachsen-Anhalt hat neuen Doppelhaushalt](https://www.landtag.sachsen-anhalt.de/haushalt-25-26) · Beschlossener Haushaltsrahmen 2025/26, beide Jahre mehr als 15,1 Milliarden Euro laut Landtag.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+- [MDR: Kommunalgipfel und der Haushalt 2027](https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/zerbst-staedte-gemeinden-kritik-siegmund,kommunalgipfel-haushalt-finanzen-100.html) · Bericht vom 3. November zur Erwartung eines erst noch vorzulegenden Entwurfs.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Ausstehender Entwurf Anfang November.
+
+- [MDR: Soziale Angebote und Stand des Landeshaushalts 2027](https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/soziale-angebote-finanzierung-paritaetischer,soziale-projekte-foerderung-haushalt-100.html) · Bericht vom 24. November: Haushaltsentwurf für Januar 2027 angekündigt.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Januar-Ankündigung, Stand 24. November.
 
 ### Offene Fragen und Unsicherheiten
 
-- Der beschlossene Doppelhaushalt 2025/26 beantwortet das nicht. Zu prüfen sind das amtliche Drucksachenregister und der Unterschied zwischen einem internen Entwurf und einer förmlichen Vorlage an den Landtag.
+- Amtliches Drucksachenregister bis 9. Dezember und Mitteilungen der geschäftsführenden Landesregierung zur Vorlage prüfen.
 
 ## jnmFdSYPBeo-A0032
 

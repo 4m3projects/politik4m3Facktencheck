@@ -1,8 +1,8 @@
 # Kapitel 05: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
-Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
 ## jnmFdSYPBeo-A0037
 

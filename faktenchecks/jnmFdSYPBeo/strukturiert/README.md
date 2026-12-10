@@ -2,44 +2,44 @@
 
 Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
-**Abdeckung: Teilbestand.** Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+**Abdeckung: Teilbestand.** Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
-Stand: 2026-12-09 · Video: jnmFdSYPBeo
+Stand: 2026-12-10 · Video: jnmFdSYPBeo
 
-Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
 ## Umfang und Bearbeitungsstand
 
 - Ausgewaehlte bisherige Pruefpunkte: 0 von 0
 - Uebrige bisherige Pruefpunkte bleiben unveraendert: 0
-- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 41
-- Abgeschlossen: 29
-- Offen (noch nicht geprueft): 12
+- Eigenstaendige Aussagen mit mindestens einer eigenen Behauptung: 45
+- Abgeschlossen: 36
+- Offen (noch nicht geprueft): 9
 - In Bearbeitung: 0
 - Nicht ueberpruefbar (abschliessend ohne Urteil): 0
-- Erfasste Behauptungsvorkommen: 44
+- Erfasste Behauptungsvorkommen: 48
 - Zusaetzliche eigene Aussagevorkommen nach dem ersten je Aussage: 3
 - Davon bestaetigte Wiederholungen derselben Person: 0
 - Rueckfragen/Fremdbezuege/Zurueckweisungen: 4
 - Vorkommen mit ungeklaertem eigenem Aussagebezug: 0
 - Aussagen ausschliesslich mit ungeklaertem eigenem Bezug: 0
-- Nur referenzierte Aussagen ohne eigene Behauptung: 4
+- Nur referenzierte Aussagen ohne eigene Behauptung: 3
 - Meinungen: 8; Prognosen: 0
 
 Zusaetzliche Vorkommen umfassen auch ausdrueckliche Zustimmung anderer Personen. Nur erneut derselben Person mit bestaetigter Zuordnung und bestaetigtem eigenem Bezug zugerechnete Vorkommen zaehlen als bestaetigte Personenwiederholung. Null bedeutet nur: im dokumentierten Datenbestand keine solchen Faelle erfasst.
 
 ## Bewertungen und Prozentnenner
 
-Nenner der folgenden Tatsachenprozente: 21 abgeschlossene eigenstaendige Tatsachenpruefungen.
+Nenner der folgenden Tatsachenprozente: 28 abgeschlossene eigenstaendige Tatsachenpruefungen.
 
 Einmalig gezaehlte abgeschlossene Tatsachenbehauptungen mit mindestens einem eigenen Behauptungs-, Zustimmungs- oder Selbstkorrekturvorkommen (Bezug bestaetigt oder plausibel). Sprecheridentitaet unabhaengig davon; Unsicherheit separat ausgewiesen. Meinungen, Prognosen, offene/laufende, nicht ueberpruefbare und nur erwaehnte Aussagen ausgeschlossen; abgeschlossen nicht ausreichend belegbar eingeschlossen.
 
 | Bewertung | Abgeschlossene Aussagen | Anteil am Tatsachen-Nenner |
 | --- | ---: | ---: |
-| Belegt | 12 | 57.1 % |
-| Teilweise belegt | 1 | 4.8 % |
-| Irreführend / Kontext fehlt | 4 | 19.0 % |
-| Widerlegt | 4 | 19.0 % |
+| Belegt | 19 | 67.9 % |
+| Teilweise belegt | 1 | 3.6 % |
+| Irreführend / Kontext fehlt | 4 | 14.3 % |
+| Widerlegt | 4 | 14.3 % |
 | Nicht ausreichend belegbar | 0 | 0.0 % |
 | Meinung / Prognose | 8 | nicht anwendbar |
 
@@ -54,12 +54,12 @@ Keine Endbewertung fuer offene, laufende und nicht ueberpruefbare Aussagen. Bei 
 
 Nur eigenstaendige Tatsachen mit bestaetigter Personenzuordnung und bestaetigtem eigenem Aussagebezug. Je Person und Aussage hoechstens einmal. Gemeinsame Zustimmung kann mehreren Personen zugerechnet werden; Personensummen sind nicht additiv. Keine Glaubwuerdigkeitsnote.
 
-Regulaer einer Person zugeordnete Tatsachen: 0 von 33. Ohne verlaessliche Personenzuordnung: 33.
+Regulaer einer Person zugeordnete Tatsachen: 0 von 37. Ohne verlaessliche Personenzuordnung: 37.
 
-Tatsachen mit unsicherer Sprecherzuordnung: 33; mit unsicherem eigenem Aussagebezug: 33. Diese Mengen koennen sich ueberschneiden.
+Tatsachen mit unsicherer Sprecherzuordnung: 37; mit unsicherem eigenem Aussagebezug: 37. Diese Mengen koennen sich ueberschneiden.
 
 - Bestätigt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
-- Plausibel: Sprecherzuordnung 48, Aussagebezug 48 Vorkommen.
+- Plausibel: Sprecherzuordnung 52, Aussagebezug 52 Vorkommen.
 - Ungeklärt: Sprecherzuordnung 0, Aussagebezug 0 Vorkommen.
 
 | Person | Zugeordnete Tatsachen | Abgeschlossen | Offen | In Bearbeitung | Nicht ueberpruefbar | Prozentnenner |
@@ -79,5 +79,6 @@ Null zugeordnete Tatsachen bedeutet keine bestaetigte Zurechnung in dieser Auswa
 - [Kapitel 4](berichte/kapitel-04.md)
 - [Kapitel 5](berichte/kapitel-05.md)
 - [Kapitel 6](berichte/kapitel-06.md)
+- [Kapitel 7](berichte/kapitel-07.md)
 - [Vorher/Nachher und vollstaendige eigene Alttexte](migration.md)
 - [Zentrale JSON-Daten](aussagen.json) · [Maschinenlesbare Statistik](statistik.json)

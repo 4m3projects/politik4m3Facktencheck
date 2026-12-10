@@ -1,6 +1,6 @@
 # Einzelprüfungen nach Themenblöcken
 
-**Teilbestand:** 45 erfasste Punkte, davon 12 offen. Quellen und Sprechersicherheit stehen an den jeweiligen Aussagen. Die Wiedergabe einer Äußerung in der Übertragung ist nicht automatisch eine redaktionelle Übernahme.
+**Teilbestand:** 48 erfasste Punkte, davon 9 offen. Quellen und Sprechersicherheit stehen an den jeweiligen Aussagen. Die Wiedergabe einer Äußerung in der Übertragung ist nicht automatisch eine redaktionelle Übernahme.
 
 1. [Sendungsbeginn und politische Lage](kapitel/01_pruefung.md) · 00:00:00–00:04:54
 2. [Wahl, Kabinett und geplante Landespolitik](kapitel/02_pruefung.md) · 00:04:54–00:13:42

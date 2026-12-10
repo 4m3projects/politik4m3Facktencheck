@@ -1,8 +1,8 @@
 # Kapitel 01: strukturierte Faktenprüfung
 
-Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Automatisch aus aussagen.json erzeugt. Abdeckung: Teilbestand. Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
-Zeitmarkierte automatische Untertitel im Originalplayer; erste Sichtung über alle Sendungsabschnitte, tiefer geprüft wurden ausgewählte zentrale Aussagen. Keine vollständige Transkriptanalyse jedes Satzes, kein Originalton- oder Einzelbildabgleich. Sprecherzuordnungen sind plausibel, nicht akustisch bestätigt. Angaben zu fremden Äußerungen werden nicht pauschal BILD zugerechnet.
+Zweite Untertitelsichtung im Originalplayer: Bezug des Wählerauftrags um 08:46–09:09, offene Sachangaben sowie BILD-Kommentar vor und nach der Pressekonferenz nachgeprüft. Kein Originalton- oder Einzelbildabgleich, keine lückenlose Erfassung jeder Aussage. Nur wiedergegebene Fremdaussagen zählen nicht für die BILD-Ampel.
 
 ## jnmFdSYPBeo-A0001
 
@@ -82,9 +82,9 @@ Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen ste
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Im Landtag habe es mehr als einen Feueralarm gegeben.
+**Eigene Beschreibung:** Die BILD-Moderation berichtet von mehr als einem Feueralarm im Magdeburger Landtag am Wahltag.
 
-Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
 
 ### Fundstellen und Zuordnung
 
@@ -103,25 +103,28 @@ Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Der Alarm vor der Vereidigung ist amtlich bestätigt. Für die genaue Zahl und zeitliche Abfolge der Alarme fehlt hier der Abgleich mit Sitzungsaufzeichnung oder Einsatzprotokoll.
+Der Landtag dokumentiert einen Alarm vor Siegmunds Vereidigung. Apollo News berichtet mit eigenen Reportern vor Ort um 15:38 Uhr von einem erneuten Alarm, noch vor der Vereidigung des Kabinetts. Das belegt mehr als einen Alarm, keine konkrete Ursache und keinen absichtlichen Störversuch.
 
-Grundlage der Bewertung: Zeitlich eingegrenzte eigene Paraphrase aus den automatischen Untertiteln des Originalplayers; Originalton und Einzelbilder nicht abgeglichen. Amtliche und sonstige Sachquellen getrennt ausgewertet.
+Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-09.
+Bewertungsuebergang: Kai, 2026-12-09. Nachprüfung Kai, 2026-12-10: zuvor Offen; Begründung und Quellen präzisiert.
 
 ### Zugeordnete Quellen
 
 - [BILD LIVE: Pressekonferenz nach der Siegmund-Wahl](https://www.youtube.com/watch?v=jnmFdSYPBeo) · Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Nur Fundstelle, Kontext und plausible Zuordnung.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Fundstelle und Bezug im Transkript.
 
 - [Landtag: Ulrich Siegmund (AfD) ist Ministerpräsident](https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident) · Landtag Sachsen-Anhalt, 08.12.2026, amtlicher Ablauf, Stimmen und Kabinett.
-  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Alarm vor Siegmunds Vereidigung.
+
+- [Apollo News: Livebericht aus dem Magdeburger Landtag](https://apollo-news.net/nach-siegmund-wahl-hakenkreuze-auf-fassade-projiziert-baerbock-warnt-vor-zasur/) · Eintrag vom 08.12.2026 um 15:38 Uhr: Reporter vor Ort berichten über einen erneuten Feueralarm.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Erneuter Alarm am Nachmittag, direkte Beobachtung vor Ort.
 
 ### Offene Fragen und Unsicherheiten
 
-- Der Alarm vor der Vereidigung ist amtlich bestätigt. Für die genaue Zahl und zeitliche Abfolge der Alarme fehlt hier der Abgleich mit Sitzungsaufzeichnung oder Einsatzprotokoll.
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
 
 ## jnmFdSYPBeo-A0003
 
@@ -163,6 +166,99 @@ Bewertungsuebergang: Kai, 2026-12-09.
 
 - [Bundespressekonferenz: Termine](https://www.bundespressekonferenz.de/pressekonferenzen/termine?adb_sid=f7421e57-7cc5-4fdd-ab67-2a562653e0ac) · Offizielle Ankündigung der Pressekonferenz vom 09.12.2026.
   Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Direkter Bezug zur Begründung bzw. zur offenen Prüfgrenze.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## jnmFdSYPBeo-A0046
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Friedrich Merz gab am Abend nach der Wahl ein Fernsehinterview.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:03:20–00:03:37](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=200s) · nicht bestaetigt; Kandidat: SP03 · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Rolle und Einbettung in der Abfolge der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.
+
+Grundlage des Aussagebezugs: Eigener sachlicher Aussagebezug im Transkriptkontext.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.
+
+Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Das ZDF veröffentlichte das Interview mit Merz am 8. Dezember. Das belegt Datum und Fernsehauftritt, nicht automatisch jede Wiedergabe seiner Aussagen durch die Moderation.
+
+Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
+
+Uebernahme: Eigenständige Tatsachenangabe der BILD-Moderation im Originaltranskript.
+
+Bewertungsuebergang: Kai, 2026-12-10.
+
+### Zugeordnete Quellen
+
+- [BILD LIVE: Pressekonferenz nach der Siegmund-Wahl](https://www.youtube.com/watch?v=jnmFdSYPBeo) · Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Fundstelle und Bezug im Transkript.
+
+- [ZDF: Was nun, Herr Merz?](https://www.zdf.de/video/interviews/was-nun-102/was-nun-herr-merz-122) · Originalinterview vom 8. Dezember 2026; belegt den Auftritt, nicht pauschal jede Paraphrase.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Originalinterview mit Datumsangabe.
+
+### Offene Fragen und Unsicherheiten
+
+Keine weitere offene Sachfrage eingetragen. Recherche- und Zuordnungsgrenzen stehen in den jeweiligen Grundlagen; das ersetzt keine unabhaengige Nachpruefung.
+
+## jnmFdSYPBeo-A0047
+
+Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
+
+**Eigene Beschreibung:** Für den 10. Dezember war ein Treffen der Länderregierungschefs mit dem Bundeskanzler im Kanzleramt angesetzt.
+
+Status: **Abgeschlossen** · Bewertung: **Belegt** · Art: Tatsachenbehauptung
+
+### Fundstellen und Zuordnung
+
+- [00:04:32–00:04:43](https://www.youtube.com/watch?v=jnmFdSYPBeo&t=272s) · nicht bestaetigt; Kandidat: SP03 · Behauptung · Ungefähr
+  Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
+
+Grundlage der Sprecherzuordnung: Rolle und Einbettung in der Abfolge der Originalplayer-Untertitel; keine unabhängige Stimmidentifikation.
+
+Grundlage des Aussagebezugs: Eigener sachlicher Aussagebezug im Transkriptkontext.
+
+Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
+
+Fundstellenhinweis: Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.
+
+Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
+
+### Eigene Begruendung und Migrationsentscheidung
+
+Der Regierungssprecher nennt das Treffen im Bundeskanzleramt und seine teilnehmenden Ämter, das ZDF benennt Donnerstag als Termin. Geprüft ist die Ankündigung, keine Aussage über ein Handyverbot oder über den tatsächlichen Verlauf.
+
+Grundlage der Bewertung: Zeitmarkierte automatische Untertitel im Originalplayer erneut eingesehen; Kontextzuordnung plausibel, kein Ton- oder Einzelbildabgleich. Sachbelege getrennt geprüft.
+
+Uebernahme: Eigenständige Tatsachenangabe der BILD-Moderation im Originaltranskript.
+
+Bewertungsuebergang: Kai, 2026-12-10.
+
+### Zugeordnete Quellen
+
+- [BILD LIVE: Pressekonferenz nach der Siegmund-Wahl](https://www.youtube.com/watch?v=jnmFdSYPBeo) · Zeitgestempelte deutsche automatische Untertitel im Originalplayer; kein Hörabgleich. Öffentliche Laufzeit 1:00:50.
+  Quellenzugriff am 2026-12-09. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Fundstelle und Bezug im Transkript.
+
+- [Bundesregierung: Regierungspressekonferenz vom 7. Dezember 2026](https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-7-dezember-2026-2463998) · Regierungssprecher zum Treffen im Bundeskanzleramt und zur möglichen Teilnahme nach der Wahl.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Ort und Format.
+
+- [ZDF: Ankündigung des Merz-Interviews und des Treffens der Regierungschefs](https://presseportal.zdf.de/pressemitteilung/nach-der-ministerpraesidentenwahl-in-sachsen-anhalt-was-nun-herr-merz-im-zdf) · Ankündigung des Treffens am Donnerstag, 10. Dezember 2026.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Reichweite in der Begründung abgegrenzt. Termin am Donnerstag.
 
 ### Offene Fragen und Unsicherheiten
 
