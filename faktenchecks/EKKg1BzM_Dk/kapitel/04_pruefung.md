@@ -6,11 +6,12 @@ Zeitbereich: 00:31:40–00:44:48. Zeitmarken sind ungefähr.
 
 [00:34:08](https://www.youtube.com/watch?v=EKKg1BzM_Dk&t=2048s) · Friedrich Merz (plausible Zuordnung)
 
-Merz beziffert den Rückgang der Zuwanderung nach Deutschland gegenüber dem Vorjahr auf 40 Prozent.
+Merz sagt, die Zahl der Asylanträge in Deutschland sei 2026 gegenüber dem Vorjahr um 40 Prozent gesunken.
 
-Noch nicht geprüft – die genaue Bezugsgröße und der Monat beziehungsweise Zeitraum müssen zuerst geklärt werden. Der Bundestagsbericht gibt die Zahl als Einwanderungsrückgang wieder. Asylanträge, irreguläre Einreisen und sämtliche Zuzüge sind verschiedene Reihen.
+Das amtliche Plenarprotokoll nennt Asylanträge, nicht die gesamte Zuwanderung. Der redaktionelle Bundestagsbericht hatte die Bezugsgröße ungenau zusammengefasst. Von Januar bis Oktober wurden 81.776 Asylanträge insgesamt für 2026 und 142.495 für 2025 ausgewiesen; das sind rechnerisch 42,6 Prozent weniger. Der Vergleich dient der Orientierung: Die Erfassung änderte sich 2026 mit der GEAS-Umstellung, und Merz nannte weder einen genauen Stichtag noch die verwendete Teilreihe. Die konkrete Prozentangabe bleibt deshalb offen.
 
-[Deutscher Bundestag: Bericht über die Regierungsbefragung vom 9. Dezember](https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-regierungsbefragung-1154862) · [BAMF: Asylzahlen und Geschäftsstatistik](https://www.bamf.de/DE/Themen/Statistik/Asylzahlen/asylzahlen-node.html) · [Destatis: Wanderungen über die Grenzen Deutschlands](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Wanderungen/_inhalt.html)
+[Deutscher Bundestag: Stenografischer Bericht der 114. Sitzung, S. 14373 A](https://dserver.bundestag.de/btp/21/21114.pdf#page=19) · [Hamburg: Lagebild Asyl- und Schutzsuchende, Oktober 2026](https://www.hamburg.de/resource/blob/39876/406cee96eadea97ed21a708730f6b03a/lagebild-10-oktober-data.pdf#page=17) · [BAMF: Aktuelle Zahlen, Ausgabe Oktober 2025](https://www.bamf.de/SharedDocs/Anlagen/DE/Statistik/AsylinZahlen/aktuelle-zahlen-oktober-2025.pdf?__blob=publicationFile&v=3#page=6)
+
 
 ## A0015 · Belegt
 
