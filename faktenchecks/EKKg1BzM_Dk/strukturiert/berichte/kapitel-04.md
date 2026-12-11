@@ -8,7 +8,7 @@ Erste Teilprüfung mit zeitmarkierten deutschen Originalplayer-Untertiteln und A
 
 Direkte strukturierte Neuerfassung ohne migrierten Altpruefpunkt.
 
-**Eigene Beschreibung:** Merz beziffert den Rückgang der Zuwanderung nach Deutschland gegenüber dem Vorjahr auf 40 Prozent.
+**Eigene Beschreibung:** Merz sagt, die Zahl der Asylanträge in Deutschland sei 2026 gegenüber dem Vorjahr um 40 Prozent gesunken.
 
 Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptung
 
@@ -17,43 +17,49 @@ Status: **Offen** · Bewertung: **keine Endbewertung** · Art: Tatsachenbehauptu
 - [00:34:08–00:34:35](https://www.youtube.com/watch?v=EKKg1BzM_Dk&t=2048s) · nicht bestaetigt; Kandidat: Friedrich Merz · Behauptung · Ungefähr
   Zeitpraezision: Ungefähr. Sprecherzuordnung: **Plausibel**. Aussagebezug: **Plausibel**.
 
-Grundlage der Sprecherzuordnung: Anrede, Sprecherwechsel oder Sitzungsbericht; keine unabhängige akustische Identifizierung.
+Grundlage der Sprecherzuordnung: Amtliches Plenarprotokoll weist die Antwort Friedrich Merz zu; ZDF-Originalton nicht nachgehört.
 
 Grundlage des Aussagebezugs: Faktischer Aussagekern beziehungsweise eigene Einordnung in den Originalplayer-Untertiteln.
 
 Personenstatistik: ausgeschlossen: Person oder eigener Aussagebezug nicht bestaetigt, oder nur referierender Bezug.
 
-Fundstellenhinweis: Zeitfenster aus zeitmarkiertem Text, nicht nachgehört.
+Fundstellenhinweis: Bezugsgröße und Sprecher im amtlichen Protokoll gegengeprüft; Zeitfenster der ZDF-Fassung aus Player-Untertiteln.
 
 Zeitgrundlage: Automatische deutsche Originalplayer-Untertitel.
 
 ### Eigene Begruendung und Migrationsentscheidung
 
-Noch nicht geprüft – die genaue Bezugsgröße und der Monat beziehungsweise Zeitraum müssen zuerst geklärt werden. Der Bundestagsbericht gibt die Zahl als Einwanderungsrückgang wieder. Asylanträge, irreguläre Einreisen und sämtliche Zuzüge sind verschiedene Reihen.
+Das amtliche Plenarprotokoll nennt Asylanträge, nicht die gesamte Zuwanderung. Der redaktionelle Bundestagsbericht hatte die Bezugsgröße ungenau zusammengefasst. Von Januar bis Oktober wurden 81.776 Asylanträge insgesamt für 2026 und 142.495 für 2025 ausgewiesen; das sind rechnerisch 42,6 Prozent weniger. Der Vergleich dient der Orientierung: Die Erfassung änderte sich 2026 mit der GEAS-Umstellung, und Merz nannte weder einen genauen Stichtag noch die verwendete Teilreihe. Die konkrete Prozentangabe bleibt deshalb offen.
 
-Grundlage der Bewertung: Eigene Paraphrase aus den automatischen Untertiteln; amtliche Belege beziehungsweise Recherchegrenzen separat dokumentiert.
+Grundlage der Bewertung: Eigene Paraphrase nach amtlichem Plenarprotokoll und Vergleich zweier veröffentlichter Statistiken. Das ungefähre Zeitfenster der ZDF-Fassung beruht weiter auf den Player-Untertiteln; kein Hörabgleich.
 
 Uebernahme: Direkte Neuerfassung ohne Altprüfpunkt.
 
-Bewertungsuebergang: Kai, 2026-12-10.
+Bewertungsuebergang: Kai, 2026-12-10. Kai, 2026-12-11: Bezugsgröße anhand des Plenarprotokolls berichtigt; keine neue Endbewertung.
 
 ### Zugeordnete Quellen
 
 - [ZDFheute: Originalübertragung](https://www.youtube.com/watch?v=EKKg1BzM_Dk) · Deutsche automatische Untertitel im Originalplayer; Laufzeit 1:12:40.
-  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Originalfundstelle, Kontext.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Ungefähre Fundstelle in der ZDF-Fassung.
 
 - [Deutscher Bundestag: Bericht über die Regierungsbefragung vom 9. Dezember](https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-regierungsbefragung-1154862) · Sachlicher Sitzungsbericht, keine vollständige Mitschrift.
-  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Sachlicher Sitzungsbericht, keine vollständige Mitschrift.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Redaktionelle Zusammenfassung; für den Wortlaut gilt das stenografische Protokoll.
 
 - [BAMF: Asylzahlen und Geschäftsstatistik](https://www.bamf.de/DE/Themen/Statistik/Asylzahlen/asylzahlen-node.html) · Asylanträge sind keine Statistik über alle Zuzüge.
-  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Asylanträge sind keine Statistik über alle Zuzüge.
+  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Amtliche Geschäftsstatistik als Bezug zur Asyl-Erfassung.
 
-- [Destatis: Wanderungen über die Grenzen Deutschlands](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Wanderungen/_inhalt.html) · Wanderungsstatistik: Zuzüge, Fortzüge und Wanderungssaldo sind verschiedene Messgrößen.
-  Quellenzugriff am 2026-12-10. Öffentlich eingesehene Quelle; Aussagekraft und Grenzen in der Begründung. Wanderungsstatistik: Zuzüge, Fortzüge und Wanderungssaldo sind verschiedene Messgrößen.
+- [Deutscher Bundestag: Stenografischer Bericht der 114. Sitzung, S. 14373 A](https://dserver.bundestag.de/btp/21/21114.pdf#page=19) · Merz spricht in der Antwort auf Martin Hess ausdrücklich von Asylanträgen. Der genaue Stichtag steht nicht in der Antwort.
+  Quellenzugriff am 2026-12-11. Öffentlich eingesehene amtliche Quelle. Amtliches Protokoll der Antwort an Martin Hess.
+
+- [Hamburg: Lagebild Asyl- und Schutzsuchende, Oktober 2026](https://www.hamburg.de/resource/blob/39876/406cee96eadea97ed21a708730f6b03a/lagebild-10-oktober-data.pdf#page=17) · BAMF-Daten, S. 17: 81.776 Asylanträge insgesamt von Januar bis Oktober 2026.
+  Quellenzugriff am 2026-12-11. Öffentlich eingesehene amtliche Quelle. Zahl für Januar bis Oktober 2026.
+
+- [BAMF: Aktuelle Zahlen, Ausgabe Oktober 2025](https://www.bamf.de/SharedDocs/Anlagen/DE/Statistik/AsylinZahlen/aktuelle-zahlen-oktober-2025.pdf?__blob=publicationFile&v=3#page=6) · S. 6: 142.495 Asylanträge insgesamt von Januar bis Oktober 2025.
+  Quellenzugriff am 2026-12-11. Öffentlich eingesehene amtliche Quelle. Vergleichszahl für Januar bis Oktober 2025.
 
 ### Offene Fragen und Unsicherheiten
 
-- Wortlaut und Bezugszeitraum um 34:00 prüfen; anschließend vergleichbare amtliche Zuzugs-, Asyl- oder Einreisedaten heranziehen.
+- Welchen Stichtag und welche Asylreihe hat Merz für die 40 Prozent verwendet? ZDF-Originalton am Zeitfenster separat kontrollieren.
 
 ## EKKg1BzM_Dk-A0015
 

@@ -4,7 +4,7 @@ Automatisch aus aussagen.json erzeugt. Nicht separat bearbeiten.
 
 **Abdeckung: Teilbestand.** Erste Teilprüfung mit zeitmarkierten deutschen Originalplayer-Untertiteln und Abgleich mit amtlichen Unterlagen. Auswahl über die Laufzeit; keine lückenlose Erfassung und kein Hör- oder Einzelbildabgleich. Sprecherwechsel sind aus dem Kontext eingegrenzt. Übertragene Parlamentsaussagen werden dem jeweiligen Sprecher, nicht pauschal dem ZDF zugerechnet.
 
-Stand: 2026-12-10 · Video: EKKg1BzM_Dk
+Stand: 2026-12-11 · Video: EKKg1BzM_Dk
 
 Erste Teilprüfung mit zeitmarkierten deutschen Originalplayer-Untertiteln und Abgleich mit amtlichen Unterlagen. Auswahl über die Laufzeit; keine lückenlose Erfassung und kein Hör- oder Einzelbildabgleich. Sprecherwechsel sind aus dem Kontext eingegrenzt. Übertragene Parlamentsaussagen werden dem jeweiligen Sprecher, nicht pauschal dem ZDF zugerechnet.
 
